@@ -6,6 +6,10 @@ showToc: false
 hidemeta: true
 ---
 
+{{< record-tally >}}
+
+{{< scoreboard part="by-project" >}}
+
 Before any data is opened, each piece writes its predictions into a file called `THESIS.md` and
 seals it in a dated commit (for the first two pieces, the file's own dated header). Each row below
 is one of those predictions and what happened to it.

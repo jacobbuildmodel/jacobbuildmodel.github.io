@@ -8,7 +8,7 @@
    description for search results and share cards and leaves it off the page. The page class (`start-page`, plus
    the page's own name) lets the Start here page keep to about one phone
    screen with small section labels. */ -}}
-<article class="post-single start-page start-page-{{ .File.ContentBaseName }}">
+<article class="post-single start-page landing start-page-{{ .File.ContentBaseName }}">
   <header class="post-header">
     <h1 class="post-title">{{ .Title }}</h1>
     {{- if not .Params.hideDescription }}{{ with .Description }}

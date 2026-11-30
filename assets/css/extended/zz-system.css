@@ -1,0 +1,268 @@
+/* zz-system.css: the site's design system (site-wide redesign, December 2026).
+   Jacob, 30 Nov 2026: Start here was "extremely unsightly and messy"; he
+   chose direction A (a grouped portfolio with cover cards) and asked for it
+   site-wide. The diagnosis found the cause in the shared layer: 50 font
+   sizes across 11 files, four ways of listing a project, small uppercase
+   labels on every block, and a landing page squeezed by shrinking it.
+
+   This file is named "zz" so it loads last (PaperMod joins
+   assets/css/extended/*.css in name order) and the scale below wins over
+   older per-page sizes. Tokens are in 00-tokens.css. The rules, and the
+   page check that keeps them, are in office/design-system/DESIGN_SYSTEM.md.
+
+   Contents
+     1. Labels: sentence case everywhere
+     2. Landing pages: a wider frame, one rhythm
+     3. The work card (Start here, Projects, Lessons)
+     4. The record in numbers (tally and bar)
+     5. Start here groups
+     6. The record page: by project
+     7. Buttons
+*/
+
+/* ---- 1. Labels: sentence case everywhere ----
+   Both design-review rule sets read for the redesign (hallmark rule 9,
+   impeccable craft floor) ban small tracked capitals above a heading. The
+   words were already typed in sentence case; only the styling changes. */
+.post-content h2 .h2-label,
+.entry-question-label,
+.open-strip-title,
+.post-content .verdict-card dt,
+.open-index-group {
+  text-transform: none;
+  letter-spacing: 0;
+}
+.post-content h2 .h2-label { font-size: var(--fs-meta); }
+.open-strip-title { font-size: 1rem; color: var(--ink); }
+
+/* ---- 2. Landing pages: a wider frame, one rhythm ----
+   Start here, the record, Projects and Lessons carry the class "landing".
+   Their frame is 1040px on a desktop (reading pages keep the 660px measure);
+   prose inside them keeps a 68-character line. */
+body .main:has(.landing) { max-width: min(var(--landing-max), calc(100vw - 2 * var(--gap))); }
+.landing .post-header,
+.landing .page-header { margin-bottom: var(--s4); }
+.landing :is(.post-title, .page-header h1) {
+  font-family: var(--font-serif);
+  font-size: var(--fs-display);
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.landing .post-content,
+.landing .landing-prose { font-family: var(--font-serif); font-size: var(--fs-body); line-height: 1.55; }
+.landing .post-content > p,
+.landing .landing-prose > p,
+.landing .post-content > ul,
+.landing .post-content > blockquote { max-width: 68ch; }
+.landing .landing-lead,
+.landing .post-content > p:first-child { font-size: var(--fs-lead); line-height: 1.5; color: var(--ink); }
+.landing .post-content h2,
+.landing h2.landing-h2 {
+  margin: var(--s8) 0 var(--s3);
+  font-family: var(--font-serif);
+  font-size: var(--fs-h2);
+  line-height: 1.25;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+.landing .post-content h2::after { display: none; }
+.landing .post-content h3 {
+  margin: var(--s6) 0 var(--s2);
+  font-family: var(--font-serif);
+  font-size: var(--fs-h3);
+  line-height: 1.3;
+  font-weight: 600;
+}
+.landing .post-content p { margin: 0 0 var(--s3); }
+@media (max-width: 600px) {
+  .landing .post-content h2,
+  .landing h2.landing-h2 { margin-top: var(--s7); }
+}
+
+/* ---- 3. The work card ----
+   One component for a piece of work wherever it is listed
+   (layouts/partials/work_card.html): its data cover, its title as the card
+   head, the method, the score, and one line of facts. The whole card is the
+   link; the title underlines on hover and focus. */
+.work-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: var(--rule);
+}
+.work-list > li { margin: 0; padding: 0; border-bottom: var(--rule); }
+@media (min-width: 760px) {
+  .work-list.is-three { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s6); border-top: 0; }
+  .work-list.is-three > li { border-bottom: 0; border-top: var(--rule); }
+}
+@media (min-width: 1000px) {
+  .work-list.is-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.post-content .work-list { max-width: none; padding-inline-start: 0; }
+.post-content .work-list > li { margin: 0; }
+.work-card {
+  display: block;
+  height: 100%;
+  padding: var(--s4) 0 var(--s5);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: none;
+}
+/* Article links underline every line (custom.css); a card is not prose. */
+.post-content a.work-card,
+.post-content a.work-card:hover,
+a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
+.work-card:hover .work-title,
+.work-card:focus-visible .work-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.work-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.work-cover { display: block; margin: 0 0 var(--s3); color: var(--ink-2); }
+.work-cover svg { display: block; width: 100%; height: auto; }
+.work-title {
+  display: block;
+  margin: 0 0 var(--s2);
+  font-family: var(--font-serif);
+  font-size: var(--fs-h3);
+  line-height: 1.32;
+  font-weight: 400;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+.work-summary { display: block; margin: 0 0 var(--s2); font-family: var(--font-serif); font-size: 1rem; line-height: 1.5; color: var(--ink-2); }
+.work-method,
+.work-score,
+.work-facts {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: var(--fs-meta);
+  line-height: 1.45;
+  color: var(--ink-3);
+}
+.work-score { color: var(--ink-2); margin-top: 2px; }
+.work-facts { margin-top: var(--s2); }
+.work-score .pillar { color: var(--ink); }
+
+/* ---- 4. The record in numbers ----
+   layouts/partials/record_tally.html: the total large, the four results as
+   a row, and one bar in the same order (held solid navy, failed open,
+   in between light, void dashed). One ink and no red, as the pillar glyph. */
+.tally { margin: 0 0 var(--s4); font-family: var(--font-sans); color: var(--ink); }
+.tally-total { display: flex; align-items: baseline; gap: var(--s3); margin: 0; }
+.tally-total-n { font-family: var(--font-serif); font-size: 2.75rem; line-height: 1; font-weight: 600; font-variant-numeric: lining-nums; }
+.tally-total-label { font-size: 0.9375rem; color: var(--ink-2); }
+.tally-parts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s2); margin: var(--s4) 0 0; padding: 0; list-style: none; }
+.post-content .tally-parts { padding-inline-start: 0; max-width: 34rem; }
+.post-content .tally-parts li { margin: 0; }
+.tally-n { display: block; font-family: var(--font-serif); font-size: 1.75rem; line-height: 1.1; font-weight: 600; font-variant-numeric: lining-nums; }
+.tally-label { display: block; font-size: var(--fs-meta); color: var(--ink-2); }
+@media (max-width: 420px) {
+  .tally-parts { gap: var(--s1); }
+  .tally-label { font-size: 0.8125rem; white-space: nowrap; }
+}
+.tally-bar { display: flex; height: 10px; max-width: 34rem; margin: var(--s3) 0 0; border: 1px solid var(--navy-text); border-radius: 2px; overflow: hidden; }
+.tally-bar > span { display: block; height: 100%; }
+.tally-bar .is-held { background: var(--navy-text); }
+.tally-bar .is-failed { background: var(--paper); border-inline-start: 1px solid var(--navy-text); }
+.tally-bar .is-neither { background: var(--accent-quiet); border-inline-start: 1px solid var(--navy-text); }
+.tally-bar .is-void { background: var(--tint); border-inline-start: 1px dashed var(--navy-text); }
+
+/* ---- 5. Start here groups ----
+   content/start.md wraps its sections in {{% group %}} and {{% row %}}
+   (layouts/shortcodes/group.html, row.html). On a desktop a row puts two
+   groups side by side; on a phone everything is one column. */
+.landing-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 var(--s8); }
+@media (min-width: 900px) { .landing-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.landing-row > .landing-group > h2:first-child { margin-top: var(--s8); }
+.landing-group > :last-child { margin-bottom: 0; }
+.landing-group.is-different ul { margin: 0; padding: 0; list-style: none; max-width: 68ch; }
+.landing-group.is-different li { margin: 0 0 var(--s3); }
+.landing-group.is-different ul + p { padding-top: var(--s4); border-top: var(--rule); color: var(--ink-2); }
+.landing .record-miss {
+  margin: var(--s2) 0 var(--s4);
+  padding: var(--s4) var(--s4);
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-inline-start: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  font-size: var(--fs-body);
+}
+.landing .record-miss-sealed { margin: 0 0 var(--s1); font-family: var(--font-sans); font-size: var(--fs-meta); color: var(--ink-3); }
+
+/* ---- 6. The record page: by project ----
+   The by-project table that opens the scoreboard (scoreboard.html). */
+.md-content .scoreboard-wrap table.by-project { max-width: 34rem; }
+.md-content .scoreboard-wrap table.by-project td.sb-num,
+.md-content .scoreboard-wrap table.by-project th.sb-num { text-align: end; }
+.md-content .scoreboard-wrap table.by-project tr.is-total td { font-weight: 600; border-top: var(--rule-strong); }
+.md-content .scoreboard-wrap table.by-project tbody th {
+  font-family: var(--font-sans);
+  font-size: inherit;
+  font-weight: 400;
+  color: var(--ink);
+  border-bottom: var(--rule);
+}
+.md-content .scoreboard-wrap table.by-project tr.is-total th { font-weight: 600; border-top: var(--rule-strong); border-bottom: 0; }
+.md-content .scoreboard-wrap table.by-project .sb-sealed { display: block; font-family: var(--font-sans); font-size: 0.8125rem; color: var(--ink-3); }
+
+/* ---- 7. Buttons ----
+   One outlined button for a page link inside a landing page
+   (layouts/shortcodes/page-button.html); the home page's three buttons keep
+   their own rule in start.css. */
+.page-button {
+  display: inline-block;
+  min-height: 44px;
+  box-sizing: border-box;
+  margin: var(--s2) 0 0;
+  padding: 11px 18px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-btn);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--accent);
+  text-decoration: none;
+}
+.post-content a.page-button { color: var(--accent); box-shadow: none; text-decoration: none; }
+.post-content a.page-button:hover,
+.post-content a.page-button:focus-visible { text-decoration: underline; }
+.page-button:hover,
+.page-button:focus-visible { background: var(--tint); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---- 8. Page headers on landing pages, and the home page's type ----
+   The record's description shows under its title; on a landing page it is
+   the standfirst. The home page keeps its words and its 660px measure; its
+   blocks take the scale's faces instead of five different treatments
+   (diagnosis, 30 Nov 2026): the tagline and the reading lines in
+   Newsreader, labels in Inter. */
+.landing .post-description,
+.landing .landing-lead {
+  max-width: 68ch;
+  margin: 0 0 var(--s5);
+  font-family: var(--font-serif);
+  font-size: var(--fs-lead);
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.landing .projects-intro { max-width: 68ch; margin-bottom: var(--s5); }
+.landing .projects-intro p { font-size: var(--fs-lead); line-height: 1.5; }
+.landing .projects-more { max-width: 68ch; margin-top: var(--s7); }
+.welcome-title {
+  font-family: var(--font-serif);
+  font-size: var(--fs-display);
+  line-height: 1.12;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.welcome .record-line { font-size: var(--fs-lead); }
+.welcome-method { font-size: var(--fs-body); line-height: 1.55; }
+.welcome-who .welcome-identity { font-family: var(--font-serif); font-size: var(--fs-lead); line-height: 1.5; color: var(--ink); }
+.welcome-why { font-family: var(--font-serif); font-size: var(--fs-body); line-height: 1.55; color: var(--ink-2); }
+.what-i-do .open-strip-title { margin-top: var(--s6); font-family: var(--font-serif); font-size: var(--fs-h2); line-height: 1.25; }
+.what-i-do-list li { font-family: var(--font-serif); font-size: var(--fs-body); }

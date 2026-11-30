@@ -11,6 +11,28 @@ I'm Jacob Ong, a polytechnic graduate on the UBS SUPER Programme, applying to re
 university. This site is my own work, done outside that programme: I test Singapore's favourite
 economic arguments against public data.
 
+{{% group class="is-projects" %}}
+## Three projects to read first
+
+{{< start-projects >}}
+{{% /group %}}
+
+{{% row %}}
+{{% group class="is-record" %}}
+## The record
+
+{{< record-tally >}}
+
+### One miss, published
+
+The GST piece, sealed before I opened its data:
+
+{{< record-miss piece="/economics/2026-09-08" words="national index" >}}
+
+{{< page-button "/record" >}}
+{{% /group %}}
+
+{{% group class="is-different" %}}
 ## What is different
 
 - **Sealed first:** each prediction is written down and sealed with a date before I open the data; since
@@ -21,21 +43,17 @@ economic arguments against public data.
 
 AI models write the code and the first drafts. I set the rules and every confidence, and approve
 every page. Mistakes that reach publication are mine.
+{{% /group %}}
+{{% /row %}}
 
-## Three projects to read first
-
-{{< start-projects >}}
-
-## One miss, published
-
-The GST piece, sealed before I opened its data:
-
-{{< record-miss piece="/economics/2026-09-08" words="national index" >}}
-
+{{% row %}}
+{{% group class="is-lta" %}}
 ## My reply to LTA
 
 {{< start-lta >}}
+{{% /group %}}
 
+{{% group class="is-next" %}}
 ## Next
 
 I want to learn economics properly at university, so that I can direct this kind of research well.
@@ -43,3 +61,5 @@ I want to learn economics properly at university, so that I can direct this kind
 
 Two short notes on what the work has taught me: [Skill or luck](/lessons/skill-or-luck/) and
 [How a fixed quota sets a price](/lessons/fixed-quota-coe/).
+{{% /group %}}
+{{% /row %}}

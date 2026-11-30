@@ -16,6 +16,9 @@
    (sealed, held, failed, neither, void, brierN), or if the confidences read
    here differ from data/calibration.yaml's. A confidence is Jacob's alone;
    nothing here sets, changes or rounds one.
+   Since the site-wide redesign (December 2026), {{< scoreboard part="by-project" >}}
+   prints only a table of the same rows counted per project, for the top of
+   the record; the plain call prints the rest, as before.
    Usage: {{< scoreboard >}} */ -}}
 {{- $s := site.GetPage "/scorecard" }}
 {{- if not $s }}{{ errorf "scoreboard shortcode: no /scorecard page" }}{{ end }}
@@ -68,6 +71,29 @@
   {{- errorf "scoreboard shortcode: the record's bullets carry confidences %v; data/calibration.yaml has %v and brierN is %v. Run python tools/build_calibration.py" (sort $confs) (sort $calConfs) $p.brierN }}
 {{- end }}
 {{- $labels := dict "Held" "Held" "Failed" "Failed" "Neither" "In between" "Void" "Void" }}
+{{- /* By project (site-wide redesign, December 2026): the same rows counted
+       per project, in the order of each project's seal, with a total row
+       that must equal the record's front matter (checked above). */}}
+{{- $part := .Get "part" | default "" }}
+{{- if eq $part "by-project" }}
+{{- $sorted := sort $rows "key" }}
+{{- $hrefs := slice }}
+{{- range $sorted }}{{ if not (in $hrefs .href) }}{{ $hrefs = $hrefs | append .href }}{{ end }}{{ end }}
+<div class="scoreboard-wrap">
+<table class="scoreboard by-project">
+  <caption>By project.</caption>
+  <thead><tr><th scope="col">Project</th><th scope="col" class="sb-num">Held</th><th scope="col" class="sb-num">Failed</th><th scope="col" class="sb-num">In between</th><th scope="col" class="sb-num">Void</th></tr></thead>
+  <tbody>
+  {{- range $hrefs }}
+    {{- $mine := where $rows "href" . }}
+    {{- $first := index (sort $mine "key") 0 }}
+    <tr><th scope="row"><a href="{{ $first.href }}">{{ $first.name }}</a><span class="sb-sealed">Sealed {{ $first.date }}</span></th><td class="sb-num">{{ len (where $mine "result" "Held") }}</td><td class="sb-num">{{ len (where $mine "result" "Failed") }}</td><td class="sb-num">{{ len (where $mine "result" "Neither") }}</td><td class="sb-num">{{ len (where $mine "result" "Void") }}</td></tr>
+  {{- end }}
+    <tr class="is-total"><th scope="row">Total</th><td class="sb-num">{{ $cnt.Held }}</td><td class="sb-num">{{ $cnt.Failed }}</td><td class="sb-num">{{ $cnt.Neither }}</td><td class="sb-num">{{ $cnt.Void }}</td></tr>
+  </tbody>
+</table>
+</div>
+{{- else }}
 <div class="scoreboard-wrap">
 <table class="scoreboard">
   <caption>Every sealed prediction, oldest seal first: {{ $p.sealed }} in all.</caption>
@@ -85,3 +111,4 @@
 {{- range $cal }}{{ $sum = add $sum (int .confidence) }}{{ if eq .result "held" }}{{ $held = add $held 1 }}{{ end }}{{ end }}
 {{- $lesson := site.GetPage "/lessons/skill-or-luck" }}
 <p class="scoreboard-cal"><strong>Confidence against hit rate.</strong> {{ $n }} of these predictions carry a confidence. On average I gave them {{ printf "%.0f" (div (float $sum) $n) }}%; {{ $held }} held, a hit rate of {{ printf "%.0f" (mul (div (float $held) $n) 100) }}% (a result in between counts as not held). These {{ $n }} can show which way my confidences have leaned so far, but they are too few to tell skill from luck.{{ with $lesson }} <a href="{{ .RelPermalink }}">Why, in numbers</a>.{{ end }}</p>
+{{- end }}

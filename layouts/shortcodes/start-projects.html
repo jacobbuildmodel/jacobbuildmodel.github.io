@@ -6,12 +6,13 @@
    its score (counted from the record's bullets by score_of.html). Moved
    here from the home page's start-here box (start-here PR, 26 November
    2026); the LTA row became start-lta.html. A moved page stops the build.
+   Since the site-wide redesign (December 2026) each is a work card
+   (layouts/partials/work_card.html): cover, title, method, score.
    Usage: {{< start-projects >}} */ -}}
-<ul class="start-here-list">
+<ul class="work-list is-three">
   {{- range first 3 site.Data.projects.rows }}
   {{- $p := site.GetPage .path }}
   {{- if not $p }}{{ errorf "start-projects shortcode: no page at %s; update data/projects.yaml" .path }}{{ end }}
-  <li><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
-    <span class="start-here-meta">{{ .method }} · {{ (partial "score_of.html" $p).text }}</span></li>
+  <li>{{ partial "work_card.html" (dict "page" $p "method" .method "kind" (.kind | default "project")) }}</li>
   {{- end }}
 </ul>
