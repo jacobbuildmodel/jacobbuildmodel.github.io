@@ -45,6 +45,10 @@ Newsreader for anything read; Inter for anything scanned (labels, numbers, navig
 ship. No uppercase or tracked labels anywhere (hallmark rule 9 and impeccable's craft floor both ban the small
 capital label above a heading; the words were already typed in sentence case).
 
+Digits in tables and strips: the figures 0 to 9 come from JetBrains Mono (`--font-figures`, a unicode-range face
+over Inter), Jacob's choice B of 12 Nov 2026 (`office/type-lab/DESIGN_NOTE.md`). It is part of this system, not an
+exception: fixed-width digits line up in columns. Added 1 Dec 2026; the first version of this file left it out.
+
 ## Components
 - **Work card** (`work_card.html`): cover, title, then method, score, facts. The whole card is the link; the title
   underlines on hover. Used on Start here, Projects and Lessons. A page with no cover shows none.
@@ -60,6 +64,21 @@ capital label above a heading; the words were already typed in sentence case).
 - Spacing has two speeds: tight inside a group (8 to 16px), generous between groups (48 to 64px); more space above a
   heading than below it.
 
+## Where the source stands, and the ratchet
+The rendered pages follow this system because `zz-system.css` loads last. The older rules are still in the
+stylesheets underneath. At the redesign's merge (29f208a, 1 Dec 2026), outside the tokens: 58 font-size values,
+66 colours, 7 uppercase rules (in `custom.css`, `open.css`, `ichart.css`: article strips and charts), counted by
+`scripts/design_ratchet.py`. The check runs on every pull request (`lint.yml`, job `design`) and fails on any new
+value; `office/design-system/BASELINE.json` holds what exists. A pull request that removes old values lowers the
+baseline with `--update`, so the counts only go down. Raising it needs Jacob's approval named in the pull request.
+
+Seen on the live site on 1 Dec 2026 and not yet changed (each needs a look by Jacob before a layout pull request):
+the home page's phone margin is 14px while Start here and the other landing pages use 28px; the record table's
+figures are 13.44px, outside the six sizes; "13 min read" wraps in the three-column grid at 1280px; the tally bar
+draws "failed" in the page colour, so it reads as a gap; some older paragraphs keep the old ink #1f1f1f; Projects
+shows one project per phone screen (4,680px for 12 projects); the two Lessons notes dated 26 Nov sort in either
+order.
+
 ## The page check (before any layout or public-page change is shown to Jacob)
 1. Screenshot the changed pages at 375px and 1280px, light and dark (`checker_tools/page_shots.py` in the WEBSITE
    folder; `THEME=dark` for dark).
@@ -68,3 +87,6 @@ capital label above a heading; the words were already typed in sentence case).
 3. Count: no new font size outside the six tokens; no uppercase label; no new colour outside the tokens above.
 4. Contrast: text 4.5:1 or more against its own background (computed, not by eye).
 5. Words: titles, numbers and sentences match the live pages unless Jacob approved a change.
+6. The ratchet passes (`python scripts/design_ratchet.py`), and the counts in the pull request are not higher.
+7. Whoever shows Jacob the change has looked at the first-screen pictures themselves and says in one line what
+   leads, what follows, and what they changed after looking. A pass from a script is not a look.
