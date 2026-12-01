@@ -45,6 +45,23 @@ jobs:
       - name: Calibration data matches the record
         run: python tools/build_calibration.py --check
 
+  # Design ratchet (1 Dec 2026, office/design-system/DESIGN_SYSTEM.md): no new
+  # font size, typeface, colour or uppercase rule outside the design system's
+  # tokens. The redesign of 30 Nov found 50 font sizes that had piled up one
+  # change at a time because nothing counted them. The baseline only goes
+  # down; raising it needs Jacob's approval named in the PR.
+  design:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.11'
+      - name: No new design values outside the tokens
+        run: python scripts/design_ratchet.py
+
   # Vale (github.com/errata-ai/vale), rules in styles/Site/ (see .vale.ini),
   # over the content/**/*.md files this pull request adds or changes. Only
   # those: the older articles still carry hits, listed in the PR that added
