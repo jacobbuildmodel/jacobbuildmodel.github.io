@@ -1,0 +1,49 @@
+{{- /* layouts/partials/work_card.html
+   One piece of work in a list (site-wide redesign, December 2026; Jacob's
+   direction A of 30 Nov 2026): used by Start here (start-projects,
+   start-lta), the Projects index and the Lessons index, so a project looks
+   the same wherever it is listed.
+
+   Order inside the card: the project's data cover (assets/covers/<page>.svg,
+   inlined so its lines take the text colour in both themes; decoration,
+   hidden from screen readers), the page's own title (never typed), then
+   any of: a summary, the method, the score, one line of facts. The whole
+   card is one link.
+
+   Call with a dict:
+     page     the page (required)
+     method   the method line (data/projects.yaml), optional
+     kind     project (default: score counted from the record), submission,
+              open, or none (no score line)
+     summary  a sentence under the title, optional
+     facts    the facts line (theme, date, reading time), optional
+     cover    false to leave the cover out (default true) */ -}}
+{{- $p := .page }}
+{{- if not $p }}{{ errorf "work_card.html: no page given" }}{{ end }}
+{{- $kind := .kind | default "project" }}
+<a class="work-card" href="{{ $p.RelPermalink }}">
+  {{- if ne .cover false }}
+  {{- with $p.File }}{{ with resources.Get (printf "covers/%s.svg" .ContentBaseName) }}
+  <span class="work-cover" aria-hidden="true">{{ .Content | safeHTML }}</span>
+  {{- end }}{{ end }}
+  {{- end }}
+  <span class="work-title">{{ $p.Title }}</span>
+  {{- with .summary }}
+  <span class="work-summary">{{ . }}</span>
+  {{- end }}
+  {{- with .method }}
+  <span class="work-method">{{ . }}</span>
+  {{- end }}
+  {{- if eq $kind "project" }}
+  {{- $score := (partial "score_of.html" $p).text }}
+  <span class="work-score">{{ partial "with_pillars.html" (dict "html" $score "mode" "counts") }}</span>
+  {{- else if eq $kind "submission" }}
+  <span class="work-score">a submission, not a prediction</span>
+  {{- else if eq $kind "open" }}
+  <span class="work-score"><span class="pillar-count">{{ partial "pillar.html" "sealed" }}in progress: answer due {{ $p.Params.answerDue | default "later" }}</span></span>
+  {{- end }}
+  {{- with .facts }}
+  <span class="work-facts">{{ . }}</span>
+  {{- end }}
+</a>
+{{- /* */ -}}

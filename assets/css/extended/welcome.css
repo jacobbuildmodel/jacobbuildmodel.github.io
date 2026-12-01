@@ -48,8 +48,6 @@
   text-decoration-color: var(--accent);
   text-underline-offset: 0.15em;
 }
-.start-here-list a:hover,
-.start-here-list a:focus-visible,
 .open-strip-list a:hover,
 .open-strip-list a:focus-visible {
   text-decoration: underline;
@@ -147,8 +145,6 @@ summary:focus-visible,
 /* ---- home page, third update (November 2026): who, why, where to start ---- */
 .welcome-identity { margin: 10px 0 0; font-size: 1.05rem; line-height: 1.5; color: var(--primary); }
 .welcome-why { margin: 8px 0 0; font-size: 1rem; line-height: 1.55; color: var(--secondary); max-width: 68ch; }
-.start-here-list li { margin: 12px 0 0; }
-.start-here-meta { display: block; margin-top: 2px; font-size: 0.85rem; line-height: 1.4; color: var(--secondary); }
 
 /* ---- home page: "What I do", Jacob's own three-line summary (22 Nov 2026) ---- */
 .what-i-do { margin: 22px 0 0; }

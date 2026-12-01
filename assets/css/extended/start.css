@@ -36,28 +36,14 @@
 .welcome-button:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 .welcome-buttons + .welcome-method { margin-top: 18px; }
 
-/* ---- the Start here page: as close to one phone screen as the words allow ---- */
-.start-page .post-header { margin-bottom: 8px; }
-.start-page-start .post-content { font-family: var(--font-sans); font-size: 0.95rem; line-height: 1.45; }
-.start-page-start .post-content p { margin: 0 0 8px; font-size: inherit; line-height: inherit; }
-.start-page-start .post-content h2 {
-  margin: 14px 0 4px;
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-.start-page-start .post-content h2::after { display: none; }
-.start-page-start .post-content ul { margin: 0 0 6px; padding-inline-start: 16px; }
-.start-page-start .post-content li { margin: 2px 0 0; font-size: inherit; line-height: inherit; }
-.start-page-start .post-content .start-here-list { padding: 0; list-style: none; }
-.start-page-start .post-content .start-here-list li { margin: 4px 0 0; }
-.start-page-start .start-here-meta { font-size: 0.8rem; }
-.record-miss { margin: 4px 0 8px; padding: 6px 10px; background: var(--code-bg); border-inline-start: 3px solid var(--accent); }
+/* ---- the Start here page ----
+   Its layout, groups, cards and the published miss are styled in
+   zz-system.css since the site-wide redesign (December 2026). The rules
+   that kept it "as close to one phone screen as the words allow" by
+   shrinking every block (0.95rem sans body, 0.78rem uppercase labels) were
+   removed: they were the cause of its look (diagnosis, 30 Nov 2026). */
+.record-miss { margin: 0; }
 .post-content .record-miss p { margin: 0; }
-.record-miss-sealed { font-size: 0.8rem; color: var(--secondary); }
 
 /* ---- the record as a scoreboard ---- */
 .scoreboard-wrap { margin: 12px 0 6px; overflow-x: auto; }

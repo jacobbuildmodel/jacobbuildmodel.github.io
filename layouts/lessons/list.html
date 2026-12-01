@@ -1,0 +1,22 @@
+{{- define "main" }}
+{{- /* layouts/lessons/list.html
+   The Lessons index (/lessons/), site-wide redesign, December 2026: the
+   same work card as Projects and Start here (layouts/partials/work_card.html),
+   without a cover or a score: the note's title, its summary, and its date
+   and reading time, newest first. Until December 2026 this page used the
+   theme's default list of bordered cards. */ -}}
+<div class="landing">
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+</header>
+{{- with .Description }}
+<p class="landing-lead">{{ . }}</p>
+{{- end }}
+<ul class="work-list is-three">
+  {{- range .RegularPages.ByDate.Reverse }}
+  {{- $facts := printf "%s · ~%d min read" (.Date.Format (site.Params.DateFormat | default "2 January 2006")) .ReadingTime }}
+  <li>{{ partial "work_card.html" (dict "page" . "summary" .Params.summary "kind" "none" "cover" false "facts" $facts) }}</li>
+  {{- end }}
+</ul>
+</div>
+{{- end }}

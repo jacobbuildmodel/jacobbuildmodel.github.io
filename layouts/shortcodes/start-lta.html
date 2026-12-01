@@ -4,7 +4,6 @@
    2026. Usage: {{< start-lta >}} */ -}}
 {{- $lta := site.GetPage "/decisions/lta-coe-categories" }}
 {{- if not $lta }}{{ errorf "start-lta shortcode: no /decisions/lta-coe-categories page" }}{{ end }}
-<ul class="start-here-list">
-  <li><a href="{{ $lta.RelPermalink }}">{{ $lta.Title }}</a>
-    <span class="start-here-meta">A reply to a public consultation by the Land Transport Authority</span></li>
+<ul class="work-list">
+  <li>{{ partial "work_card.html" (dict "page" $lta "method" "A reply to a public consultation by the Land Transport Authority" "kind" "none") }}</li>
 </ul>
