@@ -22,10 +22,9 @@ A fact, number or verdict was wrong.
   count of workers, and none is published" and "Singapore publishes no yearly count of cleaners, security officers or
   landscape workers". Now: "no public series counts employment in each covered job year by year", "no public series
   counts employment in each covered job", "needs a yearly count of employment in each covered job" and "no yearly count
-  of employment in each covered job", with the two counts named. The request under "What would settle it" now asks for
-  "a yearly public count of employment in each covered job". The wage survey's source link now points to the saved
-  copies in the repository, pinned to a commit, because MOM's page returned "not found" on 30 November and 2 December
-  2026. The bets as sealed, printed on the same page, keep that last sentence as it was sealed. No sealed prediction,
+  of employment in each covered job", with the two counts named. The bets as sealed, printed on the same page, keep that last sentence as it was sealed. The request under "What would settle it" now asks for "a yearly public count of
+  employment in each covered job". The wage survey's source link now points to the saved copies in the repository,
+  pinned to a commit, because MOM's page returned "not found" on 30 November and 2 December 2026. No sealed prediction,
   confidence or score changed.
 - **4 December 2026.** [GST rises](/economics/2026-09-08/). The page used two rules for two series at the same depth of
   the price index: water "escapes" the January 2024 change of basket, while polytechnic fees "cannot" be separated from
