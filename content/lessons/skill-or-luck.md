@@ -1,6 +1,7 @@
 ---
 title: "Skill or luck: what my predictions can and cannot tell me"
 date: 2026-11-26
+weight: 1
 summary: "Thirteen of my sealed predictions carry a confidence, and eight held against 6.34 expected. What that can show, what the Brier score adds, and why thirteen is too few to call it skill."
 showToc: false
 ---

@@ -1,6 +1,7 @@
 ---
 title: "How a fixed quota sets a price: what the COE auction teaches"
 date: 2026-11-26
+weight: 2
 summary: "In the COE auction, the number of certificates is fixed before anyone bids, so the price traces demand. What that design shows, what it cannot, and what I would test next."
 showToc: false
 ---

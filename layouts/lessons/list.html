@@ -13,8 +13,11 @@
 <p class="landing-lead">{{ . }}</p>
 {{- end }}
 <ul class="work-list is-three">
-  {{- range .RegularPages.ByDate.Reverse }}
-  {{- $facts := printf "%s · ~%d min read" (.Date.Format (site.Params.DateFormat | default "2 January 2006")) .ReadingTime }}
+  {{- /* Order (Jacob's look choice L5, 2 December 2026): newest first; two notes with the same date
+         print in the order of their front-matter `weight`, lower first (Skill or luck 1, How a fixed
+         quota 2). Titles play no part. ByWeight sets the tie order; the sort by date is stable and keeps it. */}}
+  {{- range sort .RegularPages.ByWeight "Date" "desc" }}
+  {{- $facts := printf `%s · <span class="work-read">~%d min read</span>` (.Date.Format (site.Params.DateFormat | default "2 January 2006")) .ReadingTime | safeHTML }}
   <li>{{ partial "work_card.html" (dict "page" . "summary" .Params.summary "kind" "none" "cover" false "facts" $facts) }}</li>
   {{- end }}
 </ul>

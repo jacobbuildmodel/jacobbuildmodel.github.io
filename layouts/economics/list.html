@@ -20,11 +20,13 @@
 {{- with index $parts 0 }}
 <div class="post-content md-content projects-intro">{{ . | safeHTML }}</div>
 {{- end }}
-<ul class="work-list is-three">
+<ul class="work-list is-three is-projects">
   {{- range site.Data.projects.rows }}
     {{- $p := site.GetPage .path }}
     {{- if not $p }}{{ errorf "data/projects.yaml: no page at %s" .path }}{{ end }}
-    {{- $facts := printf "%s · Updated %s · %d min read" .theme (partial "updated_of.html" $p) $p.ReadingTime }}
+    {{- /* The reading time sits in a no-break span, so "13 min read" is never split across two lines
+           at any width (Jacob's look choice L2, 2 December 2026). */}}
+    {{- $facts := printf `%s · Updated %s · <span class="work-read">%d min read</span>` (htmlEscape .theme) (htmlEscape (partial "updated_of.html" $p)) $p.ReadingTime | safeHTML }}
   <li>{{ partial "work_card.html" (dict "page" $p "method" .method "kind" (.kind | default "project") "facts" $facts) }}</li>
   {{- end }}
 </ul>

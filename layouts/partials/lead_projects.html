@@ -1,0 +1,17 @@
+{{- /* layouts/partials/lead_projects.html
+   The three projects to read first (COE quota, GST, the Progressive Wage
+   Model: Jacob, 16 November 2026): the first three rows of
+   data/projects.yaml, the Projects index's own order. Each is a work card
+   (layouts/partials/work_card.html): cover, the page's own title (never
+   typed), its method (from the data file) and its score (counted from the
+   record's bullets by score_of.html). A moved page stops the build.
+   One partial, two callers, so the two lists cannot drift apart: the
+   start-projects shortcode (Start here) and the home page
+   (welcome_home.html; Jacob's look choice L6, option A, 2 December 2026). */ -}}
+<ul class="work-list is-three">
+  {{- range first 3 site.Data.projects.rows }}
+  {{- $p := site.GetPage .path }}
+  {{- if not $p }}{{ errorf "lead_projects.html: no page at %s; update data/projects.yaml" .path }}{{ end }}
+  <li>{{ partial "work_card.html" (dict "page" $p "method" .method "kind" (.kind | default "project")) }}</li>
+  {{- end }}
+</ul>
