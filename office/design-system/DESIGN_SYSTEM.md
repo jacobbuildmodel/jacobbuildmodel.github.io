@@ -73,7 +73,7 @@ value; `office/design-system/BASELINE.json` holds what exists. A pull request th
 baseline with `--update`, so the counts only go down. Raising it needs Jacob's approval named in the pull request.
 
 After the layout pull request of 4 Dec 2026 (Jacob's six look choices of 2 Dec, L1 to L6): 54 font-size values,
-66 colours, 6 uppercase rules. It removed 45 selectors that matched nothing on any built page in either theme and
+66 colours, 6 uppercase rules. It removed 47 selectors that matched nothing on any built page in either theme and
 whose class no template, content file or script names; `open.css` held nothing else and was deleted.
 
 Seen on the live site on 1 Dec 2026 and changed by that pull request: the home page's phone margin (14px, now the
