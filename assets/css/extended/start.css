@@ -34,7 +34,6 @@
 .welcome-button.is-first { background: var(--accent); color: var(--theme); }
 .welcome-button:hover,
 .welcome-button:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
-.welcome-buttons + .welcome-method { margin-top: 18px; }
 
 /* ---- the Start here page ----
    Its layout, groups, cards and the published miss are styled in

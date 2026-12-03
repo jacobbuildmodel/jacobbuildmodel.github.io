@@ -246,8 +246,7 @@ main .post-content > p { margin-bottom: 1em; }
 .post-content a:hover { text-decoration-thickness: 2px; }
 
 /* ---- standfirst: the italic line under the title ---- */
-.post-content > p > em:only-child,
-.standfirst {
+.post-content > p > em:only-child {
   color: var(--secondary);
   font-size: 1.06em;
   line-height: 1.5;
@@ -457,7 +456,6 @@ main .post-content > p { margin-bottom: 1em; }
    Same box as the open-questions strip, so the three read as one column of
    the same kind of thing. Held and failed are set identically: no colour
    tells the reader which outcome is the good one. */
-.start-here,
 .track-band,
 .answered-strip {
   margin: 0 0 var(--gap);
@@ -495,10 +493,6 @@ main .post-content > p { margin-bottom: 1em; }
   color: var(--primary);
   font-variant-numeric: tabular-nums;
 }
-/* Start-here box (layouts/partials/start_here.html): three pieces for a
-   first-time reader, above the Track record band, in the same box. */
-.start-here .open-strip-title { color: var(--accent); }
-.start-here-when { font-size: 0.85rem; color: var(--secondary); white-space: nowrap; }
 .track-band-more { margin: 8px 0 0; font-size: 0.9rem; }
 .track-band-more a {
   color: var(--accent);

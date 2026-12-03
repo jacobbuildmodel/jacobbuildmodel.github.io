@@ -27,8 +27,7 @@
 .post-content h2 .h2-label,
 .entry-question-label,
 .open-strip-title,
-.post-content .verdict-card dt,
-.open-index-group {
+.post-content .verdict-card dt {
   text-transform: none;
   letter-spacing: 0;
 }
@@ -58,16 +57,13 @@ body .main:has(.welcome) { max-width: min(var(--landing-max), calc(100vw - 2 * v
   font-weight: 600;
   letter-spacing: -0.01em;
 }
-.landing .post-content,
-.landing .landing-prose { font-family: var(--font-serif); font-size: var(--fs-body); line-height: 1.55; }
+.landing .post-content { font-family: var(--font-serif); font-size: var(--fs-body); line-height: 1.55; }
 .landing .post-content > p,
-.landing .landing-prose > p,
 .landing .post-content > ul,
 .landing .post-content > blockquote { max-width: 68ch; }
 .landing .landing-lead,
 .landing .post-content > p:first-child { font-size: var(--fs-lead); line-height: 1.5; color: var(--ink); }
-.landing .post-content h2,
-.landing h2.landing-h2 {
+.landing .post-content h2 {
   margin: var(--s8) 0 var(--s3);
   font-family: var(--font-serif);
   font-size: var(--fs-h2);
@@ -87,8 +83,7 @@ body .main:has(.welcome) { max-width: min(var(--landing-max), calc(100vw - 2 * v
 }
 .landing .post-content p { margin: 0 0 var(--s3); }
 @media (max-width: 600px) {
-  .landing .post-content h2,
-  .landing h2.landing-h2 { margin-top: var(--s7); }
+  .landing .post-content h2 { margin-top: var(--s7); }
 }
 
 /* ---- 3. The work card ----
@@ -295,9 +290,6 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
   color: var(--ink);
 }
 .welcome .record-line { font-size: var(--fs-lead); }
-.welcome-method { font-size: var(--fs-body); line-height: 1.55; }
-.welcome-who .welcome-identity { font-family: var(--font-serif); font-size: var(--fs-lead); line-height: 1.5; color: var(--ink); }
-.welcome-why { font-family: var(--font-serif); font-size: var(--fs-body); line-height: 1.55; color: var(--ink-2); }
 .welcome-projects .open-strip-title,
 .what-i-do .open-strip-title { margin-top: var(--s6); font-family: var(--font-serif); font-size: var(--fs-h2); line-height: 1.25; }
 .what-i-do-list li { font-family: var(--font-serif); font-size: var(--fs-body); }

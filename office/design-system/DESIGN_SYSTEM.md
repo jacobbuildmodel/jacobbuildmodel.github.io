@@ -72,12 +72,17 @@ stylesheets underneath. At the redesign's merge (29f208a, 1 Dec 2026), outside t
 value; `office/design-system/BASELINE.json` holds what exists. A pull request that removes old values lowers the
 baseline with `--update`, so the counts only go down. Raising it needs Jacob's approval named in the pull request.
 
-Seen on the live site on 1 Dec 2026 and not yet changed (each needs a look by Jacob before a layout pull request):
-the home page's phone margin is 14px while Start here and the other landing pages use 28px; the record table's
-figures are 13.44px, outside the six sizes; "13 min read" wraps in the three-column grid at 1280px; the tally bar
-draws "failed" in the page colour, so it reads as a gap; some older paragraphs keep the old ink #1f1f1f; Projects
-shows one project per phone screen (4,680px for 12 projects); the two Lessons notes dated 26 Nov sort in either
-order.
+After the layout pull request of 4 Dec 2026 (Jacob's six look choices of 2 Dec, L1 to L6): 54 font-size values,
+66 colours, 6 uppercase rules. It removed 45 selectors that matched nothing on any built page in either theme and
+whose class no template, content file or script names; `open.css` held nothing else and was deleted.
+
+Seen on the live site on 1 Dec 2026 and changed by that pull request: the home page's phone margin (14px, now the
+landing pages' 28px; the home page takes the landing frame, its words kept to the 660px measure); the record
+table's figures on a phone (13.44px, now `--fs-meta`); "13 min read" breaking in the three-column grid (now a
+no-break span); the tally bar's "failed" segment (the page colour, now `--ink-3` with a diagonal hatch); reading
+text in PaperMod's #1f1f1f (now `--ink`, light theme); Projects on a phone (4,680px for 12 projects, now a list
+without covers, 3,218px); the two Lessons notes dated 26 Nov (now ordered by a stated rule, front-matter `weight`
+on a date tie).
 
 ## The page check (before any layout or public-page change is shown to Jacob)
 1. Screenshot the changed pages at 375px and 1280px, light and dark (`checker_tools/page_shots.py` in the WEBSITE
