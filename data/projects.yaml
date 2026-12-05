@@ -53,6 +53,10 @@ rows:
     theme: Housing
     method: Three sealed predictions; resale prices by distance from the centre
     kind: open
+  - path: /open/2026-12-04-cdc-vouchers-hawker-prices
+    theme: Prices and tax
+    method: Four sealed predictions; a placebo-month test on monthly hawker prices at CDC voucher launches
+    kind: open
   - path: /economics/2026-11-14
     theme: Exchange rate
     method: Decomposition of a bilateral rate into two trade-weighted indices
