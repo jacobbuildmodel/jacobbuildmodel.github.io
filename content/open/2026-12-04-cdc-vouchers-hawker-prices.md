@@ -146,7 +146,7 @@ set against the rows for restaurants, cafes and pubs and for fast-food
 restaurants, averaged. For each launch, the change in that relative price
 from the month before to the month after is compared with the same calendar
 months in the years before the scheme. That is a placebo test: the earlier
-years show how large a step turns up when there is no voucher at all.
+years show how large a step turns up when there is no voucher for all households.
 
 Two checks come first. The method has to find steps that are known and dated:
 the quarterly changes in the electricity tariff, and the GST rises of 1
