@@ -265,6 +265,12 @@
   --border: var(--line);
 }
 
+/* Reading text in light: PaperMod's own --content is rgb(31, 31, 31), which
+   every paragraph, list item and table cell inside .post-content took; it
+   now takes the ink token (16.48:1 to 17.00:1 on white; no visible change).
+   Dark keeps PaperMod's value. */
+:root[data-theme="light"] { --content: var(--ink); }
+
 /* The page colour, with borders, on every page: PaperMod tints list pages with
    --code-bg in light mode (.list) and --theme in dark. */
 .list,

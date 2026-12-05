@@ -27,8 +27,7 @@
 .post-content h2 .h2-label,
 .entry-question-label,
 .open-strip-title,
-.post-content .verdict-card dt,
-.open-index-group {
+.post-content .verdict-card dt {
   text-transform: none;
   letter-spacing: 0;
 }
@@ -40,6 +39,15 @@
    Their frame is 1040px on a desktop (reading pages keep the 660px measure);
    prose inside them keeps a 68-character line. */
 body .main:has(.landing) { max-width: min(var(--landing-max), calc(100vw - 2 * var(--gap))); }
+/* The home page takes the same frame (Jacob's look choices L1 and L6,
+   2 December 2026). On a 375px phone that is the landing pages' 28px gutter
+   (it was 14px). On a desktop its three project cards sit in a row of three
+   as on Start here; in the old 660px frame each card was 200px wide and a
+   title ran to six lines. The tagline, the record line, the buttons and
+   "What I do" keep the 660px reading measure inside the frame. */
+body .main:has(.welcome) { max-width: min(var(--landing-max), calc(100vw - 2 * var(--gap))); }
+.welcome,
+.what-i-do { max-width: var(--main-width); }
 .landing .post-header,
 .landing .page-header { margin-bottom: var(--s4); }
 .landing :is(.post-title, .page-header h1) {
@@ -49,16 +57,13 @@ body .main:has(.landing) { max-width: min(var(--landing-max), calc(100vw - 2 * v
   font-weight: 600;
   letter-spacing: -0.01em;
 }
-.landing .post-content,
-.landing .landing-prose { font-family: var(--font-serif); font-size: var(--fs-body); line-height: 1.55; }
+.landing .post-content { font-family: var(--font-serif); font-size: var(--fs-body); line-height: 1.55; }
 .landing .post-content > p,
-.landing .landing-prose > p,
 .landing .post-content > ul,
 .landing .post-content > blockquote { max-width: 68ch; }
 .landing .landing-lead,
 .landing .post-content > p:first-child { font-size: var(--fs-lead); line-height: 1.5; color: var(--ink); }
-.landing .post-content h2,
-.landing h2.landing-h2 {
+.landing .post-content h2 {
   margin: var(--s8) 0 var(--s3);
   font-family: var(--font-serif);
   font-size: var(--fs-h2);
@@ -78,8 +83,7 @@ body .main:has(.landing) { max-width: min(var(--landing-max), calc(100vw - 2 * v
 }
 .landing .post-content p { margin: 0 0 var(--s3); }
 @media (max-width: 600px) {
-  .landing .post-content h2,
-  .landing h2.landing-h2 { margin-top: var(--s7); }
+  .landing .post-content h2 { margin-top: var(--s7); }
 }
 
 /* ---- 3. The work card ----
@@ -146,11 +150,33 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
 .work-score { color: var(--ink-2); margin-top: 2px; }
 .work-facts { margin-top: var(--s2); }
 .work-score .pillar { color: var(--ink); }
+/* The reading time never breaks inside itself ("13 min / read"), at any
+   width: when the facts line is too long, the whole "13 min read" moves to
+   the next line (Jacob's look choice L2, 2 December 2026). */
+.work-read { white-space: nowrap; }
+/* Projects on a phone is a compact list (Jacob's look choice L4, 2 December
+   2026: "Remove cover imagery before removing methodological
+   information"): no cover and no facts line under 600px; the title, the
+   method and the score stay. */
+@media (max-width: 600px) {
+  .work-list.is-projects .work-cover,
+  .work-list.is-projects .work-facts { display: none; }
+  .work-list.is-projects .work-card { padding: var(--s3) 0 var(--s4); }
+}
 
 /* ---- 4. The record in numbers ----
    layouts/partials/record_tally.html: the total large, the four results as
-   a row, and one bar in the same order (held solid navy, failed open,
-   in between light, void dashed). One ink and no red, as the pillar glyph. */
+   a row, and one bar in the same order (held solid navy, failed grey with a
+   diagonal hatch, in between light, void dashed). One ink and no red, as
+   the pillar glyph.
+   Failed (Jacob's look choice L3, 2 December 2026: "failures must visibly
+   occupy their share of the chart"; "without relying on colour alone"):
+   the segment is filled with --ink-3, where it was the page's white and
+   read as a hole, and carries thin diagonal stripes of the page colour, the
+   same stroke as the struck pillar beside the word "failed". The stripes
+   are the cue that is not colour: --ink-3 against held is only 1.95:1 in
+   light and 1.35:1 in dark, while the stripes against their own fill are
+   5.89:1 (light) and 6.26:1 (dark). The 1px divider stays. */
 .tally { margin: 0 0 var(--s4); font-family: var(--font-sans); color: var(--ink); }
 .tally-total { display: flex; align-items: baseline; gap: var(--s3); margin: 0; }
 .tally-total-n { font-family: var(--font-serif); font-size: 2.75rem; line-height: 1; font-weight: 600; font-variant-numeric: lining-nums; }
@@ -167,7 +193,10 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
 .tally-bar { display: flex; height: 10px; max-width: 34rem; margin: var(--s3) 0 0; border: 1px solid var(--navy-text); border-radius: 2px; overflow: hidden; }
 .tally-bar > span { display: block; height: 100%; }
 .tally-bar .is-held { background: var(--navy-text); }
-.tally-bar .is-failed { background: var(--paper); border-inline-start: 1px solid var(--navy-text); }
+.tally-bar .is-failed {
+  background: repeating-linear-gradient(-45deg, var(--ink-3) 0 4px, var(--paper) 4px 5.5px);
+  border-inline-start: 1px solid var(--navy-text);
+}
 .tally-bar .is-neither { background: var(--accent-quiet); border-inline-start: 1px solid var(--navy-text); }
 .tally-bar .is-void { background: var(--tint); border-inline-start: 1px dashed var(--navy-text); }
 
@@ -261,8 +290,6 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
   color: var(--ink);
 }
 .welcome .record-line { font-size: var(--fs-lead); }
-.welcome-method { font-size: var(--fs-body); line-height: 1.55; }
-.welcome-who .welcome-identity { font-family: var(--font-serif); font-size: var(--fs-lead); line-height: 1.5; color: var(--ink); }
-.welcome-why { font-family: var(--font-serif); font-size: var(--fs-body); line-height: 1.55; color: var(--ink-2); }
+.welcome-projects .open-strip-title,
 .what-i-do .open-strip-title { margin-top: var(--s6); font-family: var(--font-serif); font-size: var(--fs-h2); line-height: 1.25; }
 .what-i-do-list li { font-family: var(--font-serif); font-size: var(--fs-body); }

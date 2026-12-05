@@ -1,24 +1,23 @@
 {{- /* layouts/partials/welcome_home.html
    The home page. Start-here PR (Jacob, 26 November 2026): one identity,
-   calibrated judgement shown in public, readable in 15 seconds. Above the
-   fold, three things only:
+   calibrated judgement shown in public, readable in 15 seconds. In order:
      the tagline (site.Params.welcome.heading), unchanged
      the record in one line (record_line.html), read from the record's
        front matter at build time
      three buttons: Start here (/start/), The record (/record/), How I work
        (/process/), in that order
-   Below them, unchanged words: the method sentence, who Jacob is and why
-   economics, and "What I do".
-   What left this page, and why: the record as four numbers and the
-   start-here box (scholarly layer, 24 November 2026). The one line and the
-   Start here page now carry them; the box's list of three projects became
-   the start-projects shortcode on the Start here page. Every page is found
-   with site.GetPage, so a moved page stops the build. */ -}}
+     "Three projects to read first": Start here's own heading and its three
+       work cards (lead_projects.html), nothing typed again
+     "What I do" and its three lines, unchanged
+   Jacob's look choice L6, option A (2 December 2026): "The homepage should
+   demonstrate the output." The method sentence, the "Jacob Ong, 22 ..."
+   line and the why-economics sentence left this page; Start here says who
+   he is and how the work is done, and still prints the why sentence
+   (welcome-why shortcode). Jacob: "The loss of the Diploma sentence from
+   the homepage is not material."
+   Every page is found with site.GetPage, so a moved page stops the build. */ -}}
 {{- $w := site.Params.welcome }}
-{{- if not (and $w.heading $w.identity) }}{{ errorf "welcome_home.html: hugo.toml needs params.welcome.heading and .identity" }}{{ end }}
-{{- $birth := time.AsTime "2004-06-10" }}
-{{- $age := sub now.Year $birth.Year }}
-{{- if lt now.YearDay $birth.YearDay }}{{ $age = sub $age 1 }}{{ end }}
+{{- if not $w.heading }}{{ errorf "welcome_home.html: hugo.toml needs params.welcome.heading" }}{{ end }}
 {{- $start := site.GetPage "/start" }}
 {{- $record := site.GetPage "/record" }}
 {{- $how := site.GetPage "/process" }}
@@ -32,15 +31,11 @@
     <a class="welcome-button" href="{{ $record.RelPermalink }}">{{ $record.Title }}</a>
     <a class="welcome-button" href="{{ $how.RelPermalink }}">{{ $how.Title }}</a>
   </nav>
-  {{- with $w.method }}
-  <p class="welcome-method">{{ . }}</p>
-  {{- end }}
 </header>
-<section class="welcome-who" aria-label="About Jacob Ong">
-  <p class="welcome-identity">Jacob Ong, {{ $age }}. {{ $w.identity }}</p>
-  {{- with $w.why }}
-  <p class="welcome-why">{{ . }}</p>
-  {{- end }}
+<section class="welcome-projects" aria-labelledby="welcome-projects-title">
+  {{- /* Start here's heading, word for word (content/start.md). */}}
+  <h2 id="welcome-projects-title" class="open-strip-title">Three projects to read first</h2>
+  {{- partial "lead_projects.html" . }}
 </section>
 {{- with $w.whatido }}
 <section class="what-i-do" aria-labelledby="what-i-do-title">
