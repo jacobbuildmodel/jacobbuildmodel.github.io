@@ -14,6 +14,24 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **5 December 2026.** [Minimum wage or the Progressive Wage Model](/economics/2026-10-31/). Four sentences said no
+  yearly public count of these workers exists. Yearly counts that contain them have been published: the labour force
+  tables count wider occupation groups, and the wage survey printed a count of the workers it sampled until 2023. None
+  counts employment in each covered job, which is what the jobs test needs, so that prediction stays void. Was: "no
+  yearly public count of these workers exists", "because the count does not exist", "Telling the two apart needs a
+  count of workers, and none is published" and "Singapore publishes no yearly count of cleaners, security officers or
+  landscape workers". Now: "no public series counts employment in each covered job year by year", "no public series
+  counts employment in each covered job", "needs a yearly count of employment in each covered job" and "no yearly count
+  of employment in each covered job", with the two counts named. The bets as sealed, printed on the same page, keep that last sentence as it was sealed. The request under "What would settle it" now asks for "a yearly public count of
+  employment in each covered job". The wage survey's source link now points to the saved copies in the repository,
+  pinned to a commit, because MOM's page returned "not found" on 30 November and 2 December 2026. No sealed prediction,
+  confidence or score changed.
+- **5 December 2026.** [GST rises](/economics/2026-09-08/). The page used two rules for two series at the same depth of
+  the price index: water "escapes" the January 2024 change of basket, while polytechnic fees "cannot" be separated from
+  it. Now one rule covers both: how items are weighted together cannot move one item's index, but a new basket can
+  change what an item prices. Water's result rests on the tax-sized move and PUB's tariff record; the page has no such
+  record for polytechnic fees, so that test is still confirmed once and not twice. No sealed prediction, confidence or
+  score changed.
 - **24 November 2026.** Six pieces, after a referee read. A Claude model read every published piece as a journal
   referee would; a second model checked each objection against the article; the AI checker then recomputed every
   deciding number from the repositories. Of 30 objections, six found a sentence that was wrong as written. Jacob

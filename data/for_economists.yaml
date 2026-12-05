@@ -100,7 +100,7 @@ economics:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/main/erp/CHECKSUMS.md5", label: "erp/CHECKSUMS.md5" }
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/actions/workflows/research-checks.yml", label: "GitHub Actions" }
   "2026-10-31":
-    data: "Ministry of Manpower, Occupational Wage Survey, June tables 2009-2025, stats.mom.gov.sg; Ministry of Manpower, median gross monthly income from work of full-time employed residents, data.gov.sg, d_9cd9c40f22a4e45cac8f8b9d895fd5ce."
+    data: "Ministry of Manpower, Occupational Wage Survey, June tables 2009-2025, stats.mom.gov.sg (saved copies in coe-analysis, pwm/raw); Ministry of Manpower, median gross monthly income from work of full-time employed residents, data.gov.sg, d_9cd9c40f22a4e45cac8f8b9d895fd5ce."
     method: "The later-covered jobs are the comparison: low-paid, in services, and judged by the government itself in 2021 to need a ladder, but without one until then. No already-covered job is ever used as a comparison, which avoids the known trap of staggered designs (Goodman-Bacon 2021)."
     sealed: { text: "28 September 2026.", url: "https://github.com/jacobbuildmodel/coe-analysis/commit/e5f877b70f60f38a99248e6bd90a3e4063c45a65", label: "e5f877b (pwm: SEAL)" }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/main/pwm", label: "coe-analysis/pwm" }
