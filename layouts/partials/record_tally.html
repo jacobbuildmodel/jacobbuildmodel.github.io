@@ -1,0 +1,32 @@
+{{- /* layouts/partials/record_tally.html
+   The record in numbers (site-wide redesign, December 2026): the total
+   large, the four results in a row with their pillar glyphs, and one bar in
+   the same order. Used on Start here and at the top of the record
+   (layouts/shortcodes/record-tally.html).
+
+   Every number is read from content/scorecard.md's front matter at build
+   time, the same source as the home page's record line (record_line.html),
+   and the build stops if the parts do not add up to the total. The words
+   are the record line's own ("sealed predictions", "held", "failed",
+   "in between", "void", "all published"). The void count shows only while
+   there is one. */ -}}
+{{- $s := site.GetPage "/scorecard" }}
+{{- if not $s }}{{ errorf "record_tally.html: no /scorecard page" }}{{ end }}
+{{- $p := $s.Params }}
+{{- $n := int $p.sealed }}
+{{- $parts := slice (dict "k" "held" "n" (int $p.held) "label" "held") (dict "k" "failed" "n" (int $p.failed) "label" "failed") (dict "k" "neither" "n" (int $p.neither) "label" "in between") }}
+{{- $void := int ($p.void | default 0) }}
+{{- if $void }}{{ $parts = $parts | append (dict "k" "void" "n" $void "label" "void") }}{{ end }}
+{{- $sum := 0 }}{{ range $parts }}{{ $sum = add $sum .n }}{{ end }}
+{{- if or (eq $n 0) (ne $sum $n) }}{{ errorf "record_tally.html: the parts (%d) do not add up to sealed (%d) in content/scorecard.md" $sum $n }}{{ end }}
+<div class="tally">
+  <p class="tally-total"><span class="tally-total-n">{{ $n }}</span> <span class="tally-total-label">sealed predictions, all published</span></p>
+  <ul class="tally-parts">
+    {{- range $parts }}
+    <li><span class="tally-n">{{ .n }}</span><span class="tally-label">{{ partial "pillar.html" .k }}{{ .label }}</span></li>
+    {{- end }}
+  </ul>
+  <div class="tally-bar" aria-hidden="true">
+    {{- range $parts }}{{ if .n }}<span class="is-{{ .k }}" style="width: {{ printf "%.2f" (mul (div (float .n) $n) 100) }}%"></span>{{ end }}{{ end -}}
+  </div>
+</div>

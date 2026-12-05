@@ -1,0 +1,9 @@
+{{- /* layouts/shortcodes/page-button.html
+   A link to another page of the site as one outlined button, labelled with
+   that page's own title (never typed). Site-wide redesign, December 2026.
+   A moved page stops the build.
+   Usage: {{< page-button "/record" >}} */ -}}
+{{- $path := .Get 0 }}
+{{- $pg := site.GetPage $path }}
+{{- if not $pg }}{{ errorf "page-button shortcode: no page at %s" $path }}{{ end }}
+<a class="page-button" href="{{ $pg.RelPermalink }}">{{ $pg.Title }}</a>
