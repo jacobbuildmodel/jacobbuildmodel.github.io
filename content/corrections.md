@@ -14,7 +14,7 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
-- **4 December 2026.** [Minimum wage or the Progressive Wage Model](/economics/2026-10-31/). Four sentences said no
+- **5 December 2026.** [Minimum wage or the Progressive Wage Model](/economics/2026-10-31/). Four sentences said no
   yearly public count of these workers exists. Yearly counts that contain them have been published: the labour force
   tables count wider occupation groups, and the wage survey printed a count of the workers it sampled until 2023. None
   counts employment in each covered job, which is what the jobs test needs, so that prediction stays void. Was: "no
@@ -26,7 +26,7 @@ A fact, number or verdict was wrong.
   employment in each covered job". The wage survey's source link now points to the saved copies in the repository,
   pinned to a commit, because MOM's page returned "not found" on 30 November and 2 December 2026. No sealed prediction,
   confidence or score changed.
-- **4 December 2026.** [GST rises](/economics/2026-09-08/). The page used two rules for two series at the same depth of
+- **5 December 2026.** [GST rises](/economics/2026-09-08/). The page used two rules for two series at the same depth of
   the price index: water "escapes" the January 2024 change of basket, while polytechnic fees "cannot" be separated from
   it. Now one rule covers both: how items are weighted together cannot move one item's index, but a new basket can
   change what an item prices. Water's result rests on the tax-sized move and PUB's tariff record; the page has no such
