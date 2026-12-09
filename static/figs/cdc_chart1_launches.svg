@@ -126,6 +126,6 @@
 <text x="16.0" y="391.0" font-size="14" fill="var(--fig-ink-3,#717171)">Filled dots: each launch, the change in hawker prices</text>
 <text x="16.0" y="410.0" font-size="14" fill="var(--fig-ink-3,#717171)">against restaurant prices from the month before to the</text>
 <text x="16.0" y="429.0" font-size="14" fill="var(--fig-ink-3,#717171)">month after, less the usual change for those months.</text>
-<text x="16.0" y="448.0" font-size="14" fill="var(--fig-ink-3,#717171)">Open dots: the same months in each earlier year, 2005 to</text>
-<text x="16.0" y="467.0" font-size="14" fill="var(--fig-ink-3,#717171)">2021.</text>
+<text x="16.0" y="448.0" font-size="14" fill="var(--fig-ink-3,#717171)">Open dots: the same months in each earlier year: 2005 to</text>
+<text x="16.0" y="467.0" font-size="14" fill="var(--fig-ink-3,#717171)">2020 for December, 2005 to 2021 for May and June.</text>
 </svg>

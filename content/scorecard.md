@@ -54,8 +54,8 @@ broke. A void is not a miss: it is a missing observation, and it counts neither 
 the record.
 Each piece is scored again against newer data twelve months after it is published.
 
-One sealed prediction is not in the count yet, because its data is not out: the fourth CDC
-vouchers bet, on the January 2027 vouchers, is scored on 23 March 2027.
+Four sealed predictions are not in the count yet: the three on million-dollar flats, not yet
+scored, and the fourth CDC vouchers bet, scored on 23 March 2027.
 
 **Calibration.** From the COE or ERP piece on, each sealed prediction also carries
 a confidence, written before the data was opened. The first fifteen: 10 of 15 held,
@@ -80,7 +80,8 @@ Sealed 4 December 2026. Revisit 9 December 2027.
 - **Void.** The third bet, that the two January launches without a GST rise
   would average less than 0.5 percentage points above usual: not scored, as
   sealed, because the test would catch a step of that size only 45 per cent of
-  the time (0.453), short of the 80 per cent required.
+  the time (0.453), short of the 80 per cent required. I gave it 60 per cent; a
+  bet that is not scored is left out of the Brier score.
 
 Still open: the fourth bet, that January 2027 will not be the largest January
 on record. It fails only above 0.8438 percentage points, a line published on 9

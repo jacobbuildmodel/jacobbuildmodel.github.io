@@ -127,12 +127,12 @@ economics:
     data: "SingStat Table Builder M213751, Consumer Price Index (2024 as base year), monthly, index, not seasonally adjusted: nine rows, to October 2026, retrieved 5 December 2026 (saved copies in coe-analysis, cdc/raw)."
     method: "A placebo-month test. The hawker row (hawker centres, food courts, coffee shops and kiosks) is divided by the geometric mean of the rows for restaurants, cafes and pubs and for fast-food restaurants. Its change from the month before each launch to the month after is set against the same calendar months of 2005 to 2021, and the average over the launches against every way of drawing one earlier year per launch."
     sealed: { text: "4 December 2026.", url: "https://github.com/jacobbuildmodel/coe-analysis/commit/8e9d09f6fa3841a438256cd19d97845ffd2cfde1", label: "8e9d09f (cdc: SEAL)" }
-    code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/ccc4c49eb636dbad2b2878c71419966c129871f8/cdc", label: "coe-analysis/cdc" }
+    code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/26bf5ce0352972e66e4c7f026dbeb5a0a2cab8a3/cdc", label: "coe-analysis/cdc" }
     rerun: { command: ["python3 -m pip install -r cdc/requirements.txt", "bash cdc/run_all.sh", "python3 cdc/13_results.py"] }
-    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/ccc4c49eb636dbad2b2878c71419966c129871f8/cdc", label: "ccc4c49", date: "9 December 2026", checked: "9 December 2026" }
+    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/26bf5ce0352972e66e4c7f026dbeb5a0a2cab8a3/cdc", label: "26bf5ce", date: "9 December 2026", checked: "9 December 2026" }
     check:
-      - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/ccc4c49eb636dbad2b2878c71419966c129871f8/cdc/CHECKSUMS.md5", label: "cdc/CHECKSUMS.md5" }
-      - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/ccc4c49eb636dbad2b2878c71419966c129871f8/cdc/SEAL_MANIFEST.md", label: "cdc/SEAL_MANIFEST.md" }
+      - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/26bf5ce0352972e66e4c7f026dbeb5a0a2cab8a3/cdc/CHECKSUMS.md5", label: "cdc/CHECKSUMS.md5" }
+      - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/26bf5ce0352972e66e4c7f026dbeb5a0a2cab8a3/cdc/SEAL_MANIFEST.md", label: "cdc/SEAL_MANIFEST.md" }
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/actions/workflows/research-checks.yml", label: "GitHub Actions" }
 
 decisions:

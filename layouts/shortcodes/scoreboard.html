@@ -110,5 +110,5 @@
 {{- $n := len $cal }}{{ $sum := 0 }}{{ $held := 0 }}
 {{- range $cal }}{{ $sum = add $sum (int .confidence) }}{{ if eq .result "held" }}{{ $held = add $held 1 }}{{ end }}{{ end }}
 {{- $lesson := site.GetPage "/lessons/skill-or-luck" }}
-<p class="scoreboard-cal"><strong>Confidence against hit rate.</strong> {{ $n }} of these predictions carry a confidence. On average I gave them {{ printf "%.0f" (div (float $sum) $n) }}%; {{ $held }} held, a hit rate of {{ printf "%.0f" (mul (div (float $held) $n) 100) }}% (a result in between counts as not held). These {{ $n }} can show which way my confidences have leaned so far, but they are too few to tell skill from luck.{{ with $lesson }} <a href="{{ .RelPermalink }}">Why, in numbers</a>.{{ end }}</p>
+<p class="scoreboard-cal"><strong>Confidence against hit rate.</strong> {{ $n }} of these predictions were scored with a confidence. On average I gave them {{ printf "%.0f" (div (float $sum) $n) }}%; {{ $held }} held, a hit rate of {{ printf "%.0f" (mul (div (float $held) $n) 100) }}% (a result in between counts as not held). These {{ $n }} can show which way my confidences have leaned so far, but they are too few to tell skill from luck.{{ with $lesson }} <a href="{{ .RelPermalink }}">Why, in numbers</a>.{{ end }}</p>
 {{- end }}
