@@ -29,10 +29,12 @@ A fact, number or verdict was wrong.
   nothing else." The moves, 1.02 and 0.97 per cent, are a little larger than the tax, 0.93. Now they "line up with the
   tax", and cent rounding of PUB's price of 2.74 dollars a cubic metre is given as the likely reason, not an
   established one. (3) The power of the headline test. Was: "A single event of this size gives a test with 35 per cent
-  power; reaching the conventional 80 would need four rate changes". Those figures are for a step of 0.93 per cent; for
-  the 0.66 to 0.75 per cent that full pass-through means for the headline index, one event gives 20 to 25 per cent and
-  80 per cent needs five to seven. Now the paragraph gives both, and the smallest step the test can tell from zero, 1.4
-  per cent. (4) The 2024 forecast. Was: "MTI forecast 2024 headline and core". The release is signed by MAS and MTI
+  power; reaching the conventional 80 would need four rate changes". Those figures were for a step of 0.93 per cent,
+  and they were also too high: they measured the noise on placebo years that had each helped set their own baseline,
+  which understates it. With each year left out of its own baseline, a 0.93 step gets under 30 per cent; for the 0.66
+  to 0.75 per cent that full pass-through means for the headline index, one event gives 15 to 20 per cent and 80 per
+  cent needs seven to nine. Now the paragraph gives both, and the smallest measured step the test can tell from zero,
+  1.4 per cent. (4) The 2024 forecast. Was: "MTI forecast 2024 headline and core". The release is signed by MAS and MTI
   together. Now: "MAS and MTI together forecast", with their 2023 release's one-point difference for headline added;
   the method block and its source list name both issuers too. Numbers changed: 0.21 to 0.26, and the power figures; no
   result. No sealed prediction, confidence or score changed.
