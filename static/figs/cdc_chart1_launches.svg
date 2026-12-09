@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 475" role="img" aria-label="Dot plot. The five launches outside January, in percentage points above usual: December 2021 +0.62, May 2022 +0.26, June 2024 -0.06, May 2025 -0.01, June 2026 +0.38. Average +0.24; the line fixed in advance is 0.5.">
+<style>:root{--fig-ink:#0b0b0b;--fig-ink-3:#717171;--fig-rule:#e2e1dd;--fig-surface:#fcfcfa;--fig-subject:#2873ce;--fig-context:#707379;}@media (prefers-color-scheme: dark){:root{--fig-ink:#ffffff;--fig-ink-3:#9a9a9a;--fig-rule:#38393a;--fig-surface:#1a1a19;--fig-subject:#3987e5;--fig-context:#93969c;}}:root[data-theme="dark"]{--fig-ink:#ffffff;--fig-ink-3:#9a9a9a;--fig-rule:#38393a;--fig-surface:#1a1a19;--fig-subject:#3987e5;--fig-context:#93969c;}text{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}</style>
+<rect x="0" y="0" width="480" height="475" fill="var(--fig-surface,#fcfcfa)"/>
+<text x="16.0" y="28.0" font-size="16" fill="var(--fig-ink,#0b0b0b)" font-weight="600">Five launches averaged 0.24 points above</text>
+<text x="16.0" y="49.0" font-size="16" fill="var(--fig-ink,#0b0b0b)" font-weight="600">usual, under the 0.5 line</text>
+<text x="231.6" y="94.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#717171)">usual</text>
+<text x="316.4" y="94.0" font-size="14" fill="var(--fig-ink,#0b0b0b)">0.5: the line</text>
+<line x1="237.6" x2="237.6" y1="100" y2="328" stroke="var(--fig-ink-3,#717171)" stroke-width="1"/>
+<line x1="310.4" x2="310.4" y1="100" y2="328" stroke="var(--fig-ink,#0b0b0b)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="92" x2="456" y1="127.0" y2="127.0" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>
+<text x="16.0" y="132.0" font-size="14" fill="var(--fig-ink,#0b0b0b)">Dec 2021</text>
+<circle cx="279.8" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="247.0" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="105.7" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="201.7" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="275.5" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="278.7" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="213.9" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="234.8" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="172.8" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="203.4" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="282.0" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="284.3" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="237.7" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="280.0" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="243.0" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="261.3" cy="127.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="327.5" cy="127.0" r="6.5" fill="var(--fig-subject,#2873ce)" stroke="var(--fig-surface,#fcfcfa)" stroke-width="1.5"/>
+<line x1="92" x2="456" y1="161.0" y2="161.0" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>
+<text x="16.0" y="166.0" font-size="14" fill="var(--fig-ink,#0b0b0b)">May 2022</text>
+<circle cx="159.3" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="171.9" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="248.5" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="406.0" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="240.7" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="197.1" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="233.6" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="256.2" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="253.4" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="291.7" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="201.1" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="223.5" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="259.0" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="228.3" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="210.5" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="221.9" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="236.4" cy="161.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="275.7" cy="161.0" r="6.5" fill="var(--fig-subject,#2873ce)" stroke="var(--fig-surface,#fcfcfa)" stroke-width="1.5"/>
+<line x1="92" x2="456" y1="195.0" y2="195.0" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>
+<text x="16.0" y="200.0" font-size="14" fill="var(--fig-ink,#0b0b0b)">Jun 2024</text>
+<circle cx="201.5" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="222.3" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="161.3" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="403.5" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="273.3" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="188.8" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="198.4" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="235.6" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="236.6" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="234.5" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="181.9" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="250.0" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="290.1" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="230.7" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="209.0" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="259.0" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="262.5" cy="195.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="228.2" cy="195.0" r="6.5" fill="var(--fig-subject,#2873ce)" stroke="var(--fig-surface,#fcfcfa)" stroke-width="1.5"/>
+<line x1="92" x2="456" y1="229.0" y2="229.0" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>
+<text x="16.0" y="234.0" font-size="14" fill="var(--fig-ink,#0b0b0b)">May 2025</text>
+<circle cx="159.3" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="171.9" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="248.5" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="406.0" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="240.7" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="197.1" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="233.6" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="256.2" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="253.4" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="291.7" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="201.1" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="223.5" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="259.0" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="228.3" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="210.5" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="221.9" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="236.4" cy="229.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="236.8" cy="229.0" r="6.5" fill="var(--fig-subject,#2873ce)" stroke="var(--fig-surface,#fcfcfa)" stroke-width="1.5"/>
+<line x1="92" x2="456" y1="263.0" y2="263.0" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>
+<text x="16.0" y="268.0" font-size="14" fill="var(--fig-ink,#0b0b0b)">Jun 2026</text>
+<circle cx="201.5" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="222.3" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="161.3" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="403.5" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="273.3" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="188.8" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="198.4" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="235.6" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="236.6" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="234.5" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="181.9" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="250.0" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="290.1" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="230.7" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="209.0" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="259.0" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="262.5" cy="263.0" r="4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="1.2" stroke-opacity="0.75"/>
+<circle cx="293.0" cy="263.0" r="6.5" fill="var(--fig-subject,#2873ce)" stroke="var(--fig-surface,#fcfcfa)" stroke-width="1.5"/>
+<line x1="16" x2="456" y1="282.0" y2="282.0" stroke="var(--fig-ink-3,#717171)" stroke-width="1"/>
+<text x="16.0" y="307.0" font-size="14" fill="var(--fig-ink,#0b0b0b)" font-weight="600">Average</text>
+<rect x="265.2" y="295.0" width="14" height="14" fill="var(--fig-subject,#2873ce)" stroke="var(--fig-surface,#fcfcfa)" stroke-width="1.5" transform="rotate(45 272.2 302.0)"/>
+<text x="258.2" y="307.0" text-anchor="end" font-size="14" fill="var(--fig-ink,#0b0b0b)" font-weight="600" stroke="var(--fig-surface,#fcfcfa)" stroke-width="5" paint-order="stroke" stroke-linejoin="round">+0.24</text>
+<line x1="92.0" x2="92.0" y1="328" y2="333" stroke="var(--fig-ink-3,#717171)" stroke-width="1"/>
+<text x="92.0" y="349.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">-1</text>
+<line x1="164.8" x2="164.8" y1="328" y2="333" stroke="var(--fig-ink-3,#717171)" stroke-width="1"/>
+<text x="164.8" y="349.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">-0.5</text>
+<line x1="237.6" x2="237.6" y1="328" y2="333" stroke="var(--fig-ink-3,#717171)" stroke-width="1"/>
+<text x="237.6" y="349.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">0</text>
+<line x1="310.4" x2="310.4" y1="328" y2="333" stroke="var(--fig-ink-3,#717171)" stroke-width="1"/>
+<text x="310.4" y="349.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">+0.5</text>
+<line x1="383.2" x2="383.2" y1="328" y2="333" stroke="var(--fig-ink-3,#717171)" stroke-width="1"/>
+<text x="383.2" y="349.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">+1</text>
+<line x1="456.0" x2="456.0" y1="328" y2="333" stroke="var(--fig-ink-3,#717171)" stroke-width="1"/>
+<text x="456.0" y="349.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">+1.5</text>
+<text x="92.0" y="368.0" font-size="14" fill="var(--fig-ink-3,#717171)">percentage points above or below usual</text>
+<text x="16.0" y="391.0" font-size="14" fill="var(--fig-ink-3,#717171)">Filled dots: each launch, the change in hawker prices</text>
+<text x="16.0" y="410.0" font-size="14" fill="var(--fig-ink-3,#717171)">against restaurant prices from the month before to the</text>
+<text x="16.0" y="429.0" font-size="14" fill="var(--fig-ink-3,#717171)">month after, less the usual change for those months.</text>
+<text x="16.0" y="448.0" font-size="14" fill="var(--fig-ink-3,#717171)">Open dots: the same months in each earlier year, 2005 to</text>
+<text x="16.0" y="467.0" font-size="14" fill="var(--fig-ink-3,#717171)">2021.</text>
+</svg>

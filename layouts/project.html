@@ -31,6 +31,7 @@
 
    Front matter read here and in the partials:
      layout: project     this template
+     standfirst          optional: the finding in plain words, printed under the title
      thesisSealed        seal date as text, copied from the sealed record
      confidence          the confidence going in, copied word for word from
                          the published page; leave out where none was sealed
@@ -49,6 +50,11 @@
 <article class="post-single project">
   <header class="post-header">
     <h1 class="post-title">{{ .Title }}</h1>
+    {{- /* Optional front matter "standfirst" (results notes, December 2026): the finding in
+           plain words, under a title that is sealed and cannot be reworded. */}}
+    {{- with .Params.standfirst }}
+    <p class="project-standfirst">{{ . }}</p>
+    {{- end }}
     {{- partial "project_strip.html" (dict "page" . "score" $score) }}
   </header>
   {{- partial "cover.html" . }}

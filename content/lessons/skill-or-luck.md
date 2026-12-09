@@ -2,9 +2,14 @@
 title: "Skill or luck: what my predictions can and cannot tell me"
 date: 2026-11-26
 weight: 1
-summary: "Thirteen of my sealed predictions carry a confidence, and eight held against 6.34 expected. What that can show, what the Brier score adds, and why thirteen is too few to call it skill."
+summary: "The first thirteen of my sealed predictions to carry a confidence: eight held against 6.34 expected. What that can show, what the Brier score adds, and why thirteen is too few to call it skill."
 showToc: false
 ---
+
+*Update, 9 December 2026.* Two more confidences have been scored since this note was written, both
+from the [CDC vouchers piece](/economics/2026-12-09/), and both held. The count is now 10 of 15
+held against 7.59 expected, with a Brier score of 0.174. The note below is as written on 26
+November 2026, about the first thirteen.
 
 Since the COE or ERP piece, sealed on 26 September 2026, every prediction I score carries a
 confidence: a number I write down before the data is opened, saying how likely I think it is
