@@ -56,7 +56,7 @@ economics:
     sealed: { text: "4 September 2026. Seal date from the header of THESIS.md; the public repository was created after it.", url: "https://github.com/jacobbuildmodel/gst-passthrough/blob/main/THESIS.md", label: "THESIS.md" }
     code: { url: "https://github.com/jacobbuildmodel/gst-passthrough", label: "gst-passthrough" }
     rerun: { command: ["pip install -r requirements.txt", "./run_all.sh"] }
-    commit: { url: "https://github.com/jacobbuildmodel/gst-passthrough/tree/998568b947a96312183e03cb56d7caf54d097b16", label: "998568b", date: "19 November 2026", checked: "23 November 2026", scope: "repository" }
+    commit: { url: "https://github.com/jacobbuildmodel/gst-passthrough/tree/1f84a417e3fb3ddbcbd8b47ef35e389710def99c", label: "1f84a41", date: "11 December 2026", checked: "11 December 2026", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/gst-passthrough/blob/main/CHECKSUMS.md5", label: "CHECKSUMS.md5" }
       - { url: "https://github.com/jacobbuildmodel/gst-passthrough/actions/workflows/research-checks.yml", label: "GitHub Actions" }
