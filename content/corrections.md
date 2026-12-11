@@ -14,7 +14,7 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
-- **9 December 2026.** [GST rises](/economics/2026-09-08/). Four statements were wrong. (1) January 2024. Was:
+- **11 December 2026.** [GST rises](/economics/2026-09-08/). Four statements were wrong. (1) January 2024. Was:
   "Recomputing that month's year-on-year rate on today's series gives 3.11 per cent where 2.9 was published at the
   time: the revision alone moved the number by 0.21 points, a fifth of the entire official GST effect. The series that
   would settle it, the 2019-base index published throughout 2024, has been withdrawn from data.gov.sg". The 0.21
