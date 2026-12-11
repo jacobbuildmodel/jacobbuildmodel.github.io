@@ -184,3 +184,17 @@ failure is published too.
 # line at 360px (the menu scrolls sideways; checked 28 Oct 2026). It is
 # reached from the home page's third door, the line at the end of every
 # article, and the "Questions and counter-arguments" link on every page.
+
+# The reply box (layouts/partials/reply.html). Switched on 11 December 2026 after Jacob installed giscus and made the
+# anonymous form; he approved the house rule and the privacy note at 21:49 SGT that day (the PR 68 drafts plus the
+# Umami sentence, his decision of 15 Nov). Category "Comments" is an Announcement category, so only he and giscus
+# open threads. Pages take the switch from content/economics/_index.md (cascade); a page sets comments: false to leave.
+[params.reply]
+  enabled       = true
+  repo          = "jacobbuildmodel/jacobbuildmodel.github.io"
+  repoId        = "R_kgDOT6v_vw"
+  category      = "Comments"
+  categoryId    = "DIC_kwDOT6v_v84DNOPT"
+  anonymousForm = "https://docs.google.com/forms/d/e/1FAIpQLSdyueP4eOy-aETlqdOEc6K5Ivhr0G6gcPDNGLko4UcEnxYdmA/viewform"
+  houseRule     = "Keep to this project. No personal attacks and no claims about named people. I remove what breaks this."
+  privacyNote   = "The discussion runs on GitHub Discussions through giscus. Pressing the button loads a script from giscus.app, which cannot be pinned to a version; the browser then talks to giscus.app and github.com. A comment needs a GitHub account and is public under it. The anonymous form is a Google Form: Google receives what is typed; I read every reply first and may republish one as \"A reader wrote\". Nothing from giscus loads until the button is pressed. Every page also counts visits with Umami (cloud.umami.is), which uses no cookies. Nothing here is investment advice, replies included."
