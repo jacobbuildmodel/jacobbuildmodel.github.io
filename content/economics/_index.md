@@ -15,6 +15,10 @@ aliases:
   - /tags/economics/
   - /tags/economics/page/1/
 summary: "The arguments Singapore has about COE, HDB and prices, checked against primary data."
+# The reply box on every project page (layouts/partials/reply.html; site switch [params.reply] in hugo.toml).
+# Switched on 11 December 2026, no end date (Jacob). A page leaves with comments: false in its own front matter.
+cascade:
+  comments: true
 ---
 
 People around me have strong opinions about COE prices, housing and wages. Usually
