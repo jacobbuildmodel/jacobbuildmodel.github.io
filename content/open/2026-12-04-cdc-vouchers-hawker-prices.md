@@ -3,10 +3,10 @@ title: "CDC vouchers and hawker food prices: did prices step up at the launches?
 date: 2026-12-04
 draft: false
 answerDue: "23 March 2027"
-answered: "/economics/2026-12-09/"
+answered: "/economics/2026-12-11/"
 showToc: false
-# Folded into its results note (9 December 2026): this page is no longer built on its own.
-# Its address redirects to /economics/2026-12-09/, whose method block prints the body below
+# Folded into its results note (11 December 2026): this page is no longer built on its own.
+# Its address redirects to /economics/2026-12-11/, whose method block prints the body below
 # word for word. The body is unchanged and stays under its checksum.
 build:
   render: never

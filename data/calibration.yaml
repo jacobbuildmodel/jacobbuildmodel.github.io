@@ -10,13 +10,13 @@
 #   source      where the result and the confidence were read
 #   sealed      the sealed file to check the confidence against, at the seal commit
 rows:
-  - piece: "/economics/2026-12-09"
+  - piece: "/economics/2026-12-11"
     result: held
     confidence: 70
     words: "At the five CDC voucher launches outside January, hawker"
     source: "content/scorecard.md, line 72"
     sealed: "https://github.com/jacobbuildmodel/coe-analysis/blob/8e9d09f6fa3841a438256cd19d97845ffd2cfde1/cdc/THESIS.md"
-  - piece: "/economics/2026-12-09"
+  - piece: "/economics/2026-12-11"
     result: held
     confidence: 55
     words: "That average would not be in the top 5"
