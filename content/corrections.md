@@ -14,6 +14,30 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **11 December 2026.** [GST rises](/economics/2026-09-08/). Four statements were wrong. (1) January 2024. Was:
+  "Recomputing that month's year-on-year rate on today's series gives 3.11 per cent where 2.9 was published at the
+  time: the revision alone moved the number by 0.21 points, a fifth of the entire official GST effect. The series that
+  would settle it, the 2019-base index published throughout 2024, has been withdrawn from data.gov.sg". The 0.21
+  subtracted the rounded 2.9; on the index levels the 2019-based rate is 2.85 per cent, so the two vintages differ by
+  0.26 points. That difference comes from the new weights and the new samples of items and outlets, is about as large
+  in other months of 2024, and is not a measure of the GST effect, so the comparison is gone. The old basket's step for
+  January 2024 is still printed in the MAS and MTI release of 23 February 2024, and through the same test it does not
+  settle the question either. Now the paragraph gives both rates, says what the difference is, adds that step's
+  estimate (minus 0.71, interval minus 2.08 to plus 0.66; exploratory), and says that what has gone from data.gov.sg is
+  the downloadable 2019-based dataset with its item-level series. Jacob's "What surprised me" carried the same figure
+  and comparison; he wrote the replacement sentences himself. (2) Water. Was: "So the two January moves are the tax and
+  nothing else." The moves, 1.02 and 0.97 per cent, are a little larger than the tax, 0.93. Now they "line up with the
+  tax", and cent rounding of PUB's price of 2.74 dollars a cubic metre is given as the likely reason, not an
+  established one. (3) The power of the headline test. Was: "A single event of this size gives a test with 35 per cent
+  power; reaching the conventional 80 would need four rate changes". Those figures were for a step of 0.93 per cent,
+  and they were also too high: they measured the noise on placebo years that had each helped set their own baseline,
+  which understates it. With each year left out of its own baseline, a 0.93 step gets under 30 per cent; for the 0.66
+  to 0.75 per cent that full pass-through means for the headline index, one event gives 15 to 20 per cent and 80 per
+  cent needs seven to nine. Now the paragraph gives both, and the smallest measured step the test can tell from zero,
+  1.4 per cent. (4) The 2024 forecast. Was: "MTI forecast 2024 headline and core". The release is signed by MAS and MTI
+  together. Now: "MAS and MTI together forecast", with their 2023 release's one-point difference for headline added;
+  the method block and its source list name both issuers too. Numbers changed: 0.21 to 0.26, and the power figures; no
+  result. No sealed prediction, confidence or score changed.
 - **5 December 2026.** [Minimum wage or the Progressive Wage Model](/economics/2026-10-31/). Four sentences said no
   yearly public count of these workers exists. Yearly counts that contain them have been published: the labour force
   tables count wider occupation groups, and the wage survey printed a count of the workers it sampled until 2023. None
