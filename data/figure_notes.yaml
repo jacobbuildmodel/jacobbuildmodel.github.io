@@ -11,7 +11,7 @@
 # A fact not stated anywhere is left out, not supplied. Pure ASCII.
 
 economics:
-  "2026-12-11":
+  "2026-12-12":
     figures:
       "/figs/cdc_chart1_launches.svg": "Source: SingStat Table Builder M213751, Consumer Price Index (2024 as base year), monthly, 2005 to October 2026. Note: hawker prices are the row for hawker centres, food courts, coffee shops and kiosks; restaurant prices are the rows for restaurants, cafes and pubs and for fast-food restaurants, averaged. Usual is the average change over the same calendar months of 2005 to 2021 (2005 to 2020 for December)."
   "2026-08-22":

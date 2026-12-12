@@ -36,7 +36,7 @@ check how often this one does, without reading a single article first.
 
 | Piece | Held | Failed | Neither | Void |
 |---|---|---|---|---|
-| [CDC vouchers](/economics/2026-12-11/) | 2 | 0 | 0 | 1 |
+| [CDC vouchers](/economics/2026-12-12/) | 2 | 0 | 0 | 1 |
 | [The Singapore dollar](/economics/2026-11-14/) | 4 | 1 | 0 | 0 |
 | [Minimum wage or PWM](/economics/2026-10-31/) | 3 | 1 | 0 | 1 |
 | [COE or ERP](/economics/2026-10-17/) | 1 | 2 | 1 | 0 |
@@ -66,8 +66,8 @@ and a flat 50 per cent on everything scores 0.25.
 
 ## CDC vouchers and hawker food prices: did prices step up at the launches?
 
-[Hawker prices did not average 0.5 points above usual against restaurants at 5 CDC voucher launches](/economics/2026-12-11/).
-Sealed 4 December 2026. Revisit 11 December 2027.
+[Hawker prices did not average 0.5 points above usual against restaurants at 5 CDC voucher launches](/economics/2026-12-12/).
+Sealed 4 December 2026. Revisit 12 December 2027.
 
 - **Held.** At the five CDC voucher launches outside January, hawker prices
   would average less than 0.5 percentage points above usual against restaurant
@@ -84,7 +84,7 @@ Sealed 4 December 2026. Revisit 11 December 2027.
   bet that is not scored is left out of the Brier score.
 
 Still open: the fourth bet, that January 2027 will not be the largest January
-on record. It fails only above 0.8438 percentage points, a line published on 11
+on record. It fails only above 0.8438 percentage points, a line published on 12
 December 2026, and is scored on 23 March 2027. I gave it 90 per cent.
 
 ## Tokyo got cheaper. Did Singapore get richer?

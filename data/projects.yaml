@@ -53,9 +53,9 @@ rows:
     theme: Housing
     method: Three sealed predictions; resale prices by distance from the centre
     kind: open
-  - path: /economics/2026-12-11
+  - path: /economics/2026-12-12
     theme: Prices and tax
-    # 11 Dec 2026: the open question became its results note; three of the four sealed predictions are answered,
+    # 12 Dec 2026: the open question became its results note; three of the four sealed predictions are answered,
     # the fourth (January 2027) is due on 23 March 2027
     method: Placebo-month test of monthly hawker prices against restaurant prices at five CDC voucher launches
   - path: /economics/2026-11-14

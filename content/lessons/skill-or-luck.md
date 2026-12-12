@@ -6,8 +6,8 @@ summary: "The first thirteen of my sealed predictions to carry a confidence: eig
 showToc: false
 ---
 
-*Update, 11 December 2026.* Two more confidences have been scored since this note was written, both
-from the [CDC vouchers piece](/economics/2026-12-11/), and both held. The count is now 10 of 15
+*Update, 12 December 2026.* Two more confidences have been scored since this note was written, both
+from the [CDC vouchers piece](/economics/2026-12-12/), and both held. The count is now 10 of 15
 held against 7.59 expected, with a Brier score of 0.174. The note below is as written on 26
 November 2026, about the first thirteen.
 
