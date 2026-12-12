@@ -51,6 +51,15 @@
    A reading surface: one column at the article measure. Parts are set off
    by space and a hairline, never by a box inside a box. */
 .project .post-title { margin-bottom: var(--s3); }
+/* The standfirst (front matter standfirst:, results notes, December 2026): the finding in plain
+   words between the title and the strip. The design system's lead size and face. */
+.project-standfirst {
+  margin: 0 0 var(--s4);
+  font-family: var(--font-serif);
+  font-size: var(--fs-lead);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
 .project-strip {
   margin: 0 0 var(--s5);
   padding: var(--s2) 0;

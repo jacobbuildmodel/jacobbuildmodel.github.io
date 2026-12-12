@@ -3,7 +3,14 @@ title: "CDC vouchers and hawker food prices: did prices step up at the launches?
 date: 2026-12-04
 draft: false
 answerDue: "23 March 2027"
+answered: "/economics/2026-12-12/"
 showToc: false
+# Folded into its results note (12 December 2026): this page is no longer built on its own.
+# Its address redirects to /economics/2026-12-12/, whose method block prints the body below
+# word for word. The body is unchanged and stays under its checksum.
+build:
+  render: never
+  list: never
 summary: "Four predictions, each with a confidence, sealed before the hawker price data was opened. Three are answered once the data is opened; the fourth is due on 23 March 2027."
 repo: "https://github.com/jacobbuildmodel/coe-analysis/tree/8e9d09f6fa3841a438256cd19d97845ffd2cfde1/cdc"
 ---

@@ -4,7 +4,8 @@
      mode "bullets"  the record's own bullets: "<li><strong>Held", Failed,
                      Neither, Void (content/scorecard.md, rendered)
      mode "counts"   a score line from score_of.html: "1 held, 2 failed,
-                     1 in between, 1 void, of 6 sealed"
+                     1 in between, 1 void, of 6 sealed"; "1 still open"
+                     takes the glyph for sealed, not scored yet
    Words are never changed: the glyph is added beside them. */ -}}
 {{- $h := .html }}
 {{- if eq .mode "bullets" }}
@@ -13,7 +14,7 @@
   {{- end }}
 {{- else }}
   {{- $h = htmlEscape $h }}
-  {{- range $word, $state := dict "held" "held" "failed" "failed" "in between" "neither" "void" "void" }}
+  {{- range $word, $state := dict "held" "held" "failed" "failed" "in between" "neither" "void" "void" "still open" "sealed" }}
     {{- $h = replaceRE (printf `(\d+ %s)` $word) (printf `<span class="pillar-count">%s${1}</span>` (partial "pillar.html" $state)) $h }}
   {{- end }}
 {{- end }}

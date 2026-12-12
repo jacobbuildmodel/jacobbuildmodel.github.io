@@ -1,5 +1,5 @@
 ---
-title: "37 sealed predictions: 19 held, 10 failed, 6 in between, 2 void"
+title: "40 sealed predictions: 21 held, 10 failed, 6 in between, 3 void"
 question: "How often has this site been wrong?"
 date: 2026-10-03
 draft: false
@@ -9,13 +9,13 @@ summary: "Every answered prediction this site wrote down and sealed before openi
 # Read by the home page band (layouts/partials/track_record.html). Keep these
 # equal to the counts this page states. brier and brierN stay empty until the
 # page states a Brier score; the band then adds its calibration line.
-sealed: 37
-held: 19
+sealed: 40
+held: 21
 failed: 10
 neither: 6
-void: 2
-brier: 0.179
-brierN: 13
+void: 3
+brier: 0.174
+brierN: 15
 # SMU week, PR A (November 2026): this file is no longer a page of its own.
 # Its body is printed, unchanged, inside "How I work" (/process/) by
 # layouts/shortcodes/record.html, and /scorecard/ is an alias of that page
@@ -27,7 +27,7 @@ build:
 
 > Before any data is opened, each piece writes its predictions into a file called
 > `THESIS.md` and seals it in a dated commit (for the first two pieces, the file's own dated header). This page is what happened next.
-> Of 37 sealed predictions, 19 held, 10 failed, 6 landed in between, and 2 are void.
+> Of 40 sealed predictions, 21 held, 10 failed, 6 landed in between, and 3 are void.
 
 A method that never fails is not being tested. This page exists so that anyone can
 check how often this one does, without reading a single article first.
@@ -36,13 +36,14 @@ check how often this one does, without reading a single article first.
 
 | Piece | Held | Failed | Neither | Void |
 |---|---|---|---|---|
+| [CDC vouchers](/economics/2026-12-12/) | 2 | 0 | 0 | 1 |
 | [The Singapore dollar](/economics/2026-11-14/) | 4 | 1 | 0 | 0 |
 | [Minimum wage or PWM](/economics/2026-10-31/) | 3 | 1 | 0 | 1 |
 | [COE or ERP](/economics/2026-10-17/) | 1 | 2 | 1 | 0 |
 | [HDB loan vs bank loan](/economics/2026-10-03/) | 5 | 3 | 0 | 0 |
 | [HDB affordability](/economics/2026-09-19/) | 5 | 0 | 4 | 0 |
 | [GST rises](/economics/2026-09-08/) | 1 | 3 | 1 | 1 |
-| **Total** | **19** | **10** | **6** | **2** |
+| **Total** | **21** | **10** | **6** | **3** |
 
 **Held** means the sealed prediction survived. **Failed** means it did not, and the
 article says so. **Neither** means the result landed between the pass and fail lines
@@ -53,12 +54,38 @@ broke. A void is not a miss: it is a missing observation, and it counts neither 
 the record.
 Each piece is scored again against newer data twelve months after it is published.
 
+Four sealed predictions are not in the count yet: the three on million-dollar flats, not yet
+scored, and the fourth CDC vouchers bet, scored on 23 March 2027.
+
 **Calibration.** From the COE or ERP piece on, each sealed prediction also carries
-a confidence, written before the data was opened. The first thirteen: 8 of 13 held,
-against 6.34 expected from those confidences. Brier score 0.179, where 0 is perfect
+a confidence, written before the data was opened. The first fifteen: 10 of 15 held,
+against 7.59 expected from those confidences. Brier score 0.174, where 0 is perfect
 and a flat 50 per cent on everything scores 0.25.
 
 {{< calibration >}}
+
+## CDC vouchers and hawker food prices: did prices step up at the launches?
+
+[Hawker prices did not average 0.5 points above usual against restaurants at 5 CDC voucher launches](/economics/2026-12-12/).
+Sealed 4 December 2026. Revisit 12 December 2027.
+
+- **Held.** At the five CDC voucher launches outside January, hawker prices
+  would average less than 0.5 percentage points above usual against restaurant
+  prices, from the month before each launch to the month after. Confidence 70%.
+  Result: 0.2378 percentage points above usual, a rise of 0.26 per cent against
+  a usual 0.02.
+- **Held.** That average would not be in the top 5 per cent of what the same
+  months of the years before the scheme give. Confidence 55%. Result: p = 0.0835.
+  Set against each window's own earlier pace, 0.221 points and p = 0.0709.
+- **Void.** The third bet, that the two January launches without a GST rise
+  would average less than 0.5 percentage points above usual: not scored, as
+  sealed, because the test would catch a step of that size only 45 per cent of
+  the time (0.453), short of the 80 per cent required. I gave it 60 per cent; a
+  bet that is not scored is left out of the Brier score.
+
+Still open: the fourth bet, that January 2027 will not be the largest January
+on record. It fails only above 0.8438 percentage points, a line published on 12
+December 2026, and is scored on 23 March 2027. I gave it 90 per cent.
 
 ## Tokyo got cheaper. Did Singapore get richer?
 
