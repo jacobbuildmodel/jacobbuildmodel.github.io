@@ -15,7 +15,7 @@ only when they correct or clarify something said before. Numbers are never chang
 A fact, number or verdict was wrong.
 
 - **18 December 2026.** Seven pieces. Sentences that were wrong as written. Most had been recorded by the project's own
-  checks in November and were never acted on; six were found by a new read on 17 December 2026. No sealed prediction, confidence or score changed.
+  checks in November and were never acted on; five were found by a new read on 17 December 2026. No sealed prediction, confidence or score changed.
   (1) [COE win rates](/economics/2026-09-05/). The correction of 24 November changed the premium's range from 3.9-fold to
   3.4-fold in one place and left "a factor of 3.9" in another; both now say 3.4. "About 1,777 people bid" now says about 1,777 bids.
   (2) [GST rises](/economics/2026-09-08/). The July 2007 step was given as "1.82 per cent against a mechanical figure of
