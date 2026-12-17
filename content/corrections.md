@@ -19,7 +19,7 @@ A fact, number or verdict was wrong.
   (1) [COE win rates](/economics/2026-09-05/). The correction of 24 November changed the premium's range from 3.9-fold to
   3.4-fold in one place and left "a factor of 3.9" in another; both now say 3.4. "About 1,777 people bid" now says about 1,777 bids.
   (2) [GST rises](/economics/2026-09-08/). The July 2007 step was given as "1.82 per cent against a mechanical figure of
-  1.89"; those are log points, and in per cent they are about 1.83 and 1.90. "Minus 0.01 in every year without a tax change"
+  1.89"; those are differences in logarithms. In per cent they are about 1.83 and 1.90, and the page now gives those. "Minus 0.01 in every year without a tax change"
   is an average across those years. "Three months ... and MAS says several did" now says three to six months and "some did"
   ([MAS, April 2023](https://www.mas.gov.sg/-/media/mas-media-library/publications/macroeconomic-review/2023/apr/mrapr23_chpt_3.pdf), section 3.2). "Roughly a fifth" of the basket carries no GST now says "a fifth to three tenths", as the page's
   opening does. "No water price changed in any January" now says PUB's own tariff: the price households paid did change, by the tax.
