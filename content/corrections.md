@@ -15,25 +15,25 @@ only when they correct or clarify something said before. Numbers are never chang
 A fact, number or verdict was wrong.
 
 - **18 December 2026.** Seven pieces. Sentences that were wrong as written. Most had been recorded by the project's own
-  checks in November and were never acted on; six were found by a new read on 17 December 2026. A list now holds every
-  such finding until its sentence is gone or is kept for a stated reason. No sealed prediction, confidence or score changed.
+  checks in November and were never acted on; six were found by a new read on 17 December 2026. No sealed prediction, confidence or score changed.
   (1) [COE win rates](/economics/2026-09-05/). The correction of 24 November changed the premium's range from 3.9-fold to
-  3.4-fold in one place and left "a factor of 3.9" in another; both now say 3.4. "About 1,777 people bid" now says 1,777 bids.
+  3.4-fold in one place and left "a factor of 3.9" in another; both now say 3.4. "About 1,777 people bid" now says about 1,777 bids.
   (2) [GST rises](/economics/2026-09-08/). The July 2007 step was given as "1.82 per cent against a mechanical figure of
   1.89"; those are log points, and in per cent they are about 1.83 and 1.90. "Minus 0.01 in every year without a tax change"
   is an average across those years. "Three months ... and MAS says several did" now says three to six months and "some did"
   ([MAS, April 2023](https://www.mas.gov.sg/-/media/mas-media-library/publications/macroeconomic-review/2023/apr/mrapr23_chpt_3.pdf), section 3.2). "Roughly a fifth" of the basket carries no GST now says "a fifth to three tenths", as the page's
   opening does. "No water price changed in any January" now says PUB's own tariff: the price households paid did change, by the tax.
   (3) [HDB affordability](/economics/2026-09-19/). "The cheapest year in more than a decade" and "the best deal available in twelve
-  years" reached back before 2013, where the data start. "Singapore is unusual in that the cost of borrowing has not moved" holds for
-  HDB's own loan rate only. "Grants as the only lever that moved" left out the loan-to-value cap, which the same section shows moving.
+  years" reached back before 2013, where the years measured start. "Singapore is unusual in that the cost of borrowing has not moved" holds for
+  HDB's own loan rate only, and "here that rescue was never available" now says so too. "Grants as the only lever that moved" left out the loan-to-value cap, which the same section shows moving.
   "Every other threshold in the system has moved" is not so: the repayment limit did not.
   (4) [The COE quota](/economics/2026-08-22/). "Whether they can remove a third of the people" contradicted the table above
   it: halving premiums takes nine in ten. "Five untouched records" were four untouched and one corrected.
   (5) [Motorcycle COEs](/economics/2026-09-12/). Premiums "have been falling since" 2022 is wrong for 2026, when they rose; they
   have stayed below the 2022 peak. (6) [COE or ERP](/economics/2026-10-17/). The page said "the measure throughout" is road
   speed; the third bet measures how far each car is driven. (7) [Minimum wage or the Progressive Wage Model](/economics/2026-10-31/). The summary said
-  pay "sat exactly on the ladder's first rung"; the page says so for three of the four years compared. Numbers changed:
+  pay "sat exactly on the ladder's first rung"; the page says so for three of the four years compared, and so
+  now do the summary and a section heading. Numbers changed:
   those named here.
 - **11 December 2026.** [GST rises](/economics/2026-09-08/). Four statements were wrong. (1) January 2024. Was:
   "Recomputing that month's year-on-year rate on today's series gives 3.11 per cent where 2.9 was published at the
