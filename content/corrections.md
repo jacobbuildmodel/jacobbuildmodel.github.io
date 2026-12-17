@@ -15,7 +15,7 @@ only when they correct or clarify something said before. Numbers are never chang
 A fact, number or verdict was wrong.
 
 - **18 December 2026.** Seven pieces. Sentences that were wrong as written. Most had been recorded by the project's own
-  checks in November and were never acted on; five were found by a new read on 17 December 2026. No sealed prediction, confidence or score changed.
+  checks in November and were never acted on; six were found by new reads on 17 December 2026. No sealed prediction, confidence or score changed.
   (1) [COE win rates](/economics/2026-09-05/). The correction of 24 November changed the premium's range from 3.9-fold to
   3.4-fold in one place and left "a factor of 3.9" in another; both now say 3.4. "About 1,777 people bid" now says about 1,777 bids.
   (2) [GST rises](/economics/2026-09-08/). The July 2007 step was given as "1.82 per cent against a mechanical figure of
@@ -30,7 +30,7 @@ A fact, number or verdict was wrong.
   (4) [The COE quota](/economics/2026-08-22/). "Whether they can remove a third of the people" contradicted the table above
   it: halving premiums takes nine in ten. "Five untouched records" were four untouched and one corrected.
   (5) [Motorcycle COEs](/economics/2026-09-12/). Premiums "have been falling since" 2022 is wrong for 2026, when they rose; they
-  have stayed below the 2022 peak. (6) [COE or ERP](/economics/2026-10-17/). The page said "the measure throughout" is road
+  have stayed below the 2022 peak; and "the number of people bidding" now says the number of bids, as the rest of the page does. (6) [COE or ERP](/economics/2026-10-17/). The page said "the measure throughout" is road
   speed; the third bet measures how far each car is driven. (7) [Minimum wage or the Progressive Wage Model](/economics/2026-10-31/). The summary said
   pay "sat exactly on the ladder's first rung"; the page says so for three of the four years compared, and so
   now do the summary and a section heading. Numbers changed:
@@ -199,7 +199,7 @@ A fact, number or verdict was wrong.
   premium on their own: in the nine years since 2010 when bids grew faster than the quota, the
   premium fell in four." The section's heading says the same. Numbers changed: no result; the
   count in the new sentence comes from the yearly averages of the same bidding records.
-- **10 November 2026.** [How I work](/process/). Three statements were wrong, were corrected on this date, and were not listed here until
+- **10 November 2026.** [How I work](/process/) and this page. Three statements were wrong, were corrected on this date, and were not listed here until
   18 December 2026. "Every prediction carries a number": 8 of the 31 then scored carried a confidence. "Next to it sits a page for
   researchers with everything the article leaves out": no published article had one. "Every change to a published page is listed here":
   several were not. Numbers changed: none.
