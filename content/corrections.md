@@ -15,7 +15,7 @@ only when they correct or clarify something said before. Numbers are never chang
 A fact, number or verdict was wrong.
 
 - **22 December 2026.** Six pieces. Sentences that said more than the page or its source supports. The project's own checks
-  recorded those in (1) to (4) in November and those in (5) and (6) on 21 December; each has now been ruled on. No sealed prediction, confidence or score changed.
+  recorded those in (1) to (4) in November and those in (5) and (6) on 21 December; each has now been ruled on. Lines nearby with the same faults, found while these were checked, are corrected too. No sealed prediction, confidence or score changed.
   (1) [GST rises](/economics/2026-09-08/). A section heading and a chart caption said that in the prices that hold still "the two tax years are the
   only two that move". In the other years the median runs from minus 0.19 to plus 0.16, not zero. Both now say that the two largest January moves came
   in the two tax years, and "it gives approximately zero every time" now gives that range. The section also now says that imputed
