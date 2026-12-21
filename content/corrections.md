@@ -14,8 +14,8 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
-- **22 December 2026.** Four pieces. Sentences that said more than the page or its source supports. The project's own checks
-  recorded all of them in November; each has now been ruled on. No sealed prediction, confidence or score changed.
+- **22 December 2026.** Six pieces. Sentences that said more than the page or its source supports. The project's own checks
+  recorded those in (1) to (4) in November and those in (5) and (6) on 21 December; each has now been ruled on. No sealed prediction, confidence or score changed.
   (1) [GST rises](/economics/2026-09-08/). A section heading and a chart caption said that in the prices that hold still "the two tax years are the
   only two that move". In the other years the median runs from minus 0.19 to plus 0.16, not zero. Both now say that the two largest January moves came
   in the two tax years, and "it gives approximately zero every time" now gives that range. The section also now says that imputed
@@ -36,7 +36,15 @@ A fact, number or verdict was wrong.
   by October 2022 it was 2.46. The sentence
   and a chart caption now give the years and the levels. The page called an official SIBOR history "the one open item"
   that could measure the SORA-for-SIBOR bias. MAS's own three-month interbank rate, which MAS published until the end of 2013, would
-  measure part of it. The page now says so, and that it did not use that rate. Numbers changed: none; some are added.
+  measure part of it. The page now says so, and that it did not use that rate.
+  (5) [Motorcycle COEs](/economics/2026-09-12/). The summary said that car premiums were at or near a record and that motorcycle premiums "have come
+  down 17% since" 2022. The 17% is across 2025 and 2026 together; the car premiums are for 2026. Like for like, by yearly average to August 2026, motorcycle
+  premiums were 14% below 2022, and the summary now says that. The correction of 19 December, below, fixed the body and missed the summary.
+  "About $9,100 now" was the average across 2025 and 2026, not the premium now, and the sentence now says so.
+  (6) [COE win rates](/economics/2026-09-05/). "Nearly quadrupled", said three times of the Category A premium, sets the average of 2010 against 2026 to August; against
+  the full year 2025 it is 3.4-fold. The page did not say which. All three places now name the two years. In the summary, "that share barely
+  moved" now gives the share in the same two years, 69% and 65%.
+  Numbers changed: 17% to 14% in the motorcycle summary, and "about $9,100" to $9,133; some others are added.
 - **19 December 2026.** Seven pieces and this page. Sentences that were wrong as written. Most had been recorded by the project's own
   checks in November and were never acted on, and one had been checked then and kept; nine were found by new reads on 17 December 2026. No sealed prediction, confidence or score changed.
   (1) [COE win rates](/economics/2026-09-05/). The correction of 24 November changed the premium's range from 3.9-fold to
