@@ -32,10 +32,11 @@ A fact, number or verdict was wrong.
   the reason is not tested.
   (3) [HDB affordability](/economics/2026-09-19/). The income ceiling "moved from 12,000 to 14,000 and then to 16,000" gave no dates. The second
   step is for applications from 24 August 2026, after the years measured. The sentence now says so, and says which purchases the ceiling covers.
-  (4) [The HDB loan](/economics/2026-10-03/). "Far below 2.6 per cent for more than a decade", of compounded SORA, holds for 2010 to 2021; by October 2022 it was 2.46. The sentence
-  and a chart caption now give the years and the levels. "An official SIBOR history is the one open item" that could measure the
-  SORA-for-SIBOR bias left out MAS's own three-month interbank rate, which is public to the end of 2013 and would measure part of
-  it. The page now says so, and that it did not use that rate. Numbers changed: none; those added are named here.
+  (4) [The HDB loan](/economics/2026-10-03/). "Far below 2.6 per cent for more than a decade", of compounded SORA, holds for 2010 to 2021, when the highest was 1.72;
+  by October 2022 it was 2.46. The sentence
+  and a chart caption now give the years and the levels. The page called an official SIBOR history "the one open item"
+  that could measure the SORA-for-SIBOR bias. MAS's own three-month interbank rate, which MAS published until the end of 2013, would
+  measure part of it. The page now says so, and that it did not use that rate. Numbers changed: none; some are added.
 - **19 December 2026.** Seven pieces and this page. Sentences that were wrong as written. Most had been recorded by the project's own
   checks in November and were never acted on, and one had been checked then and kept; nine were found by new reads on 17 December 2026. No sealed prediction, confidence or score changed.
   (1) [COE win rates](/economics/2026-09-05/). The correction of 24 November changed the premium's range from 3.9-fold to
