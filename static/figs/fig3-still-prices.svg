@@ -59,6 +59,6 @@
   <text class="lbl mut" fill="#717171" x="451.7" y="256" text-anchor="middle">26</text>
   <text class="lbl mut" fill="#717171" x="46" y="16">median excess January move in log points,</text>
   <text class="lbl mut" fill="#717171" x="46" y="34">the prices that otherwise hold still</text>
-  <text class="lbl mut" fill="#717171" x="46" y="288">Every other January averages -0.01.</text>
+  <text class="lbl mut" fill="#717171" x="46" y="288">The other Januaries average -0.01.</text>
   <text class="lbl mut" fill="#717171" x="46" y="306">The two GST years are +0.68 and +0.45.</text>
 </svg>
