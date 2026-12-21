@@ -14,6 +14,28 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **22 December 2026.** Four pieces. Sentences that said more than the page or its source supports. The project's own checks
+  recorded all of them in November; each has now been ruled on. No sealed prediction, confidence or score changed.
+  (1) [GST rises](/economics/2026-09-08/). A section heading and a chart caption said that in the prices that hold still "the two tax years are the
+  only two that move". In the other years the median runs from minus 0.19 to plus 0.16, not zero. Both now say that the two largest January moves came
+  in the two tax years, and "it gives approximately zero every time" now gives that range. The section also now says that imputed
+  rentals, which carry no GST, moved about as much as the median in the same two Januaries, so not all of the median's move need be the tax.
+  "Across those 32" and the chart said that one set of 32 series was used throughout. The set is chosen again for each year: 32
+  series in both tax years, 16 to 34 in the others. MAS's April 2023 review "footnotes the first one the same way" is not so: MAS called full
+  pass-through an assumption for the 2024 rise and an estimate for the 2023 rise. The paragraph now quotes both, and "an assumption in a forecast", in the first
+  paragraph and a heading, now reads "part of a forecast". "The file was not edited afterwards" is true, but the page did not say
+  that several of the sealed tests were not run exactly as written. It now says how: three were run on All Items, not on the
+  GST-liable aggregate; the placebo test was first run on fifteen Januaries, not five; and the test for categories that
+  over-shoot used a different rule for chance results.
+  (2) [The two COE rounds](/economics/2026-08-29/). "What did work was a rule fixed in advance ... because it removed the temptation to wait for a
+  better week" gave a reason the page never tested. It now says that the rule came out ahead in Categories A, B and E and not in C and D, and that
+  the reason is not tested.
+  (3) [HDB affordability](/economics/2026-09-19/). The income ceiling "moved from 12,000 to 14,000 and then to 16,000" gave no dates. The second
+  step is for applications from 24 August 2026, after the years measured. The sentence now says so, and says which purchases the ceiling covers.
+  (4) [The HDB loan](/economics/2026-10-03/). "Far below 2.6 per cent for more than a decade", of compounded SORA, holds for 2010 to 2021; by October 2022 it was 2.46. The sentence
+  and a chart caption now give the years and the levels. "An official SIBOR history is the one open item" that could measure the
+  SORA-for-SIBOR bias left out MAS's own three-month interbank rate, which is public to the end of 2013 and would measure part of
+  it. The page now says so, and that it did not use that rate. Numbers changed: none; those added are named here.
 - **19 December 2026.** Seven pieces and this page. Sentences that were wrong as written. Most had been recorded by the project's own
   checks in November and were never acted on, and one had been checked then and kept; nine were found by new reads on 17 December 2026. No sealed prediction, confidence or score changed.
   (1) [COE win rates](/economics/2026-09-05/). The correction of 24 November changed the premium's range from 3.9-fold to
