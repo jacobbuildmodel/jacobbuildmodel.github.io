@@ -17,8 +17,8 @@ A fact, number or verdict was wrong.
 - **22 December 2026.** [The COE quota](/economics/2026-08-22/) and [its lesson](/lessons/fixed-quota-coe/). A test was run on the wrong dates, and an argument that rested on it is withdrawn.
   The page asked how far past prices, by feeding back into the quota, could bias its main estimate. It said that 83% of the movement in the Category A quota
   happens inside a single announcement by the Land Transport Authority (LTA), where prices cannot have touched it. The code split the
-  data by calendar quarter. LTA's bidding periods start in February, May, August and November, and until January 2014 most of them lasted six months, so
-  most of that movement crossed an announcement. On LTA's own dates the share is 10%.
+  data by calendar quarter. LTA's bidding periods start in February, May, August and November, in the middle of a calendar quarter, so
+  the jump that comes with a new announcement was counted as movement inside one. On LTA's own dates the share is 10%.
   Withdrawn: the 83%; the estimate of -0.153 "so that only quotas published together are compared"; "a weaker lever, not a stronger one"; "closer to 99%" more
   certificates for a 10% lower premium; and "somewhere around -0.15 to -0.30". On the right dates the same comparison is too loose to check the main estimate for Category A, and the page now prints it for all five categories.
   Two more defences were weaker than the page said. The formula has averaged deregistrations over twelve months only since February 2023; before that it
