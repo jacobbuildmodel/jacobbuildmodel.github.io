@@ -52,8 +52,9 @@ A fact, number or verdict was wrong.
   (7) [The COE quota](/economics/2026-08-22/). "The premium is high because more people are willing and able to pay" gave a reason that the project
   did not measure, as the same page says. The page now says that the Category A quota rose by 62% from 2010 to 2026 to August, so a smaller quota is
   not why the premium is higher than in 2010; that more bids came in, and the price that clears them is higher; and that why bidders offer more is not measured.
-  In the sentence before, "because demand moved further and faster than supply did" gave the same reason and is cut. The sentence after began "Which" and
-  now begins "The finding".
+  In the sentence before, "because demand moved further and faster than supply did" is cut too, because demand was not measured. The sentence after began "Which" and
+  now begins "The finding". Two more sentences, one on the quota page and one on the motorcycle page, said that demand outran the quota. The first is
+  cut, and the second now compares only how far the two premiums move with the quota.
   Numbers changed: 17% to 14% in the motorcycle summary, and "about $9,100" to $9,133; some others are added.
 - **19 December 2026.** Seven pieces and this page. Sentences that were wrong as written. Most had been recorded by the project's own
   checks in November and were never acted on, and one had been checked then and kept; nine were found by new reads on 17 December 2026. No sealed prediction, confidence or score changed.
