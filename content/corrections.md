@@ -54,7 +54,8 @@ A fact, number or verdict was wrong.
   not why the premium is higher than in 2010; that more bids came in, and the price that clears them is higher; and that why bidders offer more is not measured.
   In the sentence before, "because demand moved further and faster than supply did" is cut too, because demand was not measured. The sentence after began "Which" and
   now begins "The finding". Two more sentences, one on the quota page and one on the motorcycle page, said that demand outran the quota. The first is
-  cut, and the second now compares only how far the two premiums move with the quota.
+  cut. The second now compares only how far the two premiums move with the quota. Before it, "The quota is not a weak lever everywhere" is cut, and "That is the
+  useful correction to the earlier piece" now says that the earlier piece called the quota a weak lever on its Category A estimate.
   Numbers changed: 17% to 14% in the motorcycle summary, and "about $9,100" to $9,133; some others are added.
 - **19 December 2026.** Seven pieces and this page. Sentences that were wrong as written. Most had been recorded by the project's own
   checks in November and were never acted on, and one had been checked then and kept; nine were found by new reads on 17 December 2026. No sealed prediction, confidence or score changed.
