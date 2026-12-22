@@ -14,8 +14,8 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
-- **22 December 2026.** Six pieces. Sentences that said more than the page or its source supports. The project's own checks
-  recorded those in (1) to (4) in November and those in (5) and (6) on 21 December; each has now been ruled on. Lines nearby with the same faults, found while these were checked, are corrected too. No sealed prediction, confidence or score changed.
+- **22 December 2026.** Seven pieces. Sentences that said more than the page or its source supports. The project's own checks
+  recorded those in (1) to (4) and (7) in November and those in (5) and (6) on 21 December; each has now been ruled on. Lines nearby with the same faults, found while these were checked, are corrected too. No sealed prediction, confidence or score changed.
   (1) [GST rises](/economics/2026-09-08/). A section heading and a chart caption said that in the prices that hold still "the two tax years are the
   only two that move". In the other years the median runs from minus 0.19 to plus 0.16, not zero. Both now say that the median January move was largest
   in the two tax years, and "it gives approximately zero every time" now gives that range. The section also now says that imputed
@@ -49,6 +49,11 @@ A fact, number or verdict was wrong.
   the full year 2025 it is 3.4-fold. The page did not say which. All three places now name the two years. In the summary, "that share barely
   moved" now gives the share in the same two years, 69% and 65%. "Because the price did the adjusting instead" gave a cause the file cannot show; the page now says only that the price moved far more than the share of bids that won.
   "The queue stayed roughly the same length" is cut: about 360 Category A bids failed in an average exercise in 2010, and about 730 in 2026 to August.
+  (7) [The COE quota](/economics/2026-08-22/). "The premium is high because more people are willing and able to pay" gave a reason that the project
+  did not measure, as the same page says. The page now says that the Category A quota rose by 62% from 2010 to 2026 to August, so a smaller quota is
+  not why the premium is higher than in 2010; that more bids came in, and the price that clears them is higher; and that why bidders offer more is not measured.
+  In the sentence before, "because demand moved further and faster than supply did" gave the same reason and is cut. The sentence after began "Which" and
+  now begins "The finding".
   Numbers changed: 17% to 14% in the motorcycle summary, and "about $9,100" to $9,133; some others are added.
 - **19 December 2026.** Seven pieces and this page. Sentences that were wrong as written. Most had been recorded by the project's own
   checks in November and were never acted on, and one had been checked then and kept; nine were found by new reads on 17 December 2026. No sealed prediction, confidence or score changed.
