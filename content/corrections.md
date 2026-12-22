@@ -20,7 +20,7 @@ A fact, number or verdict was wrong.
   data by calendar quarter. LTA's bidding periods start in February, May, August and November, in the middle of a calendar quarter, so
   the jump that comes with a new announcement was counted as movement inside one. On LTA's own dates the share is 10%.
   Withdrawn: the 83%; the estimate of -0.153 "so that only quotas published together are compared"; "a weaker lever, not a stronger one"; "closer to 99%" more
-  certificates for a 10% lower premium; "somewhere around -0.15 to -0.30"; and "a cleaner natural experiment than any regression here", of a swing that spans twelve bidding periods. On the right dates the same comparison is too loose to check the main estimate for Category A, and the page now prints it for all five categories.
+  certificates for a 10% lower premium; "somewhere around -0.15 to -0.30"; and "a cleaner natural experiment than any regression here", of a swing that spans twelve bidding periods. On the right dates the comparison behind -0.153 is too loose to check the main estimate for Category A, and the page now prints it for all five categories.
   Two more defences were weaker than the page said. The formula has averaged deregistrations over twelve months only since February 2023; before that it
   used the previous six months or the previous quarter. And the test that found no effect of past prices left out the shortest delays; its
   p-value for Category A was 0.61, and with them it is 0.45 or 0.06, depending on how many are added. "A channel too small to detect is also too small to generate a large bias" is cut.
