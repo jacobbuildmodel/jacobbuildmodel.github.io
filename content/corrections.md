@@ -20,13 +20,13 @@ A fact, number or verdict was wrong.
   data by calendar quarter. LTA's bidding periods start in February, May, August and November, in the middle of a calendar quarter, so
   the jump that comes with a new announcement was counted as movement inside one. On LTA's own dates the share is 10%.
   Withdrawn: the 83%; the estimate of -0.153 "so that only quotas published together are compared"; "a weaker lever, not a stronger one"; "closer to 99%" more
-  certificates for a 10% lower premium; and "somewhere around -0.15 to -0.30". On the right dates the same comparison is too loose to check the main estimate for Category A, and the page now prints it for all five categories.
+  certificates for a 10% lower premium; "somewhere around -0.15 to -0.30"; and "a cleaner natural experiment than any regression here", of a swing that spans twelve bidding periods. On the right dates the same comparison is too loose to check the main estimate for Category A, and the page now prints it for all five categories.
   Two more defences were weaker than the page said. The formula has averaged deregistrations over twelve months only since February 2023; before that it
   used the previous six months or the previous quarter. And the test that found no effect of past prices left out the shortest delays; its
   p-value for Category A was 0.61, and with them it is 0.45 or 0.06, depending on how many are added. "A channel too small to detect is also too small to generate a large bias" is cut.
   The page also said that the quota is announced before the quarter begins and that not one certificate is added in it. The correction of 20 November, below, said that the argument needs only the first of these, "which holds". It does not quite hold: unused certificates return a month
   later, and twice in 2023 LTA raised the quota part-way through a period. It is fixed for each exercise before the bids come in, and the page and the lesson now say that.
-  What this changes: the page said that the bias in its main estimate was bounded. It now says that the size of the bias is not known. Sentences
+  What this changes: the page said that the bias in its main estimate was bounded. It now says that neither the size nor the direction of any bias is known. Sentences
   in the summary, the first paragraph, "In short" and the method block that gave the size of the lever, or what the auction shows or solves, are now tied to the estimate or cut back.
   What it does not change: the main estimate (-0.30), the 14% and the 41%, which never used the split, and the answer, since the Category A quota rose by 62%.
   Numbers changed: 83% to 10% on the page, and in the lesson to "about nine-tenths" of the movement coming with a new announcement; and the share of variance, joint tests and fixed-effects tables in the method block.
