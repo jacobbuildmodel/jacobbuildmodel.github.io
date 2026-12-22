@@ -15,21 +15,21 @@ only when they correct or clarify something said before. Numbers are never chang
 A fact, number or verdict was wrong.
 
 - **22 December 2026.** [The COE quota](/economics/2026-08-22/) and [its lesson](/lessons/fixed-quota-coe/). A test was run on the wrong dates, and an argument that rested on it is withdrawn.
-  The page asked whether past prices feed back into the quota. It said that 83% of the movement in the Category A quota
+  The page asked how far past prices, by feeding back into the quota, could bias its main estimate. It said that 83% of the movement in the Category A quota
   happens inside a single announcement by the Land Transport Authority (LTA), where prices cannot have touched it. The code split the
-  data by calendar quarter. LTA's bidding periods start in February, May, August and November, and most of them lasted six months until January 2014, so
+  data by calendar quarter. LTA's bidding periods start in February, May, August and November, and until January 2014 most of them lasted six months, so
   most of that movement crossed an announcement. On LTA's own dates the share is 10%.
   Withdrawn: the 83%; the estimate of -0.153 "so that only quotas published together are compared"; "a weaker lever, not a stronger one"; "closer to 99%" more
-  certificates for a 10% lower premium; and "somewhere around -0.15 to -0.30". On the right dates the same comparison is too imprecise to use, and the page gives it in full.
+  certificates for a 10% lower premium; and "somewhere around -0.15 to -0.30". On the right dates the same comparison is too loose to check the main estimate for Category A, and the page now prints it for all five categories.
   Two more defences were weaker than the page said. The formula has averaged deregistrations over twelve months only since February 2023; before that it
-  used the previous six months or the previous quarter. And the test that found no effect of past prices left out the shortest delays; with them the
-  p-value runs from 0.06 to 0.61. "A channel too small to detect is also too small to generate a large bias" is cut.
-  The page also said that the quota is fixed for the whole quarter, and the correction of 20 November, below, said that this holds. It does not quite: unused certificates return a month
+  used the previous six months or the previous quarter. And the test that found no effect of past prices left out the shortest delays; its
+  p-value for Category A was 0.61, and with them it is 0.45 or 0.06, depending on how many are added. "A channel too small to detect is also too small to generate a large bias" is cut.
+  The page also said that the quota is announced before the quarter begins and that not one certificate is added in it. The correction of 20 November, below, said that the argument needs only the first of these, "which holds". It does not quite hold: unused certificates return a month
   later, and twice in 2023 LTA raised the quota part-way through a period. It is fixed for each exercise before the bids come in, and the page and the lesson now say that.
-  What this changes: the page said that the bias in its main estimate was bounded. It now says that the size of the bias is not known. Four
-  sentences that gave the size of the lever, or what the auction shows or solves, are now tied to the estimate or cut back.
+  What this changes: the page said that the bias in its main estimate was bounded. It now says that the size of the bias is not known. Sentences
+  in the summary, the first paragraph, "In short" and the method block that gave the size of the lever, or what the auction shows or solves, are now tied to the estimate or cut back.
   What it does not change: the main estimate (-0.30), the 14% and the 41%, which never used the split, and the answer, since the Category A quota rose by 62%.
-  Numbers changed: 83% to 10% in both places, and the share of variance, joint tests and fixed-effects tables in the method block.
+  Numbers changed: 83% to 10% on the page, and in the lesson to "about nine-tenths" of the movement coming with a new announcement; and the share of variance, joint tests and fixed-effects tables in the method block.
 - **22 December 2026.** Seven pieces. Sentences that said more than the page or its source supports. The project's own checks
   recorded those in (1) to (4) and (7) in November and those in (5) and (6) on 21 December; each has now been ruled on. Lines nearby with the same faults, found while these were checked, are corrected too. No sealed prediction, confidence or score changed.
   (1) [GST rises](/economics/2026-09-08/). A section heading and a chart caption said that in the prices that hold still "the two tax years are the
