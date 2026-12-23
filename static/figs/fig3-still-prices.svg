@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="Bar chart of the median excess January price move, in log points, among the 32 consumer price index series whose January movement is otherwise very small, for each year from 2010 to 2026. Every non-GST year lies between minus 0.19 and plus 0.16, averaging minus 0.01 with a standard deviation across years of 0.08. The two GST years stand far above the rest: January 2023 at plus 0.68 and January 2024 at plus 0.45, which are 8.2 and 5.5 standard deviations above the non-GST average and the two largest values in the seventeen years shown." style="max-width:100%;height:auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="Bar chart of the median excess January price move, in log points, among the consumer price index series whose January movement is otherwise very small (32 in both GST years, 16 to 34 in the others), for each year from 2010 to 2026. Every non-GST year lies between minus 0.19 and plus 0.16, averaging minus 0.01 with a standard deviation across years of 0.08. The two GST years stand far above the rest: January 2023 at plus 0.68 and January 2024 at plus 0.45, which are 8.2 and 5.5 standard deviations above the non-GST average and the two largest values in the seventeen years shown." style="max-width:100%;height:auto">
   <style>
     :root{--fig-ink:#0b0b0b;--fig-ink-2:#52514e;--fig-ink-3:#717171;--fig-rule:#e2e1dd;
       --fig-surface:#fcfcfa;--fig-subject:#2873ce;--fig-context:#707379;}
@@ -58,7 +58,7 @@
   <rect class="ctx" fill="#707379" x="444.1" y="180.6" width="15.2" height="1.4"/>
   <text class="lbl mut" fill="#717171" x="451.7" y="256" text-anchor="middle">26</text>
   <text class="lbl mut" fill="#717171" x="46" y="16">median excess January move in log points,</text>
-  <text class="lbl mut" fill="#717171" x="46" y="34">the 32 prices that otherwise hold still</text>
-  <text class="lbl mut" fill="#717171" x="46" y="288">Every other January averages -0.01.</text>
+  <text class="lbl mut" fill="#717171" x="46" y="34">the prices that otherwise hold still</text>
+  <text class="lbl mut" fill="#717171" x="46" y="288">The other Januaries average -0.01.</text>
   <text class="lbl mut" fill="#717171" x="46" y="306">The two GST years are +0.68 and +0.45.</text>
 </svg>
