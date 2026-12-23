@@ -8,14 +8,14 @@ showToc: false
 
 A Certificate of Entitlement is the right to register a vehicle in Singapore and use it for ten
 years. The Land Transport Authority decides how many certificates exist and publishes the number
-three months at a time, shortly before each quarter begins. That one design choice makes the COE
+shortly before each bidding period begins, usually for three months at a time. That one design choice makes the COE
 auction the cleanest lesson in supply and demand I have worked on.
 
 ## Supply is fixed before anyone bids
 
-In most markets a higher price draws out more supply. Here it cannot. Every bidding exercise inside
-a quarter faces a quota that was announced before the quarter began. No matter how high the price
-climbs, not one extra certificate appears. Drawn on a chart, supply is a vertical line.
+In most markets a higher price draws out more supply. Here it cannot. The quota for each bidding
+exercise is settled before that exercise opens. No matter how high the bids go, not one extra
+certificate appears in it. Drawn on a chart, supply is a vertical line.
 
 ## So the price traces demand
 
@@ -50,9 +50,9 @@ called the remainder demand; I have not measured demand itself. Incomes, populat
 foreign buyers and changing preferences all sit in that remainder together.
 
 The quota is also not perfectly fixed over longer spans. It is built from deregistrations, and
-owners keep cars longer when premiums are high, which shrinks a later quota. That path is bounded:
-83% of the movement in the Category A quota happens inside a single announcement, where prices in
-that quarter cannot have touched it. And the method has least to say about the years people care
+owners keep cars longer when premiums are high, which shrinks a later quota. How far that path bends
+the estimate is not known: about nine-tenths of the movement in the Category A quota comes with a new
+announcement, after past prices have had time to act. And the method has least to say about the years people care
 about most: in 2023 to 2026 the estimate cannot be told from zero.
 
 ## What I would test next
