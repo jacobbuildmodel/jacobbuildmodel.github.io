@@ -14,7 +14,7 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
-- **22 December 2026.** [The COE quota](/economics/2026-08-22/) and [its lesson](/lessons/fixed-quota-coe/). A test was run on the wrong dates, and an argument that rested on it is withdrawn.
+- **23 December 2026.** [The COE quota](/economics/2026-08-22/) and [its lesson](/lessons/fixed-quota-coe/). A test was run on the wrong dates, and an argument that rested on it is withdrawn.
   The page asked how far past prices, by feeding back into the quota, could bias its main estimate. It said that 83% of the movement in the Category A quota
   happens inside a single announcement by the Land Transport Authority (LTA), where prices cannot have touched it. The code split the
   data by calendar quarter. LTA's bidding periods start in February, May, August and November, in the middle of a calendar quarter, so
@@ -30,7 +30,7 @@ A fact, number or verdict was wrong.
   in the summary, the first paragraph, "In short" and the method block that gave the size of the lever, or what the auction shows or solves, are now tied to the estimate or cut back.
   What it does not change: the main estimate (-0.30), the 14% and the 41%, which never used the split, and the answer, since the Category A quota rose by 62%.
   Numbers changed: 83% to 10% on the page, and in the lesson to "about nine-tenths" of the movement coming with a new announcement; and the share of variance, joint tests and fixed-effects tables in the method block.
-- **22 December 2026.** Seven pieces. Sentences that said more than the page or its source supports. The project's own checks
+- **23 December 2026.** Seven pieces. Sentences that said more than the page or its source supports. The project's own checks
   recorded those in (1) to (4) and (7) in November and those in (5) and (6) on 21 December; each has now been ruled on. Lines nearby with the same faults, found while these were checked, are corrected too. No sealed prediction, confidence or score changed.
   (1) [GST rises](/economics/2026-09-08/). A section heading and a chart caption said that in the prices that hold still "the two tax years are the
   only two that move". In the other years the median runs from minus 0.19 to plus 0.16, not zero. Both now say that the median January move was largest
