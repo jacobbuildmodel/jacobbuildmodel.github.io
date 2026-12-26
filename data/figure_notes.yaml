@@ -16,6 +16,7 @@ economics:
       "/figs/cdc_chart1_launches.svg": "Source: SingStat Table Builder M213751, Consumer Price Index (2024 as base year), monthly, 2005 to October 2026. Note: hawker prices are the row for hawker centres, food courts, coffee shops and kiosks; restaurant prices are the rows for restaurants, cafes and pubs and for fast-food restaurants, averaged. Usual is the average change over the same calendar months of 2005 to 2021 (2005 to 2020 for December)."
   "2026-08-22":
     changelog:
+      - "27 December 2026: headline changed (see Corrections); no number changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
       - "26 December 2026: the publication day printed on this page corrected from 22 August to 26 August 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: the share of the Category A quota's movement that falls inside one LTA announcement was worked out by calendar quarter, not by LTA's bidding periods. It is 10%, not 83%. The estimate of -0.153, which used the same split, is withdrawn with the figures drawn from it, and the page now says that the size and direction of any bias are not known (see Corrections); the main estimate did not change."
@@ -104,6 +105,7 @@ economics:
       "/figs/chart2_breakeven_by_start_year.svg": "Source: MAS, SORA and SGS yields, monthly, via data.gov.sg; CPF Board, CPF Interest Rates history, and HDB, Interest Rate for HDB Housing Loan; loan start years 2010 to 2025. Note: a fixed S$400,000 principal over 25 years."
   "2026-10-17":
     changelog:
+      - "27 December 2026: two statements corrected: records of ERP rates from before mid-2018 do exist, and that half of the case for COE was not tested, not untestable; the summary and opening now say how far peak speeds moved (see Corrections); no result changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
       - "19 December 2026: one sentence corrected: the third bet measures driving, not road speed (see Corrections); no result changed."
       - "24 November 2026: title and summary corrected: cars per lane rose about a quarter, but each car was driven about a fifth less (see Corrections); no result changed."

@@ -83,7 +83,7 @@ I do not want AI agents that merely follow instructions or produce summaries. I 
 research ecosystem that can investigate independently, identify questions I have overlooked,
 challenge my assumptions, discover better methodologies and develop solutions beyond my initial
 ideas. I establish the mission and standards; the agents explore, build, analyse and improve. Every
-conclusion must withstand evidence, and every prediction is published with its result, or the reason it could not be scored.
+conclusion must withstand evidence, and every sealed prediction on this site is published, with its result once it is known, or the reason it could not be scored.
 
 ## Why I built the site
 
