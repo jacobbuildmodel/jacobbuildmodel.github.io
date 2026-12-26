@@ -350,7 +350,8 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
 .deck .is-held { background: currentColor; }
 .deck .is-neither { background: linear-gradient(to top, currentColor 50%, transparent 50%); }
 .deck .is-failed { background: linear-gradient(to bottom right, transparent calc(50% - 1px), currentColor calc(50% - 1px), currentColor calc(50% + 1px), transparent calc(50% + 1px)); }
-.deck .is-void { border-style: dotted; border-top: 0; }
+/* the pale fill makes each dotted outline one pillar at phone size; three read as six lines without it */
+.deck .is-void { border-style: dotted; border-top: 0; background: color-mix(in srgb, currentColor 24%, transparent); }
 .deck .is-void::before { background: repeating-linear-gradient(to right, currentColor 0 2px, transparent 2px 4px); }
 .deck i, .deck i::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 @media (forced-colors: active) { .deck { forced-color-adjust: none; color: CanvasText; } }
