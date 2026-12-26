@@ -25,13 +25,6 @@ build:
   list: never
 ---
 
-> Before any data is opened, each piece except the first four on COEs writes its predictions into a file called
-> `THESIS.md` and seals it in a dated commit (for the first two sealed pieces, the file's own dated header). This page is what happened next.
-> Of 40 sealed predictions, 21 held, 10 failed, 6 landed in between, and 3 are void.
-
-A method that never fails is not being tested. This page exists so that anyone can
-check how often this one does, without reading a single article first.
-
 ## The count
 
 | Piece | Held | Failed | Neither | Void |
@@ -245,6 +238,6 @@ fact.
 
 ## What this page will not do
 
-It will not be edited to remove a failure. It will not gain a prediction written
+It will not gain a prediction written
 after the data was seen. When a piece is re-scored against newer data, the result
 is added here whichever way it comes out.

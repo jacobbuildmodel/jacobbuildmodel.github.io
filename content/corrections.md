@@ -14,6 +14,12 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **27 December 2026.** The [home page](/), [Start here](/start/), [How I work](/process/) and [My two models](/process/models/). Four statements about the site were wrong or out of date.
+  "40 sealed predictions, all published" left out four that are sealed and not yet answered; it now says 40 resolved so far, which counts those answered and those ruled void. "The policy research on this site commits to each prediction before the data is
+  opened" left out the first four pieces on COEs, which sealed nothing; it now starts from the GST piece. Of titles, How I work said that when friends "disagree with the editor, they win": the live
+  title of the Singapore dollar piece is not one they chose, and the page now says so. "Each section below says from which piece its rules apply" is removed: some sections name no piece. Numbers changed: none.
+- **27 December 2026.** [HDB affordability](/economics/2026-09-19/). "If income growth slows while prices hold, the ratio worsens" now says "if income growth falls below price growth, the ratio worsens". With prices
+  flat, any rise in income still improves the ratio. Numbers changed: none.
 - **26 December 2026.** Six project pages. The day printed as "Published" was the page's own date, and no reader could open the page until later.
   [COE quota](/economics/2026-08-22/), 22 August, now 26 August. [COE timing](/economics/2026-08-29/), 29 August, now 7 September. [COE win rates](/economics/2026-09-05/), 5 September, now
   7 September. [GST rises](/economics/2026-09-08/), 8 September, now 12 September. [Motorcycle COEs](/economics/2026-09-12/), 12 September, now 13 September. [HDB affordability](/economics/2026-09-19/), 19 September, now
@@ -399,6 +405,10 @@ Wording made more accurate, meaning unchanged.
 Layout, charts redrawn, or headline and question wording, with the data
 unchanged.
 
+- **27 December 2026.** Openings shortened, answer first, on ten projects: [COE quota](/economics/2026-08-22/), [COE timing](/economics/2026-08-29/), [COE win rates](/economics/2026-09-05/),
+  [GST rises](/economics/2026-09-08/), [motorcycle COEs](/economics/2026-09-12/), [HDB affordability](/economics/2026-09-19/), [HDB loan or bank loan](/economics/2026-10-03/), [COE or ERP](/economics/2026-10-17/),
+  [Progressive Wage Model](/economics/2026-10-31/) and [the Singapore dollar](/economics/2026-11-14/). Closings shortened on seven of them. Three section headings on the Progressive Wage Model page reworded, among them "The verdict: pay rose
+  where the ladder was hung", which now says landscape pay rose and cleaners, guards and jobs cannot be judged. Numbers, estimates and results changed: none.
 - **20 November 2026.** The other seven projects moved to the project layout: a first paragraph with the question and the answer, the main chart, the
   mechanism, the evidence, two lines saying what was tested and what was not, and one closed
   block holding the method, the data and the sealed predictions. Headlines changed: "Roads got

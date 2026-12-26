@@ -12,12 +12,11 @@ hidemeta: true
 
 Before any data is opened, each piece except
 [the first four on COEs](/process/#before-the-rule-existed) writes its predictions into a file
-called `THESIS.md` and seals it in a dated commit (for the first two sealed pieces, the file's own dated header). Each row below
-is one of those predictions and what happened to it.
+called `THESIS.md` and seals it in a dated commit (for the first two sealed pieces, the file's own dated header).
+**In between** means neither a pass nor a fail. **Void** means the test could not be scored as sealed.
 
 {{< scoreboard >}}
 
 {{< calibration >}}
 
-Each prediction's full wording, its pass and fail lines and its result are in the record on
-[How I work](/process/#record).
+Full wording, pass and fail lines, and results: [How I work](/process/#record).
