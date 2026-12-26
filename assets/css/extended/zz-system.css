@@ -197,6 +197,12 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
   .tally-parts { gap: var(--s1); }
   .tally-label { font-size: 0.8125rem; white-space: nowrap; }
 }
+/* 320px phones (seen 27 December 2026, older than the look pass): the total broke into "4 / 0"
+   and "in between" ran into "void". The total keeps its width; the four results stand two by two. */
+.tally-total-n { flex: none; }
+@media (max-width: 340px) {
+  .tally-parts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .tally-bar { display: flex; height: 10px; max-width: 34rem; margin: var(--s3) 0 0; border: 1px solid var(--navy-text); border-radius: 2px; overflow: hidden; }
 .tally-bar > span { display: block; height: 100%; }
 .tally-bar .is-held { background: var(--navy-text); }
