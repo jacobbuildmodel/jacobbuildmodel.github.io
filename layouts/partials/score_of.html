@@ -3,7 +3,7 @@
    (content/scorecard.md), never typed. Returns a dict:
      scored   true when the scorecard has a section for this page
      held, failed, neither, void, notscored, open, total
-     text     "1 held, 2 failed, 1 in between of 4", or "not scored"
+     text     "1 held, 2 failed, 1 in between of 4", or "early project, no sealed predictions"
      section  that section's HTML after its heading (for the method block)
    The section is the one that links to the page and carries bullets that
    start Held / Failed / Neither / Void. A sealed bet outside the record's
@@ -15,7 +15,7 @@
    had printed "of 3 sealed" for a piece that sealed four).
    layouts/shortcodes/record.html walks the same sections for a different
    job (every section, in order, wrapped), so the split is written there too. SMU week, PR A, November 2026. */ -}}
-{{- $out := dict "scored" false "text" "not scored" }}
+{{- $out := dict "scored" false "text" "early project, no sealed predictions" }}
 {{- $href := printf `href="%s"` .RelPermalink }}
 {{- with site.GetPage "/scorecard" }}
 {{- range after 1 (split .Content "<h2") }}

@@ -14,6 +14,16 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **27 December 2026.** The [home page](/), [Start here](/start/), [How I work](/process/) and [My two models](/process/models/). Four statements about the site were wrong or out of date.
+  "40 sealed predictions, all published" left out four that are sealed and not yet answered; it now says 40 resolved so far, which counts those answered and those ruled void. "The policy research on this site commits to each prediction before the data is
+  opened" was not true of the first four pieces on COEs, which sealed nothing; it now leaves those four out. How I work said that titles go to friends before they ship, and that when friends disagree with the
+  editor, "they win". That was the practice in October and November 2026, not for every title, and the page now gives the months. "Each section below says from which piece its rules apply" is removed: some sections name no piece. Numbers changed: none.
+- **27 December 2026.** [COE or ERP](/economics/2026-10-17/). The page said that "no dated record of ERP rates before mid-2018 could be found", and that half of the case for COE "could not be tested at all". Both were wrong.
+  The Land Transport Authority (LTA) publishes a count of ERP gantries for every year from 1998, and some of its dated rate tables from before 2018 survive in web archives. The page now says that this project did not use the rate tables, and that this half was not tested.
+  "Peak-hour speeds barely moved" now says that they ended within 3 km/h of where they began: from 2005 to 2017 expressways were 2.8 km/h slower and arterial roads 2.8 km/h faster. No scored prediction used ERP rates. No prediction, confidence or score changed.
+- **27 December 2026.** [About](/about/). "Every prediction is scored against what actually happened" now says that every sealed prediction on this site is published, with its result once it is known, or the reason it could not be scored: three are void and four are not answered yet. Numbers changed: none.
+- **27 December 2026.** [HDB affordability](/economics/2026-09-19/). "If income growth slows while prices hold, the ratio worsens" now says "if income growth falls below price growth, the ratio worsens". With prices
+  flat, any rise in income still improves the ratio. Numbers changed: none.
 - **26 December 2026.** Six project pages. The day printed as "Published" was the page's own date, and no reader could open the page until later.
   [COE quota](/economics/2026-08-22/), 22 August, now 26 August. [COE timing](/economics/2026-08-29/), 29 August, now 7 September. [COE win rates](/economics/2026-09-05/), 5 September, now
   7 September. [GST rises](/economics/2026-09-08/), 8 September, now 12 September. [Motorcycle COEs](/economics/2026-09-12/), 12 September, now 13 September. [HDB affordability](/economics/2026-09-19/), 19 September, now
@@ -399,6 +409,11 @@ Wording made more accurate, meaning unchanged.
 Layout, charts redrawn, or headline and question wording, with the data
 unchanged.
 
+- **27 December 2026.** [COE quota](/economics/2026-08-22/). Headline changed: "Since 2010 the Category A COE quota rose 62% and the premium 287%. On this estimate, the quota alone implies a premium about 14% lower." to "Since 2010 the Category A COE quota rose 62% and the premium 287%: a smaller quota is not the reason". The 14% stays in the first paragraph. Numbers changed: none.
+- **27 December 2026.** Openings shortened, answer first, on ten projects: [COE quota](/economics/2026-08-22/), [COE timing](/economics/2026-08-29/), [COE win rates](/economics/2026-09-05/),
+  [GST rises](/economics/2026-09-08/), [motorcycle COEs](/economics/2026-09-12/), [HDB affordability](/economics/2026-09-19/), [HDB loan or bank loan](/economics/2026-10-03/), [COE or ERP](/economics/2026-10-17/),
+  [Progressive Wage Model](/economics/2026-10-31/) and [the Singapore dollar](/economics/2026-11-14/). Closings shortened on seven of them. Three section headings on the Progressive Wage Model page reworded, among them "The verdict: pay rose
+  where the ladder was hung", which now says landscape pay rose and cleaners, guards and jobs cannot be judged. Numbers, estimates and results changed: none.
 - **20 November 2026.** The other seven projects moved to the project layout: a first paragraph with the question and the answer, the main chart, the
   mechanism, the evidence, two lines saying what was tested and what was not, and one closed
   block holding the method, the data and the sealed predictions. Headlines changed: "Roads got

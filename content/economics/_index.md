@@ -25,12 +25,10 @@ People around me have strong opinions about COE prices, housing and wages. Usual
 so do I. These are the ones where I went and checked, and some of the answers
 surprised me.
 
-> Some of it will interest you. Some of it will not, and the headline tells you which.
+Under each title is the method, then the score of the predictions I sealed before opening the data:
+held, failed, in between (neither a pass nor a fail) or void (could not be scored as sealed).
 
-## On the roadmap
-
-**Open questions:** Does MAS's exchange-rate policy actually reach the
-price of imports? Who really gains from the COE quota? Is Singapore's
-productivity slowdown real, or an artefact of how it is measured?
-
-**The gap I am most aware of:** nothing here on nowcasting or forecasting yet.
+> **Next questions.** Does MAS's exchange-rate policy reach the price of imports? Who gains from the
+> COE quota? Is Singapore's productivity slowdown real, or an artefact of how it is measured?
+>
+> **Not here yet:** nowcasting and forecasting.

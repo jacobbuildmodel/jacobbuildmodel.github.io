@@ -20,7 +20,7 @@
 {{- $sum := 0 }}{{ range $parts }}{{ $sum = add $sum .n }}{{ end }}
 {{- if or (eq $n 0) (ne $sum $n) }}{{ errorf "record_tally.html: the parts (%d) do not add up to sealed (%d) in content/scorecard.md" $sum $n }}{{ end }}
 <div class="tally">
-  <p class="tally-total"><span class="tally-total-n">{{ $n }}</span> <span class="tally-total-label">sealed predictions, all published</span></p>
+  <p class="tally-total"><span class="tally-total-n">{{ $n }}</span> <span class="tally-total-label">sealed predictions resolved so far</span></p>
   <ul class="tally-parts">
     {{- range $parts }}
     <li><span class="tally-n">{{ .n }}</span><span class="tally-label">{{ partial "pillar.html" .k }}{{ .label }}</span></li>

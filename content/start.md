@@ -8,8 +8,8 @@ hidemeta: true
 ---
 
 I'm Jacob Ong, a polytechnic graduate on the UBS SUPER Programme, applying to read Economics at
-university. This site is my own work, done outside that programme: I test Singapore's favourite
-economic arguments against public data.
+university. I test Singapore's favourite economic arguments against public data. This site is my
+own work, done outside that programme.
 
 {{% group class="is-projects" %}}
 ## Three projects to read first
@@ -23,9 +23,9 @@ economic arguments against public data.
 
 {{< record-tally >}}
 
-### One miss, published
+### One that failed
 
-The GST piece, sealed before I opened its data:
+From the GST project:
 
 {{< record-miss piece="/economics/2026-09-08" words="national index" >}}
 
@@ -37,9 +37,8 @@ The GST piece, sealed before I opened its data:
 
 - **Sealed first:** each prediction is written down and sealed with a date before I open the data; since
   26 September 2026, each scored one also carries my confidence.
-- **Scored in public:** [every result](/record/), held or failed, and no failure is removed.
-- **Dated corrections:** each one listed with its date on [Corrections](/corrections/).
-- **A separate checker:** a separate AI checker recomputes every scored number.
+- **Checked separately:** a separate AI checker recomputes every scored number.
+- **Nothing removed:** failures stay on the record, and [corrections](/corrections/) are listed by date.
 
 AI models write the code and the first drafts. I set the rules and every confidence, and approve
 every page. Mistakes that reach publication are mine.
@@ -59,7 +58,7 @@ every page. Mistakes that reach publication are mine.
 I want to learn economics properly at university, so that I can direct this kind of research well.
 {{< welcome-why >}}
 
-Two short notes on what the work has taught me: [Skill or luck](/lessons/skill-or-luck/) and
+Two short notes: [Skill or luck](/lessons/skill-or-luck/) and
 [How a fixed quota sets a price](/lessons/fixed-quota-coe/).
 {{% /group %}}
 {{% /row %}}

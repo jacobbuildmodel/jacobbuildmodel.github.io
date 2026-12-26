@@ -1,6 +1,6 @@
 ---
 title: "DRIVE: how I research listed companies with AI"
-description: "A private system I built with AI to study listed companies. I make every decision, and each is logged before its outcome is known and graded once the outcome is in."
+description: "A private system I built with AI to study listed companies."
 date: 2026-11-18
 showToc: false
 hidemeta: true
@@ -51,7 +51,7 @@ Three cases where I overruled the AI:
 DRIVE runs as a loop. AI assistants, each with one job, collect public data and score each
 company's quality and valuation from its filed accounts, blind to what I own. Their findings are
 reconciled by the rank of the evidence: filed, company-stated, market, analyst. Candidates are ranked mechanically, and a critic then argues against each one. I then decide, and
-the decision is logged before its outcome is known. Once the outcome is in, it is graded.
+the decision is logged before its outcome is known.
 
 {{< flow steps="Public data|Blind scoring|Reconcile|Rank and critic|My decision|Graded ledger" feedback="Lab tests and the weekly auditor|Changes to the method" >}}
 Figure 1. The six steps run in order. The dashed pair sits outside them and changes the method the steps follow.
@@ -59,7 +59,7 @@ Figure 1. The six steps run in order. The dashed pair sits outside them and chan
 
 ## Integrity
 
-Here are five ways a system like this can fool its owner, each with checks that reduce it:
+Five ways a system like this can fool its owner, and the checks that reduce each:
 
 - **Look-ahead.** Decisions and hypotheses are timestamped before outcomes, and AI scores
   are judged only on outcomes that come after the score is made.
@@ -75,12 +75,11 @@ Here are five ways a system like this can fool its owner, each with checks that 
 An integrity gate runs at the start of every session, and a failure stops work. A weekly
 auditor reads the files, never the conversation. Methods change only through the lab: the
 hypothesis, the decision rule and the deadline are hashed before the test's data is
-opened, and replication and adversarial review follow. A test that passes as
-registered still has to survive replication.
+opened. A test that passes as registered still has to survive replication and adversarial review.
 
 ## What it gives me
 
-It has taught me to read company data with discipline: to check every figure against the
+It has taught me to check every figure against the
 filing it came from, to write a decision down before I know how it turns out, and to ask
 of any pattern whether it still holds once volatility is controlled for. It gives me a
 clearer, data-based way to evaluate companies than I had before.
