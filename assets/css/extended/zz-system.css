@@ -18,6 +18,10 @@
      5. Start here groups
      6. The record page: by project
      7. Buttons
+     8. Page headers on landing pages, and the home page's type
+     9. The deck (one pillar a sealed prediction)
+    10. Charts set inline
+    11. The home page's first screen
 */
 
 /* ---- 1. Labels: sentence case everywhere ----
@@ -125,7 +129,7 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
 .work-card:hover .work-title,
 .work-card:focus-visible .work-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .work-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-.work-cover { display: block; margin: 0 0 var(--s3); color: var(--ink-2); }
+.work-cover { display: block; margin: 0 0 var(--s3); }
 .work-cover svg { display: block; width: 100%; height: auto; }
 .work-title {
   display: block;
@@ -162,6 +166,9 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
   .work-list.is-projects .work-cover,
   .work-list.is-projects .work-facts { display: none; }
   .work-list.is-projects .work-card { padding: var(--s3) 0 var(--s4); }
+  /* With no cover, the theme's colour is a bar down the row's left edge. */
+  .work-list.is-projects .work-card { padding-inline-start: var(--s3); border-inline-start: 3px solid var(--topic, var(--line)); }
+  .work-list.is-projects > li { padding: var(--s1) 0; }
 }
 
 /* ---- 4. The record in numbers ----
@@ -293,3 +300,103 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
 .welcome-projects .open-strip-title,
 .what-i-do .open-strip-title { margin-top: var(--s6); font-family: var(--font-serif); font-size: var(--fs-h2); line-height: 1.25; }
 .what-i-do-list li { font-family: var(--font-serif); font-size: var(--fs-body); }
+
+/* ---- 9. The deck ----
+   layouts/partials/deck.html: one pillar for each sealed prediction under
+   one slab, in the record's order. Held is solid; failed is an outline
+   struck through; in between is filled to half; void is a dotted outline;
+   open (sealed, no result yet) is an outline. One ink (the navy of the
+   record's bar), the pillar glyph's rule: a result is told by shape and
+   tone and never by colour, so a deck reads the same to every reader and
+   in print. The slab is drawn pillar by pillar (each carries its own length
+   of it, reaching across the gap), so it stays whole across a group.
+   Sizes are set by custom properties: on a card 7 x 18px, on the home page
+   9 x 24px (phone) and 10 x 34px (desktop). */
+.deck {
+  --pw: 7px; --ph: 18px; --pg: 3px; --slab: 3px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s1) 0;
+  margin: var(--s1) 0;
+  color: var(--navy-text);
+}
+.deck-row { display: flex; gap: 0 var(--pg); padding: 0 calc(var(--pg) / 2); }
+.deck i {
+  position: relative;
+  box-sizing: border-box;
+  width: var(--pw);
+  height: var(--ph);
+  margin-top: var(--slab);
+  border: 1.5px solid currentColor;
+  border-top: 0;
+}
+.deck i::before {
+  content: "";
+  position: absolute;
+  top: calc(-1 * var(--slab));
+  left: calc(-1.5px - var(--pg) / 2);
+  right: calc(-1.5px - var(--pg) / 2);
+  height: var(--slab);
+  background: currentColor;
+}
+.deck .is-held { background: currentColor; }
+.deck .is-neither { background: linear-gradient(to top, currentColor 50%, transparent 50%); }
+.deck .is-failed { background: linear-gradient(to bottom right, transparent calc(50% - 1px), currentColor calc(50% - 1px), currentColor calc(50% + 1px), transparent calc(50% + 1px)); }
+.deck .is-void { border-style: dotted; border-top: 0; }
+.deck .is-void::before { background: repeating-linear-gradient(to right, currentColor 0 2px, transparent 2px 4px); }
+
+/* ---- 10. Charts set inline ----
+   layouts/partials/inline_figs.html prints each chart's own <svg> in the
+   page. Its paints are CSS variables with the same values as hex inside
+   the file (tools/restyle_figs.py); here they are pointed at the page's
+   tokens, so a chart follows the theme toggle and takes the colour of its
+   project's theme, and its words are set in the site's Inter. */
+.post-content svg.fig {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: var(--s4) 0;
+  --fig-ink: var(--ink);
+  --fig-ink-2: var(--ink-2);
+  --fig-ink-3: var(--ink-3);
+  --fig-rule: var(--line);
+  --fig-surface: var(--paper);
+  --fig-subject: var(--topic, var(--accent));
+  --fig-subject-2: var(--ink-2);
+  --fig-context: color-mix(in srgb, var(--ink-3) 90%, var(--paper));
+}
+/* Four charts call their own series "blue" in their words; every chart of those two pages
+   keeps the Transport blue (tools/restyle_figs.py, SAYS_BLUE) until the words change. */
+.post-content svg.fig.fig-blue { --fig-subject: var(--topic-transport); }
+.post-content svg.fig text { font-family: var(--font-sans); }
+
+/* ---- 11. The home page's first screen ----
+   The deck stands under the record line on a phone and in the right third
+   on a desktop, one row a result in the line's own order, beside the tagline,
+   the record line and the buttons, which keep their 660px measure. */
+.deck.is-hero {
+  --pw: 9px; --ph: 24px; --pg: 5px; --slab: 4px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s2) 0;
+  margin: var(--s4) 0 var(--s1);
+}
+@media (min-width: 1000px) {
+  .welcome {
+    max-width: none;
+    display: grid;
+    grid-template-columns: minmax(0, var(--main-width)) auto;
+    column-gap: var(--s7);
+    justify-content: space-between;
+    align-items: start;
+  }
+  .welcome > * { grid-column: 1; }
+  .deck.is-hero {
+    --pw: 10px; --ph: 34px; --pg: 6px; --slab: 5px;
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    align-self: center;
+    gap: var(--s3) 0;
+    margin: 0;
+  }
+}

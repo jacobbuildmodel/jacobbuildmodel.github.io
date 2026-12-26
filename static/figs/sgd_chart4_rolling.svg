@@ -1,51 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 712" role="img" aria-labelledby="sgd-chart4-title sgd-chart4-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 712" role="img" aria-labelledby="sgd-chart4-title sgd-chart4-desc" class="fig fig-blue">
 <title id="sgd-chart4-title">In 39 of the 46 overlapping five-year stretches when the Singapore dollar gained on the yen, the yen's fall was the larger part</title>
 <desc id="sgd-chart4-desc">How to read: each point is one five-year window, placed at the month it ends; windows start every three months from August 2005, and each end is a three-month average. The windows overlap: only four five-year stretches fit end to end without overlapping. Blue: the Singapore dollar's rise against its trading partners, as a share of its rise against the yen. Grey: the yen's fall against its trading partners, as a share of the same rise. The shares are of log changes; with the remainder they add to 100. The dashed line marks half. Shaded: windows in which the Singapore dollar did not rise against the yen, where no share is defined. Where the rise was tiny the shares run past the scale and are drawn at its edge, -50 or 150.</desc>
-<style>:root{--fig-ink:#0b0b0b;--fig-ink-3:#717171;--fig-rule:#e2e1dd;--fig-surface:#fcfcfa;--fig-subject:#2873ce;--fig-context:#707379;}@media (prefers-color-scheme: dark){:root{--fig-ink:#ffffff;--fig-ink-3:#9a9a9a;--fig-rule:#38393a;--fig-surface:#1a1a19;--fig-subject:#3987e5;--fig-context:#93969c;}}:root[data-theme="dark"]{--fig-ink:#ffffff;--fig-ink-3:#9a9a9a;--fig-rule:#38393a;--fig-surface:#1a1a19;--fig-subject:#3987e5;--fig-context:#93969c;}text{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}</style>
-<rect x="0" y="0" width="480" height="712" fill="var(--fig-surface,#fcfcfa)"/>
-<text x="16.0" y="28.0" font-size="16" fill="var(--fig-ink,#0b0b0b)" font-weight="600">In 39 of the 46 overlapping five-year</text>
-<text x="16.0" y="49.0" font-size="16" fill="var(--fig-ink,#0b0b0b)" font-weight="600">stretches when the Singapore dollar gained</text>
-<text x="16.0" y="70.0" font-size="16" fill="var(--fig-ink,#0b0b0b)" font-weight="600">on the yen, the yen's fall was the larger</text>
-<text x="16.0" y="91.0" font-size="16" fill="var(--fig-ink,#0b0b0b)" font-weight="600">part</text>
-<line x1="16" x2="38" y1="118.0" y2="118.0" stroke="var(--fig-subject,#2873ce)" stroke-width="3"/>
-<text x="44.0" y="123.0" font-size="14" fill="var(--fig-ink,#0b0b0b)">Singapore dollar's rise</text>
-<line x1="266" x2="288" y1="118.0" y2="118.0" stroke="var(--fig-context,#707379)" stroke-width="3"/>
-<text x="294.0" y="123.0" font-size="14" fill="var(--fig-ink,#0b0b0b)">Yen's fall</text>
-<rect x="60.0" y="142" width="71.2" height="220" fill="var(--fig-rule,#e2e1dd)"/>
-<rect x="279.7" y="142" width="43.3" height="220" fill="var(--fig-rule,#e2e1dd)"/>
-<line x1="60" x2="456" y1="362.0" y2="362.0" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>
-<text x="54.0" y="367.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#717171)">-50</text>
-<line x1="60" x2="456" y1="307.0" y2="307.0" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>
-<text x="54.0" y="312.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#717171)">0</text>
-<line x1="60" x2="456" y1="252.0" y2="252.0" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>
-<text x="54.0" y="257.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#717171)">50</text>
-<line x1="60" x2="456" y1="197.0" y2="197.0" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>
-<text x="54.0" y="202.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#717171)">100</text>
-<line x1="60" x2="456" y1="142.0" y2="142.0" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>
-<text x="54.0" y="147.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#717171)">150</text>
-<line x1="60" x2="456" y1="307.0" y2="307.0" stroke="var(--fig-ink-3,#717171)" stroke-width="1"/>
-<line x1="60" x2="456" y1="252.0" y2="252.0" stroke="var(--fig-ink-3,#717171)" stroke-width="1" stroke-dasharray="4 4"/>
-<polyline points="134.2,355.8 140.4,239.8 146.6,238.1 152.8,246.8 159.0,244.9 165.2,234.7 171.4,221.9 177.6,211.6 183.8,207.0 189.9,199.5 196.1,199.8 202.3,205.7 208.5,212.2 214.7,220.2 220.9,204.5 227.1,200.8 233.2,193.7 239.4,194.6 245.6,211.4 251.8,256.2 258.0,254.8 264.2,362.0 270.4,362.0 276.6,362.0" fill="none" stroke="var(--fig-context,#707379)" stroke-width="2.5"/>
-<polyline points="326.1,185.7 332.2,188.7 338.4,233.3 344.6,213.3 350.8,219.6 357.0,224.6 363.2,233.9 369.4,241.0 375.6,240.7 381.8,231.1 387.9,227.2 394.1,227.7 400.3,222.4 406.5,217.9 412.7,225.0 418.9,224.3 425.1,226.2 431.2,228.2 437.4,228.0 443.6,226.1 449.8,228.0 456.0,225.4" fill="none" stroke="var(--fig-context,#707379)" stroke-width="2.5"/>
-<polyline points="134.2,146.6 140.4,254.7 146.6,255.7 152.8,246.4 159.0,248.6 165.2,257.1 171.4,268.4 177.6,277.0 183.8,281.2 189.9,285.1 196.1,283.7 202.3,278.3 208.5,274.0 214.7,267.9 220.9,281.5 227.1,286.8 233.2,293.4 239.4,288.7 245.6,267.3 251.8,199.6 258.0,231.7 264.2,142.0 270.4,142.0 276.6,142.0" fill="none" stroke="var(--fig-subject,#2873ce)" stroke-width="2.5"/>
-<polyline points="326.1,303.0 332.2,300.4 338.4,258.0 344.6,279.5 350.8,272.9 357.0,273.8 363.2,265.4 369.4,259.6 375.6,259.0 381.8,267.9 387.9,271.3 394.1,270.6 400.3,274.9 406.5,278.4 412.7,273.0 418.9,273.7 425.1,270.9 431.2,271.7 437.4,272.1 443.6,273.5 449.8,271.9 456.0,272.7" fill="none" stroke="var(--fig-subject,#2873ce)" stroke-width="2.5"/>
-<text x="72.4" y="382.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">2011</text>
-<text x="196.1" y="382.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">2016</text>
-<text x="319.9" y="382.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">2021</text>
-<text x="443.6" y="382.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">2026</text>
-<text x="16.0" y="406.0" font-size="14" fill="var(--fig-ink-3,#717171)">How to read: each point is one five-year window,</text>
-<text x="16.0" y="425.0" font-size="14" fill="var(--fig-ink-3,#717171)">placed at the month it ends; windows start every three</text>
-<text x="16.0" y="444.0" font-size="14" fill="var(--fig-ink-3,#717171)">months from August 2005, and each end is a three-month</text>
-<text x="16.0" y="463.0" font-size="14" fill="var(--fig-ink-3,#717171)">average. The windows overlap: only four five-year</text>
-<text x="16.0" y="482.0" font-size="14" fill="var(--fig-ink-3,#717171)">stretches fit end to end without overlapping. Blue:</text>
-<text x="16.0" y="501.0" font-size="14" fill="var(--fig-ink-3,#717171)">the Singapore dollar's rise against its trading</text>
-<text x="16.0" y="520.0" font-size="14" fill="var(--fig-ink-3,#717171)">partners, as a share of its rise against the yen.</text>
-<text x="16.0" y="539.0" font-size="14" fill="var(--fig-ink-3,#717171)">Grey: the yen's fall against its trading partners, as</text>
-<text x="16.0" y="558.0" font-size="14" fill="var(--fig-ink-3,#717171)">a share of the same rise. The shares are of log</text>
-<text x="16.0" y="577.0" font-size="14" fill="var(--fig-ink-3,#717171)">changes; with the remainder they add to 100. The</text>
-<text x="16.0" y="596.0" font-size="14" fill="var(--fig-ink-3,#717171)">dashed line marks half. Shaded: windows in which the</text>
-<text x="16.0" y="615.0" font-size="14" fill="var(--fig-ink-3,#717171)">Singapore dollar did not rise against the yen, where</text>
-<text x="16.0" y="634.0" font-size="14" fill="var(--fig-ink-3,#717171)">no share is defined. Where the rise was tiny the</text>
-<text x="16.0" y="653.0" font-size="14" fill="var(--fig-ink-3,#717171)">shares run past the scale and are drawn at its edge,</text>
-<text x="16.0" y="672.0" font-size="14" fill="var(--fig-ink-3,#717171)">-50 or 150.</text>
+<style>.fig{--fig-ink:#0f1d2e;--fig-ink-2:#33475c;--fig-ink-3:#55667a;--fig-rule:#cfd7e1;--fig-surface:#ffffff;--fig-subject:#0048b1;--fig-subject-2:#33475c;--fig-context:#667587;}@media (prefers-color-scheme: dark){.fig{--fig-ink:#e6e6e7;--fig-ink-2:#b4b8be;--fig-ink-3:#9a9fa6;--fig-rule:#454951;--fig-surface:#1d1e20;--fig-subject:#008cf0;--fig-subject-2:#b4b8be;--fig-context:#8e9299;}}.fig text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}</style>
+<rect x="0" y="0" width="480" height="712" fill="var(--fig-surface,#ffffff)"/>
+<text x="16.0" y="28.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">In 39 of the 46 overlapping five-year</text>
+<text x="16.0" y="49.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">stretches when the Singapore dollar gained</text>
+<text x="16.0" y="70.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">on the yen, the yen's fall was the larger</text>
+<text x="16.0" y="91.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">part</text>
+<line x1="16" x2="38" y1="118.0" y2="118.0" stroke="var(--fig-subject,#0048b1)" stroke-width="3"/>
+<text x="44.0" y="123.0" font-size="14" fill="var(--fig-ink,#0f1d2e)">Singapore dollar's rise</text>
+<line x1="266" x2="288" y1="118.0" y2="118.0" stroke="var(--fig-context,#667587)" stroke-width="3"/>
+<text x="294.0" y="123.0" font-size="14" fill="var(--fig-ink,#0f1d2e)">Yen's fall</text>
+<rect x="60.0" y="142" width="71.2" height="220" fill="var(--fig-rule,#cfd7e1)"/>
+<rect x="279.7" y="142" width="43.3" height="220" fill="var(--fig-rule,#cfd7e1)"/>
+<line x1="60" x2="456" y1="362.0" y2="362.0" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
+<text x="54.0" y="367.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">-50</text>
+<line x1="60" x2="456" y1="307.0" y2="307.0" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
+<text x="54.0" y="312.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">0</text>
+<line x1="60" x2="456" y1="252.0" y2="252.0" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
+<text x="54.0" y="257.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">50</text>
+<line x1="60" x2="456" y1="197.0" y2="197.0" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
+<text x="54.0" y="202.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">100</text>
+<line x1="60" x2="456" y1="142.0" y2="142.0" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
+<text x="54.0" y="147.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">150</text>
+<line x1="60" x2="456" y1="307.0" y2="307.0" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
+<line x1="60" x2="456" y1="252.0" y2="252.0" stroke="var(--fig-ink-3,#55667a)" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="134.2,355.8 140.4,239.8 146.6,238.1 152.8,246.8 159.0,244.9 165.2,234.7 171.4,221.9 177.6,211.6 183.8,207.0 189.9,199.5 196.1,199.8 202.3,205.7 208.5,212.2 214.7,220.2 220.9,204.5 227.1,200.8 233.2,193.7 239.4,194.6 245.6,211.4 251.8,256.2 258.0,254.8 264.2,362.0 270.4,362.0 276.6,362.0" fill="none" stroke="var(--fig-context,#667587)" stroke-width="2.5"/>
+<polyline points="326.1,185.7 332.2,188.7 338.4,233.3 344.6,213.3 350.8,219.6 357.0,224.6 363.2,233.9 369.4,241.0 375.6,240.7 381.8,231.1 387.9,227.2 394.1,227.7 400.3,222.4 406.5,217.9 412.7,225.0 418.9,224.3 425.1,226.2 431.2,228.2 437.4,228.0 443.6,226.1 449.8,228.0 456.0,225.4" fill="none" stroke="var(--fig-context,#667587)" stroke-width="2.5"/>
+<polyline points="134.2,146.6 140.4,254.7 146.6,255.7 152.8,246.4 159.0,248.6 165.2,257.1 171.4,268.4 177.6,277.0 183.8,281.2 189.9,285.1 196.1,283.7 202.3,278.3 208.5,274.0 214.7,267.9 220.9,281.5 227.1,286.8 233.2,293.4 239.4,288.7 245.6,267.3 251.8,199.6 258.0,231.7 264.2,142.0 270.4,142.0 276.6,142.0" fill="none" stroke="var(--fig-subject,#0048b1)" stroke-width="2.5"/>
+<polyline points="326.1,303.0 332.2,300.4 338.4,258.0 344.6,279.5 350.8,272.9 357.0,273.8 363.2,265.4 369.4,259.6 375.6,259.0 381.8,267.9 387.9,271.3 394.1,270.6 400.3,274.9 406.5,278.4 412.7,273.0 418.9,273.7 425.1,270.9 431.2,271.7 437.4,272.1 443.6,273.5 449.8,271.9 456.0,272.7" fill="none" stroke="var(--fig-subject,#0048b1)" stroke-width="2.5"/>
+<text x="72.4" y="382.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2011</text>
+<text x="196.1" y="382.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2016</text>
+<text x="319.9" y="382.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2021</text>
+<text x="443.6" y="382.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2026</text>
+<text x="16.0" y="406.0" font-size="14" fill="var(--fig-ink-3,#55667a)">How to read: each point is one five-year window,</text>
+<text x="16.0" y="425.0" font-size="14" fill="var(--fig-ink-3,#55667a)">placed at the month it ends; windows start every three</text>
+<text x="16.0" y="444.0" font-size="14" fill="var(--fig-ink-3,#55667a)">months from August 2005, and each end is a three-month</text>
+<text x="16.0" y="463.0" font-size="14" fill="var(--fig-ink-3,#55667a)">average. The windows overlap: only four five-year</text>
+<text x="16.0" y="482.0" font-size="14" fill="var(--fig-ink-3,#55667a)">stretches fit end to end without overlapping. Blue:</text>
+<text x="16.0" y="501.0" font-size="14" fill="var(--fig-ink-3,#55667a)">the Singapore dollar's rise against its trading</text>
+<text x="16.0" y="520.0" font-size="14" fill="var(--fig-ink-3,#55667a)">partners, as a share of its rise against the yen.</text>
+<text x="16.0" y="539.0" font-size="14" fill="var(--fig-ink-3,#55667a)">Grey: the yen's fall against its trading partners, as</text>
+<text x="16.0" y="558.0" font-size="14" fill="var(--fig-ink-3,#55667a)">a share of the same rise. The shares are of log</text>
+<text x="16.0" y="577.0" font-size="14" fill="var(--fig-ink-3,#55667a)">changes; with the remainder they add to 100. The</text>
+<text x="16.0" y="596.0" font-size="14" fill="var(--fig-ink-3,#55667a)">dashed line marks half. Shaded: windows in which the</text>
+<text x="16.0" y="615.0" font-size="14" fill="var(--fig-ink-3,#55667a)">Singapore dollar did not rise against the yen, where</text>
+<text x="16.0" y="634.0" font-size="14" fill="var(--fig-ink-3,#55667a)">no share is defined. Where the rise was tiny the</text>
+<text x="16.0" y="653.0" font-size="14" fill="var(--fig-ink-3,#55667a)">shares run past the scale and are drawn at its edge,</text>
+<text x="16.0" y="672.0" font-size="14" fill="var(--fig-ink-3,#55667a)">-50 or 150.</text>
 </svg>

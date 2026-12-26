@@ -3,7 +3,8 @@
    calibrated judgement shown in public, readable in 15 seconds. In order:
      the tagline (site.Params.welcome.heading), unchanged
      the record in one line (record_line.html), read from the record's
-       front matter at build time
+       front matter at build time, and the same numbers as a deck of
+       pillars (deck.html)
      three buttons: Start here (/start/), The record (/record/), How I work
        (/process/), in that order
      "Three projects to read first": Start here's own heading and its three
@@ -26,6 +27,12 @@
   {{- /* An h2: the masthead's wordmark is the home page's one h1 (header.html). */}}
   <h2 class="welcome-title">{{ $w.heading }}</h2>
   {{- partial "record_line.html" . }}
+  {{- /* The record line as a picture: one pillar a sealed prediction (deck.html), read from the
+         same front matter as the line above it. On a desktop it stands in the right third,
+         which was empty; on a phone it is two rows under the line (look pass, 26 December 2026). */}}
+  {{- with site.GetPage "/scorecard" }}
+  {{- partial "deck.html" (dict "held" .Params.held "failed" .Params.failed "neither" .Params.neither "void" (.Params.void | default 0) "class" "is-hero") }}
+  {{- end }}
   <nav class="welcome-buttons" aria-label="Where to start">
     <a class="welcome-button is-first" href="{{ $start.RelPermalink }}">{{ $start.Title }}</a>
     <a class="welcome-button" href="{{ $record.RelPermalink }}">{{ $record.Title }}</a>
