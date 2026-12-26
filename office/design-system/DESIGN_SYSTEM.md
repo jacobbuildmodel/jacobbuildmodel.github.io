@@ -24,8 +24,8 @@ everything is small.
 
 Ground and ink: `--paper` #ffffff, `--ink` #0f1d2e (17.0:1), `--ink-2` #33475c (9.6:1), `--ink-3` #55667a (5.9:1;
 5.4:1 on `--tint`), `--line` #cfd7e1 (hairlines, decorative). Greys are tinted toward the navy, never warm.
-Data colours are not brand colours: the pillar glyph and the deck are ink (no red); a project's cover and charts take
-the colour of its theme (next section).
+Data colours are not brand colours: the pillar glyph and the deck are ink (no red); a project's charts take the
+colour of its theme (next section). A project's picture has its own bright palette (next but one).
 
 ### Topic colours (look pass, 26 December 2026; proposed on branch look-2026-12-26, Jacob's approval pending)
 Thirteen projects looked like one: every cover was the same navy ridges with one red line, and the charts used a blue
@@ -39,8 +39,7 @@ Thirteen projects looked like one: every cover was the same navy ridges with one
 | Work and pay | `--topic-work` | #926518 | #b29e15 |
 | Exchange rate | `--topic-fx` | #098265 | #13b5a7 |
 
-- One colour a theme, carried by the cover (each ridge filled with a tint, deepest on the newest), the card (the cover;
-  on a phone, a bar down the row's edge) and every chart of the project (the series the chart is about).
+- One colour a theme, carried by the card (on a phone, a bar down the row's edge) and every chart of the project (the series the chart is about).
 - Chosen by search and a validator, not by eye. Every pair is told apart under simulated protanopia and deuteranopia
   (worst pair 9.3 light, 8.6 dark, in OKLab x 100; target 8) and in full colour (15.4, 15.2; floor 15); each is 4.5:1 or
   more on its page, so a chart label may wear it.
@@ -77,8 +76,11 @@ over Inter), Jacob's choice B of 12 Nov 2026 (`office/type-lab/DESIGN_NOTE.md`).
 exception: fixed-width digits line up in columns. Added 1 Dec 2026; the first version of this file left it out.
 
 ## Components
-- **Work card** (`work_card.html`): cover, title, then method, score, facts. The whole card is the link; the title
-  underlines on hover. Used on Start here, Projects and Lessons. A page with no cover shows none.
+- **Project picture** (`cover.html`, `tools/pictures/`, `pictures.css`; 27 December 2026, Jacob's choice of style, in place
+  of the ridgeline covers): a small scene that says the finding in three seconds. Lengths and counts come from the
+  article's numbers; labels are few and named in plain words; the thing that moves is the thing that was found, once.
+- **Work card** (`work_card.html`): picture, title, then method, score, facts. The whole card is the link; the title
+  underlines on hover. Used on Start here, Projects and Lessons. A page with no picture shows none.
 - **The record in numbers** (`record_tally.html`): the total large, four results with their pillar glyphs, one bar in
   the same order. Read from `content/scorecard.md`; the build stops if the parts do not add up.
 - **Groups and rows** (`group.html`, `row.html` shortcodes): sections of a landing page; two side by side on a
