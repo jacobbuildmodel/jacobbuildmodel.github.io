@@ -2,12 +2,12 @@
    The date of a page's last content change, as text: the newest date that
    opens a line of its changelog (data/figure_notes.yaml for economics pages,
    front matter for decision pages), printed as that line writes it; else the
-   page's own date. Read, never typed. The dates are compared as numbers
+   first public day (publishDate). Read, never typed. The dates are compared as numbers
    built from day, month name and year, so the list may be in any order and
    may write "3 Nov 2026" or "10 November 2026".
    SMU week, PR A, November 2026. */ -}}
-{{- $out := .Date | time.Format "2 January 2006" }}
-{{- $best := add (mul .Date.Year 10000) (mul (int .Date.Month) 100) .Date.Day }}
+{{- $out := .PublishDate | time.Format "2 January 2006" }}
+{{- $best := add (mul .PublishDate.Year 10000) (mul (int .PublishDate.Month) 100) .PublishDate.Day }}
 {{- $months := dict "Jan" 1 "Feb" 2 "Mar" 3 "Apr" 4 "May" 5 "Jun" 6 "Jul" 7 "Aug" 8 "Sep" 9 "Oct" 10 "Nov" 11 "Dec" 12 }}
 {{- $log := slice }}
 {{- with .File }}
