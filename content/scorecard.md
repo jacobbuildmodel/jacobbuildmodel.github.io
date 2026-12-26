@@ -25,8 +25,8 @@ build:
   list: never
 ---
 
-> Before any data is opened, each piece writes its predictions into a file called
-> `THESIS.md` and seals it in a dated commit (for the first two pieces, the file's own dated header). This page is what happened next.
+> Before any data is opened, each piece except the first four on COEs writes its predictions into a file called
+> `THESIS.md` and seals it in a dated commit (for the first two sealed pieces, the file's own dated header). This page is what happened next.
 > Of 40 sealed predictions, 21 held, 10 failed, 6 landed in between, and 3 are void.
 
 A method that never fails is not being tested. This page exists so that anyone can
@@ -52,12 +52,12 @@ either side.
 **Void** means the test could not be scored as sealed, for example because the data series
 broke. A void is not a miss: it is a missing observation, and it counts neither for nor against
 the record.
-Each piece is scored again against newer data twelve months after it is published.
+Each piece is scored again against newer data about twelve months after it is published.
 
 Four sealed predictions are not in the count yet: the three on million-dollar flats, not yet
 scored, and the fourth CDC vouchers bet, scored on 23 March 2027.
 
-**Calibration.** From the COE or ERP piece on, each sealed prediction also carries
+**Calibration.** From the COE or ERP piece on, each scored prediction also carries
 a confidence, written before the data was opened. The first fifteen: 10 of 15 held,
 against 7.59 expected from those confidences. Brier score 0.174, where 0 is perfect
 and a flat 50 per cent on everything scores 0.25.

@@ -2,9 +2,9 @@
 title: "Million-dollar flats came with $100,000 COEs. Coincidence?"
 date: 2026-10-12
 draft: false
-answerDue: "December 2026"
+answerDue: "31 January 2027"
 showToc: false
-summary: "Three predictions, each with a confidence, sealed before the HDB resale price data was opened. The answer is due in December 2026."
+summary: "Three predictions, each with a confidence, sealed before the HDB resale price data was opened. The answer is due by 31 January 2027."
 repo: "https://github.com/jacobbuildmodel/hdb-affordability/tree/7ee9b9169c36399a80400b0e2e9ef9bd6b5000af/cargradient"
 ---
 
@@ -104,6 +104,13 @@ the hundreds of thousands of individual sales. Before the seal, the method
 was run on invented prices with no link built in, using the real blocks,
 distances and COE prices, to check that it finds a link no more often than
 chance allows.
+
+> **Note, 26 December 2026.** The reason given here is wrong. LTA's quota changes in February, May,
+> August and November, inside a calendar quarter, and the premium changes at every bidding
+> exercise. Counting by quarter stands because the test averages each quarter's premiums into
+> one figure, which every sale in that quarter shares. This was found after the test was run.
+> No prediction, confidence, test or result changed. The end of this page gives December
+> 2026 for the answer; it is now due by 31 January 2027.
 
 ## What would change my mind
 

@@ -96,7 +96,7 @@
 {{- else }}
 <div class="scoreboard-wrap">
 <table class="scoreboard">
-  <caption>Every sealed prediction, oldest seal first: {{ $p.sealed }} in all.</caption>
+  <caption>Every sealed prediction in the count, oldest seal first: {{ $p.sealed }} in all.</caption>
   <thead><tr><th scope="col" class="sb-n">#</th><th scope="col">Project</th><th scope="col">Sealed</th><th scope="col" class="sb-num">Confidence</th><th scope="col">Result</th></tr></thead>
   <tbody>
   {{- range $i, $r := sort $rows "key" }}

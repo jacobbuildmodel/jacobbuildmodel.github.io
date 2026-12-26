@@ -22,8 +22,9 @@ Four habits hold the work together; each section below says from which piece its
 ## Commit before the data
 
 
-It is easy to explain a result after seeing it. Every piece here commits to its
-predictions before the data is opened, in a form I cannot quietly change later.
+It is easy to explain a result after seeing it. Every piece here except
+[the first four on COEs](#before-the-rule-existed) commits to its predictions before the data is
+opened, in a form I cannot quietly change later.
 
 {{< aside title="The seven steps, from an argument to a sealed bet" >}}
 1. **Start from an argument.** A question people in Singapore already disagree
@@ -47,8 +48,8 @@ predictions before the data is opened, in a form I cannot quietly change later.
 
 Steps 2 to 7 have applied since the Progressive Wage Model piece, sealed on 28
 September 2026. The data check in step 1 was added after that piece (see Lapses
-on record). Earlier pieces sealed a thesis before opening the data, without all
-of these steps.
+on record). The earlier pieces, except the first four on COEs, sealed a thesis
+before opening the data, without all of these steps.
 
 A commit date on its own can be faked. The open question page is one outside
 record of when a bet was made. The car-gradient thesis is also registered on
@@ -170,7 +171,7 @@ beside mine, so anyone can see where the two numbers differed. The checker may r
 considerations but never suggests a number. If a debate moves one of my numbers
 before the seal, both values are published.
 
-The record below counts every sealed prediction, held or failed, and
+The record below counts every sealed prediction that has been answered or ruled void, and
 sets the number that held against the number my confidences expected. It also
 reports a Brier score: the average squared gap between each confidence and what
 happened. Always saying 50 per cent scores 0.25, and lower is better. A
@@ -255,10 +256,12 @@ at all.
 Every piece says which of three situations it is in.
 
 **A causal claim with a stated strategy.** Something in the world holds one side of the
-market still, so the movement can only be coming from the other side. The COE auction is
-the clean case: the Land Transport Authority fixes the quota before bidding opens, and no
+market still, so the movement can only be coming from the other side. Within one
+exercise, the COE auction is the clean case: the Land Transport Authority fixes the quota before bidding opens, and no
 matter how high the price climbs, not one extra certificate appears. Supply is a vertical
-line, and the price that clears the auction is therefore a point on the demand curve. When
+line, and the price that clears the auction is therefore a point on the demand curve. From one
+exercise to the next this holds only in part: the quota follows the number of vehicles
+deregistered, and LTA can adjust it. When
 a piece claims cause, a paragraph like that one exists and is specific.
 
 **A conditional claim.** The relationship holds once something is held constant, and the

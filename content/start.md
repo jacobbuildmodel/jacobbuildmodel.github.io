@@ -36,7 +36,7 @@ The GST piece, sealed before I opened its data:
 ## What is different
 
 - **Sealed first:** each prediction is written down and sealed with a date before I open the data; since
-  26 September 2026, with my confidence.
+  26 September 2026, each scored one also carries my confidence.
 - **Scored in public:** [every result](/record/), held or failed, and no failure is removed.
 - **Dated corrections:** each one listed with its date on [Corrections](/corrections/).
 - **A separate checker:** a separate AI checker recomputes every scored number.
