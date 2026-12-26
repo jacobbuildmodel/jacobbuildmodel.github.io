@@ -307,11 +307,13 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
    struck through; in between is filled to half; void is a dotted outline;
    open (sealed, no result yet) is an outline. One ink (the navy of the
    record's bar), the pillar glyph's rule: a result is told by shape and
-   tone and never by colour, so a deck reads the same to every reader and
-   in print. The slab is drawn pillar by pillar (each carries its own length
+   tone and never by colour. The fills are CSS backgrounds, which a browser
+   leaves out in print and Windows high-contrast mode removes, so both are
+   told to keep them (checker's ruling, 27 December 2026); without that,
+   held, failed and in between all showed as one empty outline. The slab is drawn pillar by pillar (each carries its own length
    of it, reaching across the gap), so it stays whole across a group.
    Sizes are set by custom properties: on a card 7 x 18px, on the home page
-   9 x 24px (phone) and 10 x 34px (desktop). */
+   5 x 12px (phone) and 10 x 34px (desktop). */
 .deck {
   --pw: 7px; --ph: 18px; --pg: 3px; --slab: 3px;
   display: flex;
@@ -344,6 +346,8 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
 .deck .is-failed { background: linear-gradient(to bottom right, transparent calc(50% - 1px), currentColor calc(50% - 1px), currentColor calc(50% + 1px), transparent calc(50% + 1px)); }
 .deck .is-void { border-style: dotted; border-top: 0; }
 .deck .is-void::before { background: repeating-linear-gradient(to right, currentColor 0 2px, transparent 2px 4px); }
+.deck i, .deck i::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+@media (forced-colors: active) { .deck { forced-color-adjust: none; color: CanvasText; } }
 
 /* ---- 10. Charts set inline ----
    layouts/partials/inline_figs.html prints each chart's own <svg> in the
@@ -373,19 +377,30 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
 /* ---- 11. The home page's first screen ----
    The deck stands under the record line on a phone and in the right third
    on a desktop, one row a result in the line's own order, beside the tagline,
-   the record line and the buttons, which keep their 660px measure. */
+   the record line and the buttons, which keep their 660px measure. Each row
+   is led by its count and word. A row never wraps and never pushes the page
+   wide: its pillars narrow to fit, so 40 in one row fit a 320px phone
+   (ruling, 27 December 2026: 21 held scrolled sideways at 320px). On a phone
+   the pillars are 12px tall, so the block is about 80px and the first
+   project's title starts on the first screen. */
 .deck.is-hero {
-  --pw: 9px; --ph: 24px; --pg: 5px; --slab: 4px;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--s2) 0;
-  margin: var(--s4) 0 var(--s1);
+  --pw: 5px; --ph: 12px; --pg: 2px; --slab: 3px;
+  display: grid;
+  grid-template-columns: max-content minmax(0, max-content);
+  align-items: center;
+  gap: 6px var(--s2);
+  margin: var(--s3) 0 var(--s1);
 }
+.deck.is-hero .deck-label { font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1; color: var(--ink-2); white-space: nowrap; }
+.deck.is-hero .deck-label b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.deck.is-hero .deck-row { min-width: 0; }
+.deck.is-hero i { flex: 0 1 auto; min-width: 0; border-width: 1px; border-top: 0; }
+.deck.is-hero i::before { left: calc(-1px - var(--pg) / 2); right: calc(-1px - var(--pg) / 2); }
 @media (min-width: 1000px) {
   .welcome {
     max-width: none;
     display: grid;
-    grid-template-columns: minmax(0, var(--main-width)) auto;
+    grid-template-columns: minmax(0, var(--main-width)) minmax(0, max-content);
     column-gap: var(--s7);
     justify-content: space-between;
     align-items: start;
@@ -396,7 +411,9 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
     grid-column: 2;
     grid-row: 1 / span 3;
     align-self: center;
-    gap: var(--s3) 0;
+    gap: var(--s3) var(--s3);
     margin: 0;
   }
+  .deck.is-hero i { border-width: 1.5px; border-top: 0; }
+  .deck.is-hero i::before { left: calc(-1.5px - var(--pg) / 2); right: calc(-1.5px - var(--pg) / 2); }
 }

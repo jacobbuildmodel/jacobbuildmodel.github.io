@@ -16,11 +16,15 @@
    Each result's pillars are one group (deck-row): side by side on a card, one
    row a result on the home page, so the rows' lengths are the shares.
    Context: a dict with held, failed, neither, void, open (numbers; any may
-   be missing) and an optional class. Prints nothing when every count is 0. */ -}}
-{{- $parts := slice (dict "k" "held" "n" (int (.held | default 0))) (dict "k" "failed" "n" (int (.failed | default 0))) (dict "k" "neither" "n" (int (.neither | default 0))) (dict "k" "void" "n" (int (.void | default 0))) (dict "k" "open" "n" (int (.open | default 0))) }}
+   be missing), an optional class, and labels (true on the home page): each
+   row is then led by its count and its word ("21 held"), the count read from
+   the same number that draws the row and the word the record line's own
+   (record_tally.html). Prints nothing when every count is 0. */ -}}
+{{- $parts := slice (dict "k" "held" "n" (int (.held | default 0)) "label" "held") (dict "k" "failed" "n" (int (.failed | default 0)) "label" "failed") (dict "k" "neither" "n" (int (.neither | default 0)) "label" "in between") (dict "k" "void" "n" (int (.void | default 0)) "label" "void") (dict "k" "open" "n" (int (.open | default 0)) "label" "open") }}
+{{- $labels := .labels }}
 {{- $sum := 0 }}{{ range $parts }}{{ $sum = add $sum .n }}{{ end }}
 {{- if $sum -}}
 <span class="deck{{ with .class }} {{ . }}{{ end }}" aria-hidden="true">
-{{- range $parts }}{{ $k := .k }}{{ if .n }}<span class="deck-row">{{ range seq .n }}<i class="is-{{ $k }}"></i>{{ end }}</span>{{ end }}{{ end -}}
+{{- range $parts }}{{ $k := .k }}{{ if .n }}{{ if $labels }}<span class="deck-label"><b>{{ .n }}</b> {{ .label }}</span>{{ end }}<span class="deck-row">{{ range seq .n }}<i class="is-{{ $k }}"></i>{{ end }}</span>{{ end }}{{ end -}}
 </span>
 {{- end -}}

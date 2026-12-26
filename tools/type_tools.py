@@ -220,7 +220,7 @@ def contrast():
                                        "line", "accent", "navy-text", "navy", "on-navy", "on-navy-2")}
     t["pos"] = token(css + "custom.css", "pos")
     t["neg"] = token(css + "custom.css", "neg")
-    t["fig-subject"] = token(css + "economics.css", "fig-subject", "#a32a1e")
+    t["fig-subject"] = token(TOKENS, "topic-housing")   # charts wear a theme colour; Housing stands for the five
     t["lr-accent"] = token(css + "decisions.css", "lr-accent", "#c2410c")
     t["content"] = "#1f1f1f"   # PaperMod's own colour for article prose (--content)
     text = ["ink", "content", "ink-2", "ink-3", "accent", "navy-text", "pos", "neg",

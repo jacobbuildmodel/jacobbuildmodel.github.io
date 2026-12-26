@@ -29,9 +29,10 @@
   {{- partial "record_line.html" . }}
   {{- /* The record line as a picture: one pillar a sealed prediction (deck.html), read from the
          same front matter as the line above it. On a desktop it stands in the right third,
-         which was empty; on a phone it is two rows under the line (look pass, 26 December 2026). */}}
+         which was empty; on a phone it is four short rows under the line. Each row is led by its count and
+         word (look pass, 26 and 27 December 2026). */}}
   {{- with site.GetPage "/scorecard" }}
-  {{- partial "deck.html" (dict "held" .Params.held "failed" .Params.failed "neither" .Params.neither "void" (.Params.void | default 0) "class" "is-hero") }}
+  {{- partial "deck.html" (dict "held" .Params.held "failed" .Params.failed "neither" .Params.neither "void" (.Params.void | default 0) "class" "is-hero" "labels" true) }}
   {{- end }}
   <nav class="welcome-buttons" aria-label="Where to start">
     <a class="welcome-button is-first" href="{{ $start.RelPermalink }}">{{ $start.Title }}</a>

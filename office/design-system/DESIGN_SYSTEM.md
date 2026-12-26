@@ -50,6 +50,8 @@ Thirteen projects looked like one: every cover was the same navy ridges with one
 - Exception, in the charts only: four charts name their own colour in words ("Blue line: ...", "the Singapore dollar is
   in blue"), so every chart on those two pages (the Progressive Wage Model, the Singapore dollar) keeps the Transport
   blue. Rewording those sentences is Jacob's call; when they change, the rule in the tool finds nothing and lifts itself.
+  Before that day, test the theme colour against the charts' grey: the Exchange rate green is only 4.7 (light) and 3.5
+  (dark) from it for red-green colour blindness, under the target of 8 (checker's ruling, 27 December 2026).
 
 Benchmarks, read live on 30 Nov 2026 (computed colours): Anthropic (#faf9f5 page, #141413 ink), OpenAI (#ffffff,
 #000000), Stripe (white, navy ink #061b31, slate #50617a, one vivid accent), Google DeepMind (#ffffff, #121317 ink,

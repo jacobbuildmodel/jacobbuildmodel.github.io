@@ -4,7 +4,7 @@
    one "subject" colour for the series the piece is about, grey for what it is compared with.
    The six tokens named without a fallback are set on every page (look pass, 26 December 2026). */
 .ichart {
-  --ic-subject: var(--fig-subject);
+  --ic-subject: var(--topic, var(--topic-housing));   /* never the accent, which the partner series wears */
   --ic-context: var(--fig-context);
   --ic-partner: var(--accent, #3d6c8c);
   --ic-ink: var(--ink);

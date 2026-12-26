@@ -2,7 +2,11 @@
 """tools/restyle_figs.py -- give every chart in static/figs/ the site's colours and face.
 
     python tools/restyle_figs.py            rewrite static/figs/*.svg in place
-    python tools/restyle_figs.py --check    change nothing; exit 1 if a file is not in step
+    python tools/restyle_figs.py --check    change nothing; exit 1 if a file is not in step,
+                                            paints with anything but a --fig- variable, or is
+                                            not the drawing recorded in tools/figs_drawings.json
+    python tools/restyle_figs.py --record   after a chart was redrawn by its own script on
+                                            purpose: record the drawings as they now stand
     python tools/restyle_figs.py --same-drawing OLD.svg NEW.svg
                                             exit 1 unless the two files are the same drawing
                                             (every element, number, coordinate and word equal)
@@ -30,14 +34,28 @@ the colours can be changed without touching a coordinate. This tool does only th
 No number, label, coordinate or axis is read or changed; --same-drawing proves it for a
 pair of files. The colours are read from 00-tokens.css, so there is one copy of each.
 A hex this tool does not know stops it: a new chart's colours are mapped here, not guessed.
+So does any paint that is not a --fig- variable: a colour by name ("red"), a short hex, rgb().
+
+The check also guards the drawings (checker's ruling, 27 December 2026: a changed number passed).
+tools/figs_drawings.json holds, for each chart, the SHA-256 of its drawing: the file with
+colours, the style block and the root's class set aside, so every number, coordinate, word,
+description and the role of every paint is in it. --check fails when a chart's drawing is not
+the recorded one. A chart that was meant to change is recorded again with --record, and the
+changed line in that file shows in the pull request for Jacob to see.
 Pure standard library.
 """
+import hashlib
+import json
 import pathlib
 import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FIGS = ROOT / "static" / "figs"
+RECORD = ROOT / "tools" / "figs_drawings.json"
+# every place a colour can be given, as an attribute or a declaration, and what may stand there
+PAINT = re.compile(r"(?<![\w-])(fill|stroke|color|stop-color|flood-color|lighting-color)\s*(?:=\s*\"([^\"]*)\"|:\s*([^;}\"]+))")
+PAINT_OK = re.compile(r"(none|currentColor|transparent|inherit|url\(#[\w-]+\)|var\(--fig-[a-z0-9-]+,#[0-9a-f]{6}\))$")
 TOKENS = ROOT / "assets" / "css" / "extended" / "00-tokens.css"
 THEMES = {"Transport": "transport", "Housing": "housing", "Prices and tax": "prices",
           "Work and pay": "work", "Exchange rate": "fx"}   # as layouts/partials/topic_of.html
@@ -166,6 +184,11 @@ def restyle(text, pal, blue=False):
     stray = sorted({h.lower() for h in HEX.findall(text)} - known)
     if stray:
         raise SystemExit(f"colours this tool does not know: {stray}")
+    after = text[text.index("</style>"):] + "".join(kept)
+    odd = sorted({f"{g.group(1)}: {(g.group(2) if g.group(2) is not None else g.group(3)).strip()}" for g in PAINT.finditer(after)
+                  if not PAINT_OK.match((g.group(2) if g.group(2) is not None else g.group(3)).strip())})
+    if odd:
+        raise SystemExit(f"paints that are not a --fig- variable: {odd}")
     tag = re.search(r"<svg\b[^>]*>", text)
     root = tag.group(0)
     m = re.search(r'\sclass="([^"]*)"', root)
@@ -194,7 +217,9 @@ def main(argv):
         same = drawing(a) == drawing(b)
         print("same drawing" if same else "DIFFERENT drawing", argv[1], argv[2])
         return 0 if same else 1
-    check, topic, bad = "--check" in argv, topics(), 0
+    check, record, topic, bad = "--check" in argv, "--record" in argv, topics(), 0
+    recorded = json.loads(RECORD.read_text(encoding="utf-8")) if RECORD.exists() else {}
+    now, changed = {}, 0
     files = sorted(FIGS.glob("*.svg"))
     for f in files:
         if f.name not in topic:
@@ -212,9 +237,20 @@ def main(argv):
             bad += 1
             if not check:
                 f.write_text(new, encoding="utf-8", newline="\n")
+        now[f.name] = hashlib.sha256(drawing(new).encode("utf-8")).hexdigest()
+        moved = (not record) and recorded.get(f.name) != now[f.name]
+        changed += moved
         print(f"{f.name}: {theme}{' (blue: its page names the colour)' if blue else ''}"
-              f"{'' if new == old else (' NOT IN STEP' if check else ' rewritten')}")
-    return 1 if (check and bad) else 0
+              f"{'' if new == old else (' NOT IN STEP' if check else ' rewritten')}"
+              f"{' DRAWING IS NOT THE RECORDED ONE' if moved else ''}")
+    gone = sorted(set(recorded) - set(now)) if not record else []
+    for name in gone:
+        print(f"{name}: recorded in {RECORD.name}, not in static/figs")
+    if record:
+        RECORD.write_text(json.dumps(now, indent=1, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
+        print(f"recorded {len(now)} drawings in {RECORD.name}")
+        return 0
+    return 1 if ((check and bad) or changed or gone) else 0
 
 
 if __name__ == "__main__":
