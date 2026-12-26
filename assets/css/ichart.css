@@ -1,15 +1,16 @@
 /* assets/css/ichart.css: interactive charts (prototype, Nov 2026).
    Loaded only on pages that use the ichart shortcode. Colours come from the site's own tokens
    (00-tokens.css, economics.css), so light and dark follow the page with no second palette:
-   one "subject" colour for the series the piece is about, grey for what it is compared with. */
+   one "subject" colour for the series the piece is about, grey for what it is compared with.
+   The six tokens named without a fallback are set on every page (look pass, 26 December 2026). */
 .ichart {
-  --ic-subject: var(--fig-subject, #a32a1e);
-  --ic-context: var(--fig-context, #8d9096);
+  --ic-subject: var(--topic, var(--topic-housing));   /* never the accent, which the partner series wears */
+  --ic-context: var(--fig-context);
   --ic-partner: var(--accent, #3d6c8c);
-  --ic-ink: var(--ink, #15191e);
-  --ic-ink-2: var(--ink-2, #3f4852);
-  --ic-ink-3: var(--ink-3, #5f6873);
-  --ic-line: var(--line, #c5ccd4);
+  --ic-ink: var(--ink);
+  --ic-ink-2: var(--ink-2);
+  --ic-ink-3: var(--ink-3);
+  --ic-line: var(--line);
   --ic-surface: var(--surface, #fff);
   --ic-tint: var(--code-bg, #f4f7f9);
   --ic-panel: 176px;                 /* height of one panel of a timeline */
@@ -17,7 +18,6 @@
   font-family: var(--font-sans, system-ui, sans-serif);
   color: var(--ic-ink);
 }
-:root[data-theme="dark"] .ichart { --ic-subject: var(--fig-subject, #e0705f); }
 .ichart-head { display: block; margin: 0 0 var(--s3, 12px); text-align: left; }
 .ichart .ichart-title { display: block; color: var(--ic-ink); font-family: var(--font-serif, Georgia, serif); font-size: 1.15rem; line-height: 1.3; }
 .ichart .ichart-sub { display: block; font-weight: 400; margin-top: 4px; font-size: .875rem; line-height: 1.4; color: var(--ic-ink-2); }

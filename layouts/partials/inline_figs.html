@@ -1,0 +1,29 @@
+{{- /* layouts/partials/inline_figs.html
+   Sets a page's charts inline. Context: rendered content. Returns it with
+   every <img src="/figs/NAME.svg"> replaced by that file's own <svg>,
+   when the file carries class "fig" (written by tools/restyle_figs.py).
+
+   Why (look pass, 26 December 2026): as an <img> a chart cannot use the
+   page's fonts or tokens. It was set in the reader's system typeface, not
+   the site's Inter, and it took its light or dark colours from the device
+   setting, not from the site's theme toggle, so a reader who toggled saw a
+   light chart on a dark page. Inline, the chart reads the page's tokens
+   (zz-system.css, "charts"): the site's ink, rules and face, and the colour
+   of the project's theme.
+
+   Nothing in the chart is changed: the file is printed as it is. Its
+   aria-label (or title and desc) is the description the <img> never
+   carried in full; the short alt text goes with the <img>. A figure that is
+   not in static/figs, or not restyled, stays an <img>. */ -}}
+{{- $body := . }}
+{{- range (findRE `<img[^>]*\ssrc="/figs/[A-Za-z0-9_.-]+\.svg"[^>]*>` $body | uniq) }}
+  {{- $src := index (index (findRESubmatch `\ssrc="(/figs/[A-Za-z0-9_.-]+\.svg)"` . 1) 0) 1 }}
+  {{- $file := printf "static%s" $src }}
+  {{- if fileExists $file }}
+    {{- $svg := os.ReadFile $file | strings.TrimSpace }}
+    {{- if findRE `^<svg\b[^>]*\bclass="[^"]*\bfig\b` $svg 1 }}
+      {{- $body = replace $body . $svg }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- return ($body | safeHTML) -}}

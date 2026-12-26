@@ -1,0 +1,30 @@
+{{- /* layouts/partials/deck.html
+   The deck: one pillar for each sealed prediction, standing under one slab,
+   in the record's own order (held, failed, in between, void, then any not
+   scored or still open). A picture of numbers the words beside it already
+   state, so it is hidden from screen readers and adds no word.
+     held        a solid pillar
+     failed      an outlined pillar struck through
+     in between  an outlined pillar, its lower half filled
+     void        a dashed outline
+     open        an outline (sealed, no result yet; also "not scored")
+   One ink and no red, the pillar glyph's own rule (pillar.html; Jacob's
+   decision L2, 23 November 2026): a result is told by shape and tone, never
+   by colour. Look pass, 26 December 2026: the four 14px glyphs in a score
+   line could not be told apart at reading distance; a row of pillars can be
+   read from across a room.
+   Each result's pillars are one group (deck-row): side by side on a card, one
+   row a result on the home page, so the rows' lengths are the shares.
+   Context: a dict with held, failed, neither, void, open (numbers; any may
+   be missing), an optional class, and labels (true on the home page): each
+   row is then led by its count and its word ("21 held"), the count read from
+   the same number that draws the row and the word the record line's own
+   (record_tally.html). Prints nothing when every count is 0. */ -}}
+{{- $parts := slice (dict "k" "held" "n" (int (.held | default 0)) "label" "held") (dict "k" "failed" "n" (int (.failed | default 0)) "label" "failed") (dict "k" "neither" "n" (int (.neither | default 0)) "label" "in between") (dict "k" "void" "n" (int (.void | default 0)) "label" "void") (dict "k" "open" "n" (int (.open | default 0)) "label" "open") }}
+{{- $labels := .labels }}
+{{- $sum := 0 }}{{ range $parts }}{{ $sum = add $sum .n }}{{ end }}
+{{- if $sum -}}
+<span class="deck{{ with .class }} {{ . }}{{ end }}" aria-hidden="true">
+{{- range $parts }}{{ $k := .k }}{{ if .n }}{{ if $labels }}<span class="deck-label"><b>{{ .n }}</b> {{ .label }}</span>{{ end }}<span class="deck-row">{{ range seq .n }}<i class="is-{{ $k }}"></i>{{ end }}</span>{{ end }}{{ end -}}
+</span>
+{{- end -}}

@@ -7,14 +7,22 @@
      neither   outline, lower half filled: in between
      failed    outline, struck through
      void      dashed outline
+   Redrawn in the look pass of 26 December 2026, same five states and one
+   ink: at 14px the old strokes were under a pixel wide and held, failed,
+   in between and void read as the same grey mark. The glyph is now drawn on
+   a 10 x 16 grid and shown at 10 x 16px beside 14px text, so each line
+   falls on whole pixels; the outline is 1.4 wide, the strike 2 and reaching
+   past both sides, and void loses its solid beam, so the five differ in
+   outline, not only inside it.
    Returns inline SVG, hidden from screen readers: the word for the state
    always stands beside it in the text. Any other value stops the build. */ -}}
 {{- $s := . }}
 {{- if not (in (slice "sealed" "held" "neither" "failed" "void") $s) }}{{ errorf "pillar.html: unknown state %q" $s }}{{ end }}
-{{- $o := `<rect x="3" y="2.5" width="4" height="12.5" fill="none" stroke="currentColor" stroke-width="1"/>` }}
+{{- $beam := `<rect x="0" y="0" width="10" height="3" fill="currentColor"/>` }}
+{{- $o := `<rect x="2.7" y="3" width="4.6" height="12.3" fill="none" stroke="currentColor" stroke-width="1.4"/>` }}
 {{- $in := $o }}
-{{- if eq $s "held" }}{{ $in = `<rect x="2.5" y="2" width="5" height="13.5" fill="currentColor"/>` }}{{ end }}
-{{- if eq $s "neither" }}{{ $in = printf `%s<rect x="2.5" y="8.75" width="5" height="6.75" fill="currentColor"/>` $o }}{{ end }}
-{{- if eq $s "failed" }}{{ $in = printf `%s<path d="M0.8 13.2L9.2 5.2" fill="none" stroke="currentColor" stroke-width="1.2"/>` $o }}{{ end }}
-{{- if eq $s "void" }}{{ $in = `<path d="M3 3V15H7V3" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 1.5"/>` }}{{ end }}
-{{- return (printf `<svg class="pillar pillar-%s" viewBox="0 0 10 16" aria-hidden="true" focusable="false"><rect x="0" y="0" width="10" height="2.2" fill="currentColor"/>%s</svg>` $s $in | safeHTML) -}}
+{{- if eq $s "held" }}{{ $in = `<rect x="2" y="2" width="6" height="14" fill="currentColor"/>` }}{{ end }}
+{{- if eq $s "neither" }}{{ $in = printf `%s<rect x="2" y="9.5" width="6" height="6.5" fill="currentColor"/>` $o }}{{ end }}
+{{- if eq $s "failed" }}{{ $in = printf `%s<path d="M0 14.2L10 5.4" fill="none" stroke="currentColor" stroke-width="2"/>` $o }}{{ end }}
+{{- if eq $s "void" }}{{ $beam = `<path d="M0 1.5H10" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="2 2"/>` }}{{ $in = `<path d="M2.7 3V15.3H7.3V3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2 2"/>` }}{{ end }}
+{{- return (printf `<svg class="pillar pillar-%s" viewBox="0 0 10 16" aria-hidden="true" focusable="false">%s%s</svg>` $s $beam $in | safeHTML) -}}

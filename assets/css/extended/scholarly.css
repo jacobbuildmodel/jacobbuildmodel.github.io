@@ -75,7 +75,8 @@ path.calibration-dot { stroke: none; }
 .calibration-note { grid-column: 1 / -1; color: var(--ink-3); }
 
 /* ---- the pillar status glyph (layouts/partials/pillar.html) ---- */
-.pillar { display: inline-block; width: 0.58em; height: 0.93em; margin-right: 0.3em; vertical-align: -0.08em; color: inherit; overflow: visible; }
+/* 10 x 16px beside 14px text: the glyph's own grid, so its lines fall on whole pixels. */
+.pillar { display: inline-block; width: 0.714em; height: 1.143em; margin-right: 0.3em; vertical-align: -0.2em; color: inherit; overflow: visible; }
 .pillar-count { white-space: nowrap; }
 .pillar-legend { margin: var(--s2) 0 var(--s3); font-family: var(--font-sans); font-size: 0.82rem; line-height: 1.6; color: var(--ink-2); }
 .pillar-legend-label { margin-right: 0.4em; color: var(--ink-3); }
@@ -143,14 +144,34 @@ path.calibration-dot { stroke: none; }
    Inline SVG ridges in the text colour; each ridge is filled with the page
    colour so it hides the ones behind it. The newest ridge is the red of the
    mark's ground line. */
-:root { --cover-red: #9b2d20; }
-:root[data-theme="dark"] { --cover-red: #cf5a46; }
 .cover { margin: 0 0 var(--s5); }
-.cover-art { display: block; width: 100%; height: auto; color: var(--ink-2); }
-.cover-ridge { fill: var(--paper); stroke: currentColor; stroke-width: 1.3; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-.cover-ridge.is-last { stroke: var(--cover-red); }
+/* The cover takes the colour of the project's theme (--topic, set by the
+   topic class on the card, the cover or the article; 00-tokens.css). Each
+   ridge is filled with a tint of it, deepest on the newest ridge and
+   fading over the six before it, so a cover reads as a shape from across a
+   room, where thin ink lines on white all read as one grey band (look pass,
+   26 December 2026; until then every ridge was ink and the newest one red).
+   A ridge stays opaque: it hides the ridges behind it, as before. A browser
+   without color-mix() keeps the page colour as the fill and still draws the
+   lines in the theme's colour. A cover outside a project stays in ink. */
+.cover-art { display: block; width: 100%; height: auto; }
+.cover-ridge {
+  fill: var(--paper);
+  fill: color-mix(in oklab, var(--topic, var(--ink-2)) 5%, var(--paper));
+  stroke: var(--topic, var(--ink-2));
+  stroke-width: 1;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.cover-ridge:nth-last-child(7) { fill: color-mix(in oklab, var(--topic, var(--ink-2)) 8%, var(--paper)); }
+.cover-ridge:nth-last-child(6) { fill: color-mix(in oklab, var(--topic, var(--ink-2)) 11%, var(--paper)); }
+.cover-ridge:nth-last-child(5) { fill: color-mix(in oklab, var(--topic, var(--ink-2)) 15%, var(--paper)); }
+.cover-ridge:nth-last-child(4) { fill: color-mix(in oklab, var(--topic, var(--ink-2)) 20%, var(--paper)); }
+.cover-ridge:nth-last-child(3) { fill: color-mix(in oklab, var(--topic, var(--ink-2)) 26%, var(--paper)); }
+.cover-ridge:nth-last-child(2) { fill: color-mix(in oklab, var(--topic, var(--ink-2)) 34%, var(--paper)); }
+.cover-ridge.is-last { fill: color-mix(in oklab, var(--topic, var(--ink-2)) 46%, var(--paper)); stroke-width: 2; }
 .cover-credit { margin-top: var(--s2); font-family: var(--font-sans); font-size: 0.74rem; line-height: 1.45; color: var(--ink-3); }
-@media (max-width: 520px) { .cover-ridge { stroke-width: 0.9; } }
+@media (max-width: 520px) { .cover-ridge { stroke-width: 0.8; } .cover-ridge.is-last { stroke-width: 1.5; } }
 @media print { .cover { display: none; } }
 
 /* ---- About: the slot for the mark's full scene (brand_scene.html) ---- */

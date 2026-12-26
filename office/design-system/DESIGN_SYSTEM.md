@@ -24,7 +24,34 @@ everything is small.
 
 Ground and ink: `--paper` #ffffff, `--ink` #0f1d2e (17.0:1), `--ink-2` #33475c (9.6:1), `--ink-3` #55667a (5.9:1;
 5.4:1 on `--tint`), `--line` #cfd7e1 (hairlines, decorative). Greys are tinted toward the navy, never warm.
-Data colours are not brand colours: the pillar glyph is ink (no red); the covers' last ridge is `--cover-red`.
+Data colours are not brand colours: the pillar glyph and the deck are ink (no red); a project's cover and charts take
+the colour of its theme (next section).
+
+### Topic colours (look pass, 26 December 2026; proposed on branch look-2026-12-26, Jacob's approval pending)
+Thirteen projects looked like one: every cover was the same navy ridges with one red line, and the charts used a blue
+(#2873ce), an orange and warm greys that were never the site's. Now the grouping job is done by the project's theme:
+
+| Theme (data/projects.yaml) | Token | Light | Dark |
+|---|---|---|---|
+| Transport | `--topic-transport` | #0048b1 | #008cf0 |
+| Housing | `--topic-housing` | #951a0f | #c76c56 |
+| Prices and tax | `--topic-prices` | #6a3c75 | #9d77b9 |
+| Work and pay | `--topic-work` | #926518 | #b29e15 |
+| Exchange rate | `--topic-fx` | #098265 | #13b5a7 |
+
+- One colour a theme, carried by the cover (each ridge filled with a tint, deepest on the newest), the card (the cover;
+  on a phone, a bar down the row's edge) and every chart of the project (the series the chart is about).
+- Chosen by search and a validator, not by eye. Every pair is told apart under simulated protanopia and deuteranopia
+  (worst pair 9.3 light, 8.6 dark, in OKLab x 100; target 8) and in full colour (15.4, 15.2; floor 15); each is 4.5:1 or
+  more on its page, so a chart label may wear it.
+- A theme's colour never says held or failed. Results are ink: the pillar glyph and the deck.
+- A new theme needs a token here, a line in `layouts/partials/topic_of.html` and in `tools/restyle_figs.py`; the build
+  stops without them.
+- Exception, in the charts only: four charts name their own colour in words ("Blue line: ...", "the Singapore dollar is
+  in blue"), so every chart on those two pages (the Progressive Wage Model, the Singapore dollar) keeps the Transport
+  blue. Rewording those sentences is Jacob's call; when they change, the rule in the tool finds nothing and lifts itself.
+  Before that day, test the theme colour against the charts' grey: the Exchange rate green is only 4.7 (light) and 3.5
+  (dark) from it for red-green colour blindness, under the target of 8 (checker's ruling, 27 December 2026).
 
 Benchmarks, read live on 30 Nov 2026 (computed colours): Anthropic (#faf9f5 page, #141413 ink), OpenAI (#ffffff,
 #000000), Stripe (white, navy ink #061b31, slate #50617a, one vivid accent), Google DeepMind (#ffffff, #121317 ink,
@@ -56,6 +83,15 @@ exception: fixed-width digits line up in columns. Added 1 Dec 2026; the first ve
   the same order. Read from `content/scorecard.md`; the build stops if the parts do not add up.
 - **Groups and rows** (`group.html`, `row.html` shortcodes): sections of a landing page; two side by side on a
   desktop, one column on a phone.
+- **The deck** (`deck.html`; look pass, 26 December 2026): one pillar for each sealed prediction under one slab, in the
+  record's order. Held solid, failed an outline struck through, in between filled to half, void dotted, open an outline.
+  One ink. On a card it replaces the four small glyphs that stood inside the score line (the words are unchanged); on the
+  home page it is the record line as a picture, one row a result, so the rows' lengths are the shares.
+- **The pillar glyph** (`pillar.html`): redrawn on a 10 x 16 grid and shown at 10 x 16px beside 14px text, with heavier
+  strokes; the same five states. Still used wherever a result word stands in running text.
+- **Charts** (`inline_figs.html`, `tools/restyle_figs.py`): every chart in `static/figs` is set inline, so it reads the
+  page's tokens: the site's ink, rules and Inter, the theme toggle, and the theme's colour for its subject series. The
+  tool changes colours and the face only and stops if a drawing would change; `lint.yml` runs its `--check`.
 - **Page button** (`page-button.html`): a link to another page, labelled with that page's own title.
 
 ## Layout

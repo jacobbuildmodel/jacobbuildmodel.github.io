@@ -166,8 +166,8 @@
      identity   --navy        the masthead band (unchanged, both themes)
      action     --accent      links, buttons, focus; rare on any screen
      grouping   --tint        a cool near-white well behind grouped blocks
-   Data colours stay where they were: the pillar glyph in ink, the covers'
-   last ridge in --cover-red (scholarly.css). Benchmarks read live on 30 Nov
+   Data colours: the pillar glyph and the deck in ink; a project's cover and
+   charts in the colour of its theme (the topic colours below). Benchmarks read live on 30 Nov
    2026 (office/design-system/DESIGN_SYSTEM.md):
    Anthropic, OpenAI, Stripe, Google DeepMind and Our World in Data all set
    reading on white or near-white with hue-tinted ink. Ratios are WCAG 2. */
@@ -187,6 +187,22 @@
   --accent: #1d5c9c;           /* links, focus, active nav, 6.9:1 on the page, 6.3 on --tint */
   --accent-quiet: #7ea4c9;
   --code-bg: #f3f6fa;          /* panels: the grouping well */
+
+  /* topic colours (look pass, 26 December 2026): the grouping job, carried
+     by a project's cover, its card and every chart in it, so thirteen
+     projects stop looking like one. One colour a theme
+     (data/projects.yaml; layouts/partials/topic_of.html). Chosen by
+     search, not by eye: every pair of the five is told apart under
+     simulated protanopia and deuteranopia (worst pair 9.3 in OKLab x 100,
+     target 8 or more) and in full colour (15.4, floor 15), and each is
+     4.7:1 or more on the page, so a chart label may wear it. The same
+     checks pass for the dark set on the dark page (8.6, 15.2, 4.5:1).
+     A result (held, failed) is never told by these: the pillars stay ink. */
+  --topic-transport: #0048b1;  /* blue, 8.2:1 */
+  --topic-housing: #951a0f;    /* brick, 8.6:1 */
+  --topic-prices: #6a3c75;     /* plum, 8.4:1 */
+  --topic-work: #926518;       /* ochre, 5.1:1 */
+  --topic-fx: #098265;         /* green, 4.8:1 */
 
   /* type */
   --font-serif: "Newsreader", "Newsreader Fallback", Georgia, "Iowan Old Style", serif;
@@ -234,6 +250,11 @@
   --accent-quiet: #a3c0d6;
   --code-bg: #2b2d32;
   --tint: #25272b;
+  --topic-transport: #008cf0;  /* 4.8:1 on the page */
+  --topic-housing: #c76c56;    /* 4.5:1 */
+  --topic-prices: #9d77b9;     /* 4.6:1 */
+  --topic-work: #b29e15;       /* 6.2:1 */
+  --topic-fx: #13b5a7;         /* 6.5:1 */
 }
 /* No JavaScript: data-theme stays "auto", so follow the system setting. */
 @media (prefers-color-scheme: dark) {
@@ -252,6 +273,11 @@
     --accent-quiet: #a3c0d6;
     --code-bg: #2b2d32;
     --tint: #25272b;
+    --topic-transport: #008cf0;
+    --topic-housing: #c76c56;
+    --topic-prices: #9d77b9;
+    --topic-work: #b29e15;
+    --topic-fx: #13b5a7;
   }
 }
 
@@ -264,6 +290,15 @@
   --secondary: var(--ink-3);
   --border: var(--line);
 }
+
+/* A project's theme sets --topic on its card, its cover and its article
+   (topic_of.html). Outside a project nothing sets it, and whatever reads it
+   names its own fallback. */
+.topic-transport { --topic: var(--topic-transport); }
+.topic-housing { --topic: var(--topic-housing); }
+.topic-prices { --topic: var(--topic-prices); }
+.topic-work { --topic: var(--topic-work); }
+.topic-fx { --topic: var(--topic-fx); }
 
 /* Reading text in light: PaperMod's own --content is rgb(31, 31, 31), which
    every paragraph, list item and table cell inside .post-content took; it

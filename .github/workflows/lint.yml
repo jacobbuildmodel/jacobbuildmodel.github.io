@@ -61,6 +61,18 @@ jobs:
           python-version: '3.11'
       - name: No new design values outside the tokens
         run: python scripts/design_ratchet.py
+      # Every chart in static/figs carries the site's colours and its theme's
+      # colour (look pass, 26 December 2026). A chart copied in from an analysis
+      # repository with that repository's own palette fails here until
+      # "python tools/restyle_figs.py" has been run; the tool changes colours
+      # and the face only, and stops if a drawing would change. The step also
+      # fails when a paint is anything but a --fig- variable (a colour by name,
+      # a short hex), and when a chart's numbers, coordinates, words or
+      # description differ from the drawing recorded in tools/figs_drawings.json
+      # (27 December 2026). A chart redrawn on purpose is recorded again with
+      # --record, and that file's changed line shows in the pull request.
+      - name: Charts carry the site's colours
+        run: python tools/restyle_figs.py --check
 
   # Vale (github.com/errata-ai/vale), rules in styles/Site/ (see .vale.ini),
   # over the content/**/*.md files this pull request adds or changes. Only

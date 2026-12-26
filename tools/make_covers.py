@@ -5,7 +5,8 @@ code from the project's own published series. No illustration, no AI image.
     python tools/make_covers.py --coe <coe-analysis clone> --hdb <hdb-affordability clone>
                                 --gst <gst-passthrough clone>
 
-Each cover is a ridgeline: a stack of thin lines, the newest in red.
+Each cover is a ridgeline: a stack of thin lines, each filled below with a tint of
+the project's theme colour by the stylesheet (assets/css/extended/scholarly.css).
   kind "dist"  one ridge per year: the spread of that year's values (a Gaussian
                kernel density, bandwidth 0.45 of the year's standard deviation,
                each ridge scaled to its own peak)
@@ -219,8 +220,11 @@ def svg(lines):
     parts = ['<svg class="cover-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" aria-hidden="true" focusable="false">' % (W, H_SVG)]
     for i, (pts, base) in enumerate(lines):
         # The path starts and ends outside the picture, so its closing edges are never drawn.
-        d = ("M-20 %.1fL-20 %.1f" % (base, pts[0][1]) + "".join("L%.1f %.1f" % p for p in pts)
-             + "L%d %.1fL%d %.1f" % (W + 20, pts[-1][1], W + 20, base))
+        # It closes below the picture, not at the ridge's own baseline (look pass, 26 December
+        # 2026): the ridges are now filled with a tint (scholarly.css), and a fill that stopped
+        # at the baseline left a white band under each ridge. The ridge line itself is unchanged.
+        d = ("M-20 %dL-20 %.1f" % (H_SVG + 20, pts[0][1]) + "".join("L%.1f %.1f" % p for p in pts)
+             + "L%d %.1fL%d %d" % (W + 20, pts[-1][1], W + 20, H_SVG + 20))
         cls = "cover-ridge is-last" if i == len(lines) - 1 else "cover-ridge"
         parts.append('<path class="%s" d="%s"/>' % (cls, d))
     parts.append("</svg>\n")

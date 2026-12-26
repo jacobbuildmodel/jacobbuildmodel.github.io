@@ -5,7 +5,7 @@
    the same wherever it is listed.
 
    Order inside the card: the project's data cover (assets/covers/<page>.svg,
-   inlined so its lines take the text colour in both themes; decoration,
+   inlined so its ridges take the theme's colour in both themes; decoration,
    hidden from screen readers), the page's own title (never typed), then
    any of: a summary, the method, the score, one line of facts. The whole
    card is one link.
@@ -21,7 +21,10 @@
 {{- $p := .page }}
 {{- if not $p }}{{ errorf "work_card.html: no page given" }}{{ end }}
 {{- $kind := .kind | default "project" }}
-<a class="work-card" href="{{ $p.RelPermalink }}">
+{{- /* The theme's colour (topic_of.html): the cover takes it; a page outside
+       data/projects.yaml has none and its cover stays in ink. */}}
+{{- $topic := partial "topic_of.html" $p }}
+<a class="work-card{{ with $topic }} topic-{{ . }}{{ end }}" href="{{ $p.RelPermalink }}">
   {{- if ne .cover false }}
   {{- with $p.File }}{{ with resources.Get (printf "covers/%s.svg" .ContentBaseName) }}
   <span class="work-cover" aria-hidden="true">{{ .Content | safeHTML }}</span>
@@ -35,8 +38,11 @@
   <span class="work-method">{{ . }}</span>
   {{- end }}
   {{- if eq $kind "project" }}
-  {{- $score := (partial "score_of.html" $p).text }}
-  <span class="work-score">{{ partial "with_pillars.html" (dict "html" $score "mode" "counts") }}</span>
+  {{- /* The score: the deck (deck.html), one pillar a sealed prediction, then the
+         count in words. The deck replaced the four small glyphs that stood
+         inside this line (look pass, 26 December 2026); the words are the same. */}}
+  {{- $s := partial "score_of.html" $p }}
+  <span class="work-score">{{ if $s.scored }}{{ partial "deck.html" (dict "held" $s.held "failed" $s.failed "neither" $s.neither "void" $s.void "open" (add $s.notscored $s.open)) }}{{ end }}{{ $s.text }}</span>
   {{- else if eq $kind "submission" }}
   <span class="work-score">a submission, not a prediction</span>
   {{- else if eq $kind "open" }}

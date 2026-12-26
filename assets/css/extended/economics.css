@@ -12,18 +12,8 @@
   --fig-ink-3:    var(--secondary);
   --fig-rule:     var(--border);
   --fig-surface:  var(--entry);
-  --fig-subject:  #a32a1e;   /* the series the piece is about */
-  --fig-context:  #8d9096;   /* everything the reader is comparing it against */
-}
-
-/* Was ".dark" -- this site's dark mode stamps data-theme="dark" on <html>
-   (see the theme toggle script in extend_head.html's inherited partial),
-   never a literal .dark class, so this rule has not matched anything since
-   it was written. Fixed while touching this file for the Phase 2 aside
-   work; --fig-subject/--fig-context now actually get their dark values. */
-[data-theme="dark"] {
-  --fig-subject:  #e0705f;
-  --fig-context:  #90939a;
+  --fig-subject:  var(--topic, var(--accent));   /* the series the piece is about: its theme's colour */
+  --fig-context:  var(--ink-3);                  /* everything the reader is comparing it against */
 }
 
 /* Figures ---------------------------------------------------------------- */

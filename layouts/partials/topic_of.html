@@ -1,0 +1,23 @@
+{{- /* layouts/partials/topic_of.html
+   Returns the short name of a page's theme, or "" when the page is not a
+   row of data/projects.yaml. The theme is typed once, in that file; this
+   partial only turns it into the name the stylesheet uses
+   (assets/css/extended/00-tokens.css, "topic colours"):
+     Transport       transport
+     Housing         housing
+     Prices and tax  prices
+     Work and pay    work
+     Exchange rate   fx
+   The cover, the card, the deck and every chart of a project take the one
+   colour of its theme (look pass, 26 December 2026). A theme this file does
+   not know stops the build, so a new theme cannot go out without a colour. */ -}}
+{{- $names := dict "Transport" "transport" "Housing" "housing" "Prices and tax" "prices" "Work and pay" "work" "Exchange rate" "fx" }}
+{{- $out := "" }}
+{{- $want := strings.TrimSuffix "/" .RelPermalink }}
+{{- range site.Data.projects.rows }}
+  {{- if eq (strings.TrimSuffix "/" .path) $want }}
+    {{- $out = index $names .theme }}
+    {{- if not $out }}{{ errorf "topic_of.html: data/projects.yaml gives %s the theme %q, which has no colour; add it here and in 00-tokens.css" .path .theme }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- return $out -}}
