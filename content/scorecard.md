@@ -59,7 +59,7 @@ and a flat 50 per cent on everything scores 0.25.
 
 ## Million-dollar flats came with $100,000 COEs. Coincidence?
 
-[No link was found between COE prices and the premium for HDB flats near town, 2016 to 2026](/economics/2027-01-09/).
+[COE prices and HDB flats near town since 2016: the main test found no link](/economics/2027-01-09/).
 Sealed 12 October 2026. Revisit 9 January 2028.
 
 - **Failed.** From 2016 to 2026, when COEs cost more, HDB flats near Raffles
