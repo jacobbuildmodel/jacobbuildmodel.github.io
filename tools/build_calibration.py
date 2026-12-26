@@ -90,7 +90,9 @@ def render():
         seal = front(page, "sealedLink")
         m = re.search(r"github\.com/[^/]+/([^/]+)/commit/([0-9a-f]{40})", seal)
         repo = front(page, "repo")
-        folder = repo.split("/tree/main/")[1] + "/" if "/tree/main/" in repo else ""
+        # The folder under the branch the page's repo: names (main, or a study's own branch).
+        at = re.search(r"/tree/[^/]+/(.+)$", repo)
+        folder = at.group(1).strip("/") + "/" if at else ""
         if not m:
             sys.exit(f"build_calibration.py: {page.name} has no sealedLink to a seal commit")
         words = " ".join(r["text"].split()[:9]).replace('"', "'")

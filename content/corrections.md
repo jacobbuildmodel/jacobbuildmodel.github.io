@@ -14,6 +14,8 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **9 January 2027.** [How I work](/process/) and [Million-dollar flats](/economics/2027-01-09/). The record on How I work said that the three predictions on million-dollar flats were "not yet scored", and the question's own page
+  said that the answer was still due. The results had been computed and saved publicly in the project's code on 14 October 2026, Singapore time. The three are now in the record: one failed, one held and one is void. No prediction, confidence or test changed.
 - **27 December 2026.** [Minimum wage or the Progressive Wage Model](/economics/2026-10-31/). An independent rebuild reproduced every number and all four verdicts, and found that some sentences said more than the numbers do.
   Landscape workers' bottom pay "pulled about a quarter ahead of comparable jobs": it gained about a quarter on them and stayed below them in every year compared, from about 26 per cent below, on average, to about 8 per cent below. The first chart's title said the same and is corrected.
   "Well inside my line" and "was not drifting away": six yearly points cannot show either, and the page now gives the interval. Cleaners' pay "was already moving" before their ladder: that is true of guards; for cleaners, four years are too few to tell.
