@@ -19,8 +19,8 @@ hidemeta: true
 
 I direct two AI systems for my own investing. My portfolio model studies listed companies
 from their filed accounts. My research model studies the market around them, its news, its mood
-and its big events, and looks for strategies worth testing. In both, AI does the scouting and the
-analysis, I make every call, and every call is reviewed afterwards.
+and its big events, and looks for strategies worth testing. Together they work like this: AI does the
+scouting and the analysis, I make every call, and every call is reviewed afterwards.
 
 Neither model's code or records are linked from
 this page, so a reader cannot check what this page says.
@@ -60,8 +60,8 @@ my own portfolio.
 ## What I want to study
 
 I want to know whether my reasoning holds up once the result is in, not only whether it
-sounds right. The policy research on this site has the same aim: since the GST piece, sealed on
-4 September 2026, each prediction is sealed before the data is opened. The two models have given me
+sounds right. The policy research on this site has the same aim: every piece
+except the first four on COEs seals its predictions before the data is opened. The two models have given me
 the questions I want to study in economics: how information and sentiment get into prices, which is
 what event studies measure, and how to tell skill from luck in a short track record.
 

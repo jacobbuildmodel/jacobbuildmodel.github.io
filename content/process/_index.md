@@ -73,10 +73,10 @@ existed; their seal dates rest on the header of THESIS.md.
 
 ## Separate the builder from the checker
 
-Three checks sit between a draft and publication, and none of them
-is done by the draft's author.
+Checks sit between a draft and publication, and none of them is done by the
+draft's author.
 
-{{< aside title="The three checks in detail" >}}
+{{< aside title="The checks in detail" >}}
 **The numbers.** A separate checker starts from a fresh copy of the code,
 confirms the seal and every fingerprint, and recomputes every scored number from
 the raw files with its own code. If its answer differs at the published
@@ -89,10 +89,9 @@ opening alone, then the whole, against written rules. It cannot change a number
 or how strongly a claim is made, and anything it rewrites goes back to the
 checker.
 
-**Real readers.** In October 2026 friends who are not economists read titles before they
-shipped. For the Singapore dollar question page they turned down the editor's favourite and chose
-"Tokyo got cheaper. Did Singapore get richer?" Titles on the answer pages are now written for
-economists first and state the finding, so the live title of that piece is not one my friends chose.
+**Real readers.** In October and November 2026 friends who are not economists read titles before they
+were used. For the Singapore dollar question page they turned down the editor's favourite and chose
+"Tokyo got cheaper. Did Singapore get richer?"
 
 The checker, the editor and the researcher are AI models from the same family,
 so they can share blind spots. That is why outside readers with economics training are invited to
@@ -208,8 +207,7 @@ listed on the [corrections page](/corrections/).
 
 ## What counts as evidence
 
-Every piece says which of three claims it makes. A claim that fits none of the three does not get
-published.
+Every causal claim or correlation here is one of three kinds.
 
 **A causal claim with a stated strategy.** Something in the world holds one side of the
 market still, so the movement can only be coming from the other side. Within one

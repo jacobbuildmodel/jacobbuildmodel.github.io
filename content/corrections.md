@@ -16,8 +16,8 @@ A fact, number or verdict was wrong.
 
 - **27 December 2026.** The [home page](/), [Start here](/start/), [How I work](/process/) and [My two models](/process/models/). Four statements about the site were wrong or out of date.
   "40 sealed predictions, all published" left out four that are sealed and not yet answered; it now says 40 resolved so far, which counts those answered and those ruled void. "The policy research on this site commits to each prediction before the data is
-  opened" left out the first four pieces on COEs, which sealed nothing; it now starts from the GST piece. Of titles, How I work said that when friends "disagree with the editor, they win": the live
-  title of the Singapore dollar piece is not one they chose, and the page now says so. "Each section below says from which piece its rules apply" is removed: some sections name no piece. Numbers changed: none.
+  opened" was not true of the first four pieces on COEs, which sealed nothing; it now leaves those four out. How I work said that titles go to friends before they ship, and that when friends disagree with the
+  editor, "they win". That was the practice in October and November 2026, not for every title, and the page now gives the months. "Each section below says from which piece its rules apply" is removed: some sections name no piece. Numbers changed: none.
 - **27 December 2026.** [HDB affordability](/economics/2026-09-19/). "If income growth slows while prices hold, the ratio worsens" now says "if income growth falls below price growth, the ratio worsens". With prices
   flat, any rise in income still improves the ratio. Numbers changed: none.
 - **26 December 2026.** Six project pages. The day printed as "Published" was the page's own date, and no reader could open the page until later.

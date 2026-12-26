@@ -81,13 +81,16 @@ opened. A test that passes as registered still has to survive replication and ad
 
 It has taught me to check every figure against the
 filing it came from, to write a decision down before I know how it turns out, and to ask
-of any pattern whether it still holds once volatility is controlled for.
+of any pattern whether it still holds once volatility is controlled for. It gives me a
+clearer, data-based way to evaluate companies than I had before.
 
-## What I want to study next
+## What I hope for, and what I want to study next
 
-DRIVE has given me my next question for economics: how to tell skill from luck in a short record of
+Over the long run, I hope the loop helps me find the trends that matter, with AI sifting
+more information than I could alone and every decision still mine. It has also given me
+my next question for economics: how to tell skill from luck in a short record of
 overlapping outcomes. That means studying inference with overlapping observations, multiple-testing control, statistical power and correction for selection.
 
 The facts about the system come from a summary its own AI wrote from its private records,
-as of 18 November 2026; the approach is mine. AI drafted the page from
+as of 18 November 2026; the approach and the hopes are mine. AI drafted the page from
 both under my direction.

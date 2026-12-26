@@ -21,7 +21,10 @@ cascade:
   comments: true
 ---
 
-Questions about COEs, housing, wages, prices and the Singapore dollar, checked against public data.
+People around me have strong opinions about COE prices, housing and wages. Usually
+so do I. These are the ones where I went and checked, and some of the answers
+surprised me.
+
 Under each title is the method, then the score of the predictions I sealed before opening the data:
 held, failed, in between (neither a pass nor a fail) or void (could not be scored as sealed).
 

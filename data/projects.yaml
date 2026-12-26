@@ -58,7 +58,7 @@ rows:
     theme: Prices and tax
     # 12 Dec 2026: the open question became its results note; three of the four sealed predictions are answered,
     # the fourth (January 2027) is due on 23 March 2027
-    method: Hawker against restaurant prices at each launch, compared with the same months before the scheme
+    method: Hawker against restaurant prices at five CDC voucher launches, compared with the same months before the scheme
   - path: /economics/2026-11-14
     theme: Exchange rate
     method: Decomposition of a bilateral rate into two trade-weighted indices
