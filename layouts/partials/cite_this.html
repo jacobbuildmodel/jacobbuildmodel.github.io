@@ -1,7 +1,8 @@
 {{- /* layouts/partials/cite_this.html
    "Cite this page" at the foot of a project (scholarly layer, November
    2026). Context: the page. Everything is read, nothing typed: the author
-   (params.author), the page's title, date, last change (updated_of.html)
+   (params.author), the page's title, first public day (publishDate),
+   last change (updated_of.html)
    and address, and the site's title. The retrieval date is left blank for
    the reader to fill in, as FRED's suggested citation does. No DOI: none
    has been minted. No script: the text is selected and copied by hand. */ -}}
@@ -10,7 +11,7 @@
 {{- $names := split $author " " }}
 {{- $family := index $names (sub (len $names) 1) }}
 {{- $given := delimit (first (sub (len $names) 1) $names) " " }}
-{{- $published := .Date | time.Format "2 January 2006" }}
+{{- $published := .PublishDate | time.Format "2 January 2006" }}
 {{- $updated := partial "updated_of.html" . }}
 {{- $title := .Title }}
 {{- $stop := "." }}

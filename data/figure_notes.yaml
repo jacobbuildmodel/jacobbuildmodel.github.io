@@ -16,6 +16,7 @@ economics:
       "/figs/cdc_chart1_launches.svg": "Source: SingStat Table Builder M213751, Consumer Price Index (2024 as base year), monthly, 2005 to October 2026. Note: hawker prices are the row for hawker centres, food courts, coffee shops and kiosks; restaurant prices are the rows for restaurants, cafes and pubs and for fast-food restaurants, averaged. Usual is the average change over the same calendar months of 2005 to 2021 (2005 to 2020 for December)."
   "2026-08-22":
     changelog:
+      - "26 December 2026: the publication day printed on this page corrected from 22 August to 26 August 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: the share of the Category A quota's movement that falls inside one LTA announcement was worked out by calendar quarter, not by LTA's bidding periods. It is 10%, not 83%. The estimate of -0.153, which used the same split, is withdrawn with the figures drawn from it, and the page now says that the size and direction of any bias are not known (see Corrections); the main estimate did not change."
       - "23 December 2026: three sentences corrected: they gave demand as the reason for the higher premium, and demand was not measured (see Corrections); no result changed."
       - "19 December 2026: seven sentences, a table heading and a section heading corrected, on what halving premiums would take, the records spot-checked, the size of increase needed, and bids, not people (see Corrections); no result changed."
@@ -28,6 +29,7 @@ economics:
       "/figs/decomposition.svg": "Source: LTA, COE bidding results, via data.gov.sg, Category A, 2010 to 2026. Note: premiums in Singapore dollars, not adjusted for inflation."
   "2026-08-29":
     changelog:
+      - "26 December 2026: the publication day printed on this page corrected from 29 August to 7 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: two sentences corrected: why the fixed rule came out ahead in some categories and not others was never tested (see Corrections); no result changed."
       - "24 November 2026: the timing figures now name their window, 2010-26 or 2023-26 (see Corrections); no result changed."
       - "20 November 2026: moved to the project layout; the summary line, one sentence and the first chart's caption corrected (see Corrections); no result changed."
@@ -37,6 +39,7 @@ economics:
       "/figs/gap_distribution.svg": "Source: LTA, COE bidding results, via data.gov.sg, January 2010 to July 2026. Note: premiums in Singapore dollars, not adjusted for inflation."
   "2026-09-05":
     changelog:
+      - "26 December 2026: the publication day printed on this page corrected from 5 September to 7 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: the three places that say the premium nearly quadrupled now name the years compared, 2010 and 2026 to August, the summary gives the win rate in the same two years, one sentence no longer gives a cause, and a claim about the length of the queue is cut (see Corrections); no result changed."
       - "19 December 2026: the second mention of the premium's range corrected to 3.4-fold, and one sentence now says bids, not people (see Corrections); no result changed."
       - "24 November 2026: the premium's range across full years corrected from 3.9-fold to 3.4-fold (see Corrections); no result changed."
@@ -47,6 +50,7 @@ economics:
       "/figs/winrate.svg": "Source: LTA, COE bidding results, via data.gov.sg, January 2010 to August 2026. Note: win rate is successful bids divided by bids received in each exercise; annual figures are means across that year's exercises, 15 in 2026 to August."
   "2026-09-08":
     changelog:
+      - "26 December 2026: the publication day printed on this page corrected from 8 September to 12 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: statements corrected on the still prices, on what MAS said of the 2023 rise, on how the sealed tests were run, with the summary, three headings, a chart caption and a chart note (see Corrections); no result changed."
       - "19 December 2026: five statements corrected, on the July 2007 step, an average, MAS's three to six months, the untaxed share and PUB's tariff (see Corrections); no result changed."
       - "11 December 2026: four statements corrected, on January 2024, water, the power of the headline test and who issued the 2024 forecast; the January 2024 sentence of My view replaced in Jacob's own words (see Corrections); no sealed result changed."
@@ -60,6 +64,7 @@ economics:
       "/figs/fig3-still-prices.svg": "Source: Department of Statistics Singapore, Consumer Price Index (CPI), 2024 As Base Year, Monthly, via data.gov.sg, 2010 to 2026."
   "2026-09-12":
     changelog:
+      - "26 December 2026: the publication day printed on this page corrected from 12 September to 13 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: the summary now sets motorcycles against cars over the same months, 14% below the 2022 peak and not 17%, one sentence names the years its average covers, three sentences and a heading say that records are by yearly average, and one paragraph no longer says that demand outran the quota (see Corrections); no result changed."
       - "19 December 2026: six sentences and a heading corrected: premiums have stayed below the 2022 peak, and rose in 2026; bids, not people; 14% below the peak in 2026, 17% across 2025 and 2026 (see Corrections); no result changed."
       - "24 November 2026: one sentence corrected: the larger motorcycle quota explains more than a third of the fall, not all of it (see Corrections); no result changed."
@@ -69,6 +74,7 @@ economics:
       "/figs/moto_vs_car.svg": "Source: LTA, COE Bidding Results / Prices, via data.gov.sg, 2019 to August 2026. Note: premiums in Singapore dollars, not adjusted for inflation."
   "2026-09-19":
     changelog:
+      - "26 December 2026: the publication day printed on this page corrected from 19 September to 21 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: one sentence corrected: the income ceiling reached 16,000 dollars in August 2026, after the years measured (see Corrections); no result changed."
       - "19 December 2026: one heading and six sentences corrected: they claimed more than the page's years, loan rate and limits show (see Corrections); no result changed."
       - "20 November 2026: moved to the project layout; corrected: the grant tests now run from 2013 and method B is built as sealed, and four scorecard lines changed on Jacob's rulings (see Corrections)."
@@ -80,6 +86,7 @@ economics:
       "/figs/fig2_ehg_crossing.svg": "Source: SingStat, Monthly Household Employment Income excluding employer CPF contributions, via data.gov.sg; HDB, Enhanced CPF Housing Grant table; 2013 to 2025."
   "2026-10-03":
     changelog:
+      - "26 December 2026: one sentence corrected: it said the page is in the past tense throughout (see Corrections); no result changed."
       - "23 December 2026: three sentences and a chart caption corrected, on when SORA was far below 2.6 per cent and on MAS's interbank rate to 2013 (see Corrections); no result changed."
       - "24 November 2026: the test that would overturn the finding was stated the wrong way round, and the summary flattened the break-even; both corrected (see Corrections); no result changed."
       - "20 November 2026: moved to the project layout; two sentences corrected and one clarified (see Corrections); no result changed."

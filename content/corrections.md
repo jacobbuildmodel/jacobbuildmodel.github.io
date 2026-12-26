@@ -14,6 +14,22 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **26 December 2026.** Six project pages. The day printed as "Published" was the page's own date, and no reader could open the page until later.
+  [COE quota](/economics/2026-08-22/), 22 August, now 26 August. [COE timing](/economics/2026-08-29/), 29 August, now 7 September. [COE win rates](/economics/2026-09-05/), 5 September, now
+  7 September. [GST rises](/economics/2026-09-08/), 8 September, now 12 September. [Motorcycle COEs](/economics/2026-09-12/), 12 September, now 13 September. [HDB affordability](/economics/2026-09-19/), 19 September, now
+  21 September. All are 2026. COE quota and GST went onto the site after the day they carry. The other four were ready, but the site shows a page only when it is rebuilt after its date,
+  and it was not rebuilt daily until 24 September. The right days come from GitHub's own list of the site's deployments. The addresses keep the old dates. The record now says that each piece is scored again "about twelve months" after publication,
+  where it said "twelve months": the revisit dates count from the pages' own dates.
+- **26 December 2026.** [How I work](/process/), [The record](/record/) and [Start here](/start/). Four statements claimed more than the record shows.
+  "Every piece here commits to its predictions before the data is opened" and "each piece writes its predictions into a file" now leave out the first four pieces on COEs, which sealed
+  nothing; the record already said so. "Each sealed prediction also carries a confidence" now says each scored prediction: one, on cleaners' and guards' jobs, was sealed with none and is
+  void. "Counts every sealed prediction" now says those answered or ruled void: four are not in the count yet. "The COE auction is the clean case" for a claim about cause now says within one
+  exercise; from one exercise to the next it holds only in part, as the COE quota page says. The same limits were added where these statements were repeated.
+- **26 December 2026.** [Million-dollar flats](/open/2026-10-12-million-dollar-flats/), an open question. A dated note says that the reason given for counting uncertainty by quarter is wrong,
+  and why counting by quarter stands. The sealed file gives the same wrong reason; it stays as sealed, and its addendum says so. The answer, due in December 2026, is now due by 31 January 2027.
+  No prediction, confidence, test or result changed.
+- **26 December 2026.** [HDB loan or bank loan](/economics/2026-10-03/). "past tense and cohort-level throughout" is taken out of a sentence about the page itself: the page also says, rightly, how the
+  loan rate is set today. Numbers changed: none.
 - **23 December 2026.** [The COE quota](/economics/2026-08-22/) and [its lesson](/lessons/fixed-quota-coe/). A test was run on the wrong dates, and an argument that rested on it is withdrawn.
   The page asked how far past prices, by feeding back into the quota, could bias its main estimate. It said that 83% of the movement in the Category A quota
   happens inside a single announcement by the Land Transport Authority (LTA), where prices cannot have touched it. The code split the
