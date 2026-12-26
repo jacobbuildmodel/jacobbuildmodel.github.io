@@ -2,8 +2,8 @@
    scene on each project and its card. What moves is the thing the project
    found, and it plays once: a picture off screen waits (is-waiting, set by
    extend_footer.html) and starts when it scrolls into view. With no script,
-   in print, or when the reader asks for less motion, the finished picture is
-   simply there. */
+   or when the reader asks for less motion, the finished picture is simply
+   there. An article's picture is left out of its printed page. */
 .cover { margin: 0 0 var(--s5); }
 .cover-credit { margin-top: var(--s2); font-family: var(--font-sans); font-size: 0.74rem; line-height: 1.45; color: var(--ink-3); }
 .pic { display: block; width: 100%; height: auto; border-radius: 4px; }
