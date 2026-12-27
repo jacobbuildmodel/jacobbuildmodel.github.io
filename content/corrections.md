@@ -427,6 +427,7 @@ Wording made more accurate, meaning unchanged.
 Layout, charts redrawn, or headline and question wording, with the data
 unchanged.
 
+- **27 December 2026.** [GST rises](/economics/2026-09-08/). Three sentences on the two versions of the January 2024 inflation rate cut from "My view"; the same facts stay in the main text. Numbers changed: none.
 - **27 December 2026.** [COE quota](/economics/2026-08-22/). Headline changed: "Since 2010 the Category A COE quota rose 62% and the premium 287%. On this estimate, the quota alone implies a premium about 14% lower." to "Since 2010 the Category A COE quota rose 62% and the premium 287%: a smaller quota is not the reason". The 14% stays in the first paragraph. Numbers changed: none.
 - **27 December 2026.** Openings shortened, answer first, on ten projects: [COE quota](/economics/2026-08-22/), [COE timing](/economics/2026-08-29/), [COE win rates](/economics/2026-09-05/),
   [GST rises](/economics/2026-09-08/), [motorcycle COEs](/economics/2026-09-12/), [HDB affordability](/economics/2026-09-19/), [HDB loan or bank loan](/economics/2026-10-03/), [COE or ERP](/economics/2026-10-17/),
