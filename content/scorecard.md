@@ -138,7 +138,7 @@ Sealed 28 September 2026. Revisit 31 October 2027.
 
 ## COE or ERP: which one actually keeps Singapore's roads moving?
 
-[From 2005 to 2017 roads carried about a quarter more cars per lane. Peak speeds held.](/economics/2026-10-17/)
+[COE or ERP? The data cannot say: from 2005 to 2017 cars per lane rose about a quarter and peak speeds changed by less than 3 km/h](/economics/2026-10-17/)
 Sealed 26 September 2026. Revisit 17 October 2027.
 
 - **Failed.** Every scored year's average peak speed would sit inside the Land

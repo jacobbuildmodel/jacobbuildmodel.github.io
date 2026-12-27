@@ -106,7 +106,8 @@ disableKinds = ["taxonomy", "term"]
     why      = "I love economics because it gives me a structured, ever-changing way to solve real problems with data, test which fixes actually work for real people, and show the evidence, to myself and to anyone arguing from gut feeling."
 
     # What I do: Jacob's own executive summary of his three systems, word for word (22 Nov 2026: "this is the
-    # exact executive level summary for people who want to know what i do"); spelling fixed only. Printed on
+    # exact executive level summary for people who want to know what i do"); spelling fixed only.
+    # The third line is his own rewording of 27 December 2026 (it said "Duo hat"). Printed on
     # the home page under the three lead projects (welcome_home.html). path: the page the name links to (optional).
     [[params.welcome.whatido]]
       name = "Portfolio model"
@@ -118,7 +119,7 @@ disableKinds = ["taxonomy", "term"]
       path = "/process/models"
     [[params.welcome.whatido]]
       name = "Website model"
-      text = "Duo hat: Singapore policy research page and portfolio website."
+      text = "Builds and checks this site: Singapore policy research, and a record of my projects."
 
   # The question form on /connect/ posts to Web3Forms. The access key is public
   # by design (it only routes a message to Jacob's inbox). Empty = the form is
