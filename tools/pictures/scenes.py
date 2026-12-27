@@ -115,6 +115,19 @@ def voucher_plate():
     o += dashed(222,318,b-2.5*k,RED) + text(214,b-2.5*k+4,'my test: 2.5 cents or more',12.5,'#a32b22',700,'end')
     return o + text(270,b-1.2*k-7,'about 1 cent',16,weight=800) + text(348,b+18,'more than usual against restaurants,',13,WHITE,700,'end') + text(348,b+34,'within normal swings',13,WHITE,700,'end')
 
+def flats_town():
+    b, u = 164, .87   # u = one thousand dollars of COE premium: 36.753 in 2020, 106.219 in 2023 (yearly averages in the article)
+    lo, hi = b-36.753*u, b-106.219*u
+    o = sky('#a9d8f2','#fdf3e3','f') + ''.join(f"<rect x='{x}' y='{b-h}' width='{w}' height='{h}' fill='#c3d9e8'/>" for x,w,h in ((190,14,58),(256,12,64))) + ground(b,'#951a0f')
+    o += f"<path d='M84 {hi-6:.1f} V{b} M148 {hi-6:.1f} V{b}' stroke='{INK2}' stroke-width='3'/>" + ''.join(f"<path d='M84 {b-k*20*u:.1f} H148' stroke='{INK2}' stroke-width='1' opacity='.45'/>" for k in range(1,6))
+    o += dashed(84,148,lo,INK) + text(78,lo-3,'2020',12.5,INK2,700,'end') + text(78,lo+12,'$37,000',14,INK2,700,'end')
+    rope = f"<path d='M140 {hi-12:.1f} C164 {hi-14:.1f} 172 {hi+4:.1f} 170 {hi+24:.1f} v5 a6.500 6.500 0 1 0 12 -2' stroke='#7a4a12' stroke-width='3' fill='none' stroke-linecap='round'/>"
+    o += moving(f"<rect x='82' y='{hi:.1f}' width='68' height='5' fill='{COIN}' stroke='{COIN_EDGE}'/>" + car(116,hi) + rope, y=lo-hi, delay=.3) + text(78,hi+5,'2023',12.5,INK2,700,'end') + text(78,hi+22,'$106,000',17,weight=800,anchor='end')
+    for x, w, h in ((214,40,74),(276,74,48)): o += hdb(x,b-h,w,h,'#fff','#e0a89b') + f"<rect x='{x-2}' y='{b-h-4}' width='{w+4}' height='5' fill='#c76c56'/>"   # a tower and a slab: their heights are not prices
+    o += f"<circle cx='222' cy='{b-84}' r='5' fill='none' stroke='#7a4a12' stroke-width='2.6'/>" + text(180,66,'no clear link',13.5,'#7a4a12',800,'start')
+    o += text(352,20,'When COEs rose, HDB flats near town did not',14,weight=800,anchor='end') + text(352,37,'clearly gain more than those further out.',14,weight=800,anchor='end')
+    return o + text(110,b+16,'COE price, yearly average',12.5,WHITE,700) + text(234,b+16,'near town',13,WHITE,700) + text(313,b+16,'further out',13,WHITE,700) + text(352,b+31,'Main test, 2016 to 2026. Nine side checks gave mixed answers.',12,'#ffe3da',600,'end')
+
 # page: (draw, say, alt)
 SCENES = {
  '2026-08-22': (coe_quota, 'There are more Category A certificates than in 2010, and the price still shot up.', 'Two piles of certificates and two piles of coins, 2010 and 2026. Category A certificates rose 62 per cent; the Category A price rose 287 per cent, with a car on top.'),
@@ -127,6 +140,7 @@ SCENES = {
  '2026-10-03': (loan_tide, 'The HDB rate stayed flat while the banks’ benchmark rose above it for a while, then sank back.', 'A pier at 2.6 per cent, the HDB loan rate, over a sea whose level is the 3-month SORA benchmark from 2010 to 2026. The sea covers the pier for 28 months.'),
  '2026-10-17': (road_cars, 'More cars owned for each lane of main road, speed rose too, and the data cannot say whether COE or ERP did it.', 'Cars owned for each kilometre of main-road lane rose by a quarter from 2005 to 2017, drawn as four cars and five. Peak-hour speed was 27 km/h, then 30.'),
  '2026-11-14': (yen_balloons, 'Most of the Singapore dollar’s gain on the yen was the yen falling.', 'Two balloons that started level. The Singapore dollar rose by 31 per cent of the gap and the yen fell by 73 per cent of it; a 4 per cent remainder runs the other way.'),
+ '2027-01-09': (flats_town, 'When COE prices rose, HDB flats near town did not clearly gain more than flats further out.', 'A car on a lift rises from about 37,000 to about 106,000 dollars, the average COE premium in 2020 and in 2023. Its rope hangs loose, tied to neither of two HDB blocks, one near town and one further out. From 2016 to 2026 the main test found no clear extra gain near town when COE premiums rose, though a small one either way is possible; nine side checks gave mixed answers. The heights of the blocks are not prices.'),
  '2026-12-12': (voucher_plate, 'Hawker food rose about a cent more than usual at five CDC voucher launches, within normal swings.', 'A five-dollar plate of food and a small pile: on average about 1 cent more than usual against restaurant prices at five launches, within normal swings and under 2.5 cents, the line fixed in advance.'),
 }
 
@@ -142,5 +156,6 @@ CREDIT = {   # what the page prints under the picture: source, dates
  '2026-10-17': (LTA, '2005 and 2017, arterial roads'),
  '2026-10-31': ('Ministry of Manpower, Occupational Wage Survey', 'June 2009 to 2014 against June 2017 to 2019 and 2022'),
  '2026-11-14': ('Bank for International Settlements', '2021 to 2025'),
+ '2027-01-09': ('HDB via data.gov.sg; COE premiums, LTA via SingStat', 'January 2016 to September 2026'),
  '2026-12-12': (DOS, 'five voucher launches, December 2021 to June 2026'),
 }

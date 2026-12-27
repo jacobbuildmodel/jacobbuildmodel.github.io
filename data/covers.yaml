@@ -29,6 +29,9 @@
 "2026-11-14":
   source: "Bank for International Settlements"
   dates: "2021 to 2025"
+"2027-01-09":
+  source: "HDB via data.gov.sg; COE premiums, LTA via SingStat"
+  dates: "January 2016 to September 2026"
 "2026-12-12":
   source: "Department of Statistics Singapore"
   dates: "five voucher launches, December 2021 to June 2026"
