@@ -1,19 +1,19 @@
 {{- /* layouts/partials/cover.html
-   A project's cover (scholarly layer, November 2026; Jacob's decision V1):
-   a ridgeline drawn by tools/make_covers.py from the project's own
-   published series. The SVG (assets/covers/<page>.svg) is inlined so its
-   ridges take the colour of the project's theme in both themes; it is decoration
-   (aria-hidden), and the credit line under it says what it was drawn from
-   (data/covers.yaml, written by the same script). A project without a cover
+   A project's picture (December 2026): a small scene that says the project's
+   finding at a glance, drawn by tools/pictures/ from the numbers in its
+   article. The SVG (assets/covers/<page>.svg) is inlined and carries its own
+   description for screen readers; its movement plays once
+   (assets/css/extended/pictures.css). The line under it names the source
+   (data/covers.yaml, written by the same script). A project without a picture
    prints nothing. */ -}}
 {{- with .File }}
 {{- $name := .ContentBaseName }}
 {{- with resources.Get (printf "covers/%s.svg" $name) }}
 {{- $c := index site.Data.covers $name }}
-{{- if not $c }}{{ errorf "cover.html: assets/covers/%s.svg has no entry in data/covers.yaml; rerun tools/make_covers.py" $name }}{{ end }}
+{{- if not $c }}{{ errorf "cover.html: assets/covers/%s.svg has no entry in data/covers.yaml; rerun tools/pictures/make_pictures.py" $name }}{{ end }}
 <figure class="cover{{ with partial "topic_of.html" $ }} topic-{{ . }}{{ end }}">
   {{ .Content | safeHTML }}
-  <figcaption class="cover-credit">Cover: drawn by code from {{ $c.series }}, {{ $c.source }}, {{ $c.dates }}. Script in the repository.</figcaption>
+  <figcaption class="cover-credit">Picture: drawn by code from this project's numbers. Data: {{ $c.source }}, {{ $c.dates }}. Script in the repository.</figcaption>
 </figure>
 {{- end }}
 {{- end }}

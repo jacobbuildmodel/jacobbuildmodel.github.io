@@ -4,9 +4,8 @@
    start-lta), the Projects index and the Lessons index, so a project looks
    the same wherever it is listed.
 
-   Order inside the card: the project's data cover (assets/covers/<page>.svg,
-   inlined so its ridges take the theme's colour in both themes; decoration,
-   hidden from screen readers), the page's own title (never typed), then
+   Order inside the card: the project's picture (assets/covers/<page>.svg, inlined;
+   hidden from screen readers here, since the title beside it says the same), the page's own title (never typed), then
    any of: a summary, the method, the score, one line of facts. The whole
    card is one link.
 
@@ -21,8 +20,8 @@
 {{- $p := .page }}
 {{- if not $p }}{{ errorf "work_card.html: no page given" }}{{ end }}
 {{- $kind := .kind | default "project" }}
-{{- /* The theme's colour (topic_of.html): the cover takes it; a page outside
-       data/projects.yaml has none and its cover stays in ink. */}}
+{{- /* The theme's colour (topic_of.html) marks the card on a phone; a page
+       outside data/projects.yaml has none. */}}
 {{- $topic := partial "topic_of.html" $p }}
 <a class="work-card{{ with $topic }} topic-{{ . }}{{ end }}" href="{{ $p.RelPermalink }}">
   {{- if ne .cover false }}

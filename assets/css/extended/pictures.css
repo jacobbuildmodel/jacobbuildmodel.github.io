@@ -1,0 +1,27 @@
+/* Project pictures (assets/covers/<page>.svg, drawn by tools/pictures/): a small
+   scene on each project and its card. What moves is the thing the project
+   found, and it plays once: a picture off screen waits (is-waiting, set by
+   extend_footer.html) and starts when it scrolls into view. With no script,
+   or when the reader asks for less motion, the finished picture is simply
+   there. An article's picture is left out of its printed page. */
+.cover { margin: 0 0 var(--s5); }
+.cover-credit { margin-top: var(--s2); font-family: var(--font-sans); font-size: 0.74rem; line-height: 1.45; color: var(--ink-3); }
+.pic { display: block; width: 100%; height: auto; border-radius: 4px; }
+.cover .pic { max-width: 560px; }
+.pic text { font-family: var(--font-sans); }
+.pic-up { animation: pic-up 1s cubic-bezier(.2,.9,.3,1) both; transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes pic-up { from { transform: scaleY(0); } }
+.pic-drop { animation: pic-drop .85s cubic-bezier(.3,1.3,.5,1) both; }
+@keyframes pic-drop { from { transform: translateY(-46px); opacity: 0; } 65%, to { opacity: 1; } }
+.pic-move { animation: pic-move 1.4s cubic-bezier(.2,.9,.3,1) both; }
+@keyframes pic-move { from { transform: translate(var(--x, 0), var(--y, 0)); } }
+.pic-wipe { animation: pic-wipe 2.4s linear both; }
+@keyframes pic-wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+.pic-drive { animation: pic-drive 2.4s cubic-bezier(.2,.7,.3,1) both; }
+@keyframes pic-drive { from { transform: translateX(var(--x)); } }
+.pic-bob { animation: pic-bob 1.6s ease-in-out 2 alternate; }
+@keyframes pic-bob { to { transform: translateY(-3px); } }
+.pic.is-waiting * { animation-play-state: paused; }
+html[data-theme="dark"] .pic { filter: brightness(.9); }
+@media (prefers-reduced-motion: reduce) { .pic * { animation: none; } }
+@media print { .pic * { animation: none; } .cover { display: none; } }
