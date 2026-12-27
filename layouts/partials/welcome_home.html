@@ -5,9 +5,8 @@
      the record in one line (record_line.html), read from the record's
        front matter at build time, and the same numbers as a deck of
        pillars (deck.html)
-     three buttons: Start here (/start/), The record (/record/), How I work
-       (/process/), in that order
-     "Three projects to read first": Start here's own heading and its three
+     two buttons: The record (/record/), How I work (/process/)
+     "Three projects to read first": the three
        work cards (lead_projects.html), nothing typed again
      "What I do" and its three lines, unchanged
    Jacob's look choice L6, option A (2 December 2026): "The homepage should
@@ -16,16 +15,24 @@
    he is and how the work is done, and still prints the why sentence
    (welcome-why shortcode). Jacob: "The loss of the Diploma sentence from
    the homepage is not material."
+   Jacob's choice W3 (27 December 2026): Home and Start here are one page. It
+   opens with who he is (`intro` in content/_index.md), drops the Start here
+   button, and carries Start here's failed prediction, "What is different",
+   the reply to LTA and "Next" (the words of content/_index.md, split by its
+   what-i-do comment). /start/ is an alias of this page.
    Every page is found with site.GetPage, so a moved page stops the build. */ -}}
 {{- $w := site.Params.welcome }}
 {{- if not $w.heading }}{{ errorf "welcome_home.html: hugo.toml needs params.welcome.heading" }}{{ end }}
-{{- $start := site.GetPage "/start" }}
 {{- $record := site.GetPage "/record" }}
 {{- $how := site.GetPage "/process" }}
-{{- if not (and $start $record $how) }}{{ errorf "welcome_home.html: the three buttons need /start, /record and /process pages" }}{{ end }}
+{{- if not (and $record $how) }}{{ errorf "welcome_home.html: the two buttons need /record and /process pages" }}{{ end }}
 <header class="welcome">
   {{- /* An h2: the masthead's wordmark is the home page's one h1 (header.html). */}}
   <h2 class="welcome-title">{{ $w.heading }}</h2>
+  {{- with .Params.intro }}
+  <p class="welcome-intro">{{ . }}</p>
+  {{- else }}{{ errorf "welcome_home.html: content/_index.md needs intro: in its front matter" }}
+  {{- end }}
   {{- partial "record_line.html" . }}
   {{- /* The record line as a picture: one pillar a sealed prediction (deck.html), read from the
          same front matter as the line above it. On a desktop it stands in the right third,
@@ -35,16 +42,17 @@
   {{- partial "deck.html" (dict "held" .Params.held "failed" .Params.failed "neither" .Params.neither "void" (.Params.void | default 0) "class" "is-hero" "labels" true) }}
   {{- end }}
   <nav class="welcome-buttons" aria-label="Where to start">
-    <a class="welcome-button is-first" href="{{ $start.RelPermalink }}">{{ $start.Title }}</a>
-    <a class="welcome-button" href="{{ $record.RelPermalink }}">{{ $record.Title }}</a>
+    <a class="welcome-button is-first" href="{{ $record.RelPermalink }}">{{ $record.Title }}</a>
     <a class="welcome-button" href="{{ $how.RelPermalink }}">{{ $how.Title }}</a>
   </nav>
 </header>
 <section class="welcome-projects" aria-labelledby="welcome-projects-title">
-  {{- /* Start here's heading, word for word (content/start.md). */}}
   <h2 id="welcome-projects-title" class="open-strip-title">Three projects to read first</h2>
   {{- partial "lead_projects.html" . }}
 </section>
+{{- $parts := split .Content "<!-- what-i-do -->" }}
+{{- if ne (len $parts) 2 }}{{ errorf "welcome_home.html: content/_index.md needs exactly one what-i-do comment" }}{{ end }}
+<div class="landing welcome-more"><div class="post-content md-content">{{ index $parts 0 | safeHTML }}</div></div>
 {{- with $w.whatido }}
 <section class="what-i-do" aria-labelledby="what-i-do-title">
   <h2 id="what-i-do-title" class="open-strip-title">What I do</h2>
@@ -61,3 +69,4 @@
   </ul>
 </section>
 {{- end }}
+<div class="landing welcome-more"><div class="post-content md-content">{{ index $parts 1 | safeHTML }}</div></div>

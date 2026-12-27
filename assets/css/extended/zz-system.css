@@ -213,14 +213,19 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
 .tally-bar .is-neither { background: var(--accent-quiet); border-inline-start: 1px solid var(--navy-text); }
 .tally-bar .is-void { background: var(--tint); border-inline-start: 1px dashed var(--navy-text); }
 
-/* ---- 5. Start here groups ----
-   content/start.md wraps its sections in {{% group %}} and {{% row %}}
+/* ---- 5. Groups on the home page ----
+   content/_index.md (content/start.md until 27 December 2026) wraps its sections in {{% group %}} and {{% row %}}
    (layouts/shortcodes/group.html, row.html). On a desktop a row puts two
    groups side by side; on a phone everything is one column. */
 .landing-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 var(--s8); }
 @media (min-width: 900px) { .landing-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .landing-row > .landing-group > h2:first-child { margin-top: var(--s8); }
 .landing-group > :last-child { margin-bottom: 0; }
+/* On the home page (Start here joined it on 27 December 2026) the groups follow other sections, so they keep the
+   home page's own step between sections. */
+.welcome-more .landing-row > .landing-group > h2:first-child { margin-top: var(--s7); }
+.welcome-more + .what-i-do .open-strip-title { margin-top: var(--s7); }
+@media (max-width: 600px) { .welcome-more .landing-row > .landing-group > h2:first-child { margin-top: var(--s6); } }
 .landing-group.is-different ul { margin: 0; padding: 0; list-style: none; max-width: 68ch; }
 .landing-group.is-different li { margin: 0 0 var(--s3); }
 .landing-group.is-different ul + p { padding-top: var(--s4); border-top: var(--rule); color: var(--ink-2); }
