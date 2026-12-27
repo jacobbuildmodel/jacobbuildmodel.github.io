@@ -125,7 +125,7 @@ def flats_town():
     o += moving(f"<rect x='82' y='{hi:.1f}' width='68' height='5' fill='{COIN}' stroke='{COIN_EDGE}'/>" + car(116,hi) + rope, y=lo-hi, delay=.3) + text(78,hi+5,'2023',12.5,INK2,700,'end') + text(78,hi+22,'$106,000',17,weight=800,anchor='end')
     for x, w, h in ((214,40,74),(276,74,48)): o += hdb(x,b-h,w,h,'#fff','#e0a89b') + f"<rect x='{x-2}' y='{b-h-4}' width='{w+4}' height='5' fill='#c76c56'/>"   # a tower and a slab: their heights are not prices
     o += f"<circle cx='222' cy='{b-84}' r='5' fill='none' stroke='#7a4a12' stroke-width='2.6'/>" + text(180,66,'no clear link',13.5,'#7a4a12',800,'start')
-    o += text(352,20,'When COEs rose, HDB flats near town did not',14,weight=800,anchor='end') + text(352,37,'clearly gain more than those further out.',14,weight=800,anchor='end')
+    o += text(352,20,'When COEs rose, HDB flat prices near town',14,weight=800,anchor='end') + text(352,37,'did not clearly rise more than further out.',14,weight=800,anchor='end')
     return o + text(110,b+16,'COE price, yearly average',12.5,WHITE,700) + text(234,b+16,'near town',13,WHITE,700) + text(313,b+16,'further out',13,WHITE,700) + text(352,b+31,'Main test, 2016 to 2026. Nine side checks gave mixed answers.',12,'#ffe3da',600,'end')
 
 # page: (draw, say, alt)
