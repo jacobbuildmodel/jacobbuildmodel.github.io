@@ -14,6 +14,11 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **1 January 2027.** [Minimum wage or the Progressive Wage Model](/economics/2026-10-31/). An independent rebuild reproduced every number and all four verdicts, and found that some sentences said more than the numbers do.
+  Landscape workers' bottom pay "pulled about a quarter ahead of comparable jobs": it gained about a quarter on them and stayed below them in every year compared, from about 26 per cent below, on average, to about 8 per cent below. The first chart's title said the same and is corrected.
+  "Well inside my line" and "was not drifting away": six yearly points cannot show either, and the page now gives the interval. Cleaners' pay "was already moving" before their ladder: that is true of guards; for cleaners, four years are too few to tell.
+  "Two unsealed variants" were sealed, and not scored. "For a large share of the lowest-paid" was never measured; the page now speaks of the worker at the one-in-four mark. A drift found before the ladder "would turn its gain into a trend": it would shrink the gain, and only about 3 per cent a year would remove it.
+  The page also now says that the pay is gross, how few workers and years the result rests on, how wide the range is by other methods, and that three of seven other ways of measuring whether the rest kept pace keep that result. No number, result, score or verdict changed.
 - **27 December 2026.** The [home page](/), [Start here](/start/), [How I work](/process/) and [My two models](/process/models/). Four statements about the site were wrong or out of date.
   "40 sealed predictions, all published" left out four that are sealed and not yet answered; it now says 40 resolved so far, which counts those answered and those ruled void. "The policy research on this site commits to each prediction before the data is
   opened" was not true of the first four pieces on COEs, which sealed nothing; it now leaves those four out. How I work said that titles go to friends before they ship, and that when friends disagree with the
