@@ -7,8 +7,8 @@
 .welcome-intro {
   margin: var(--s3) 0 0;
   font-family: var(--font-serif);
-  font-size: var(--fs-lead);
-  line-height: 1.45;
+  font-size: var(--fs-body);
+  line-height: 1.5;
   color: var(--ink-2);
 }
 .record-line {

@@ -311,6 +311,11 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
 .welcome-projects .open-strip-title,
 .what-i-do .open-strip-title { margin-top: var(--s6); font-family: var(--font-serif); font-size: var(--fs-h2); line-height: 1.25; }
 .what-i-do-list li { font-family: var(--font-serif); font-size: var(--fs-body); }
+/* On a desktop the three lines stand side by side, under the three project cards. */
+@media (min-width: 900px) {
+  .welcome-more + .what-i-do { max-width: none; }
+  .what-i-do-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--s6); }
+}
 
 /* ---- 9. The deck ----
    layouts/partials/deck.html: one pillar for each sealed prediction under
