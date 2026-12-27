@@ -34,6 +34,9 @@ Since 2010 the Category A quota has risen 62%, and the average premium, in nomin
 Compared within each year, 1% more certificates goes with a premium about 0.3% lower. Applied on
 a log scale to the sixteen years, on this estimate, the larger quota alone implies a premium about
 14% lower. The premium rose anyway, so whatever moved demand outran the extra certificates.
+The start year matters: the 2026 quota is smaller than in every year from 2005 to 2009 and from 2015
+to 2019. Even counted from those years, on this estimate, the smaller quota accounts for at most about a
+sixth of the premium's rise, measured in logs.
 
 The lesson I take from it is about how to read a price. A high premium looks like a shortage, and
 the common argument is that the government keeps cutting the quota. A quota fixed in advance turns
