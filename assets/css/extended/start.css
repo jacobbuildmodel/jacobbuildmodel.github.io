@@ -1,9 +1,16 @@
 /* The start-here PR (Jacob, 26 November 2026): the home page's record line
-   and three buttons, the Start here page (/start/), the record as a
-   scoreboard (/record/). Same tokens as every other file (00-tokens.css);
+   and buttons, and the record as a scoreboard (/record/). Start here became
+   part of the home page on 27 December 2026. Same tokens as every other file (00-tokens.css);
    no script. Checked at 390 px, light and dark. */
 
-/* ---- home: the record in one line, then three buttons ---- */
+/* ---- home: who he is, the record in one line, then two buttons ---- */
+.welcome-intro {
+  margin: var(--s3) 0 0;
+  font-family: var(--font-serif);
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  color: var(--ink-2);
+}
 .record-line {
   margin: 10px 0 0;
   font-family: var(--font-serif);
@@ -14,7 +21,7 @@
 }
 .welcome-buttons {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
   margin: 16px 0 0;
 }
@@ -35,7 +42,7 @@
 .welcome-button:hover,
 .welcome-button:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 
-/* ---- the Start here page ----
+/* ---- the published miss (Start here until 27 December 2026, now Home) ----
    Its layout, groups, cards and the published miss are styled in
    zz-system.css since the site-wide redesign (December 2026). The rules
    that kept it "as close to one phone screen as the words allow" by

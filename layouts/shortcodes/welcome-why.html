@@ -1,5 +1,5 @@
 {{- /* layouts/shortcodes/welcome-why.html
    Prints site.Params.welcome.why, Jacob's own sentence on why economics
-   (hugo.toml), on the Start here page. The home page printed it too until
-   Jacob's look choice L6 (2 December 2026). Usage: {{< welcome-why >}} */ -}}
+   (hugo.toml), under "Next" on the home page (on Start here until
+   27 December 2026). Usage: {{< welcome-why >}} */ -}}
 {{- with site.Params.welcome.why }}{{ . }}{{ else }}{{ errorf "welcome-why shortcode: hugo.toml has no params.welcome.why" }}{{ end }}

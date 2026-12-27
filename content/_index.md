@@ -1,35 +1,19 @@
 ---
-title: "Start here"
-description: "Who I am, what is different about the work, and where the proof is."
-layout: start
-hideDescription: true
-showToc: false
-hidemeta: true
+# The home page's words. Home and Start here became one page on Jacob's choice W3 (27 December 2026);
+# the old address /start/ leads here. The heading, the record line, the pillars, the buttons, the three projects
+# and "What I do" come from layouts/partials/welcome_home.html; it prints `intro` under the heading, and the two
+# parts below on either side of "What I do" (the split is the what-i-do comment).
+aliases: ["/start/"]
+intro: "I'm Jacob Ong, a polytechnic graduate on the UBS SUPER Programme, applying to read Economics at university. This site is my own work, done outside that programme."
 ---
-
-I'm Jacob Ong, a polytechnic graduate on the UBS SUPER Programme, applying to read Economics at
-university. I test Singapore's favourite economic arguments against public data. This site is my
-own work, done outside that programme.
-
-{{% group class="is-projects" %}}
-## Three projects to read first
-
-{{< start-projects >}}
-{{% /group %}}
 
 {{% row %}}
 {{% group class="is-record" %}}
-## The record
-
-{{< record-tally >}}
-
-### One that failed
+## One that failed
 
 From the GST project:
 
 {{< record-miss piece="/economics/2026-09-08" words="national index" >}}
-
-{{< page-button "/record" >}}
 {{% /group %}}
 
 {{% group class="is-different" %}}
@@ -44,6 +28,8 @@ AI models write the code and the first drafts. I set the rules and every confide
 every page. Mistakes that reach publication are mine.
 {{% /group %}}
 {{% /row %}}
+
+<!-- what-i-do -->
 
 {{% row %}}
 {{% group class="is-lta" %}}
