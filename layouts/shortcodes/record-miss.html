@@ -3,7 +3,7 @@
    content/scorecard.md at build time, with its seal date: the section that
    links to `piece`, the one bullet in it whose text contains `words`. The
    build stops unless exactly one bullet matches. Start-here PR, 26 November
-   2026 (the GST national-index miss on the Start here page).
+   2026 (the GST national-index miss on the Start here page, now part of Home).
    Usage: {{< record-miss piece="/economics/2026-09-08" words="national index" >}} */ -}}
 {{- $piece := .Get "piece" }}{{ $words := .Get "words" }}
 {{- $pg := site.GetPage $piece }}
