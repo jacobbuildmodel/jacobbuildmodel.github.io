@@ -138,7 +138,7 @@ Sealed 28 September 2026. Revisit 31 October 2027.
 
 ## COE or ERP: which one actually keeps Singapore's roads moving?
 
-[From 2005 to 2017 roads carried about a quarter more cars per lane. Peak speeds held.](/economics/2026-10-17/)
+[COE or ERP? The data cannot say: from 2005 to 2017 cars per lane rose about a quarter and peak speeds changed by less than 3 km/h](/economics/2026-10-17/).
 Sealed 26 September 2026. Revisit 17 October 2027.
 
 - **Failed.** Every scored year's average peak speed would sit inside the Land
@@ -146,11 +146,11 @@ Sealed 26 September 2026. Revisit 17 October 2027.
   on arterial roads. Confidence 35%. Result: arterial roads ran above the band in
   2016 (30.4 km/h) and 2023 (31 km/h). No year fell below either band.
 - **Held.** Once road space is allowed for, peak speed would barely move as cars
-  per lane-kilometre changed. Confidence 65%. Result: from 2005 to 2017 crowding
-  rose 22 per cent on expressways and 25 per cent on arterial roads; expressway
+  per lane-kilometre changed. Confidence 65%. Result: from 2005 to 2017 cars per
+  lane rose 22 per cent on expressways and 25 per cent on arterial roads; expressway
   speed did not move with it, and arterial speed rose.
 - **Failed.** Cars would be driven no more than 3 per cent less in the seven
-  dearest COE years than in the seven cheapest. Confidence 20%. Result: 11.0 per
+  dearest COE years of 2005 to 2018 than in the seven cheapest. Confidence 20%. Result: 11.0 per
   cent less, 17,600 km per car against 19,772.
 - **Neither.** Once the number of cars is known, the COE premium would add nothing
   to explaining peak speed. Confidence 70%. Result: true on expressways; on

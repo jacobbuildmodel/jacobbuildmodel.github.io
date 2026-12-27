@@ -96,7 +96,7 @@ def road_cars():
             x = 66+(i+.5)*(214/n)
             o += f"<g class='drive' style='--x:{-300-i*6}px;animation-delay:{d}s'>" + car(x,y+37,('#e2483d','#ffc93c','#2f9be0','#fff','#2f8f4e')[i],.74) + "</g>"
         o += f"<rect y='{y}' width='62' height='50' fill='{NAVY}'/><rect x='284' y='{y}' width='76' height='50' fill='{NAVY}'/>" + text(31,y+31,yr,16,WHITE,800) + text(322,y+27,kmh,21,SUN,800) + text(322,y+42,'km/h',12,WHITE,600)
-    return o + text(180,34,'A quarter more cars owned per lane',15,weight=800) + text(180,114,'Speeds held. COE or ERP? The data cannot say.',13,INK,700) + text(180,191,'Main roads. Speed is at peak hour',13,INK2)
+    return o + text(180,34,'A quarter more cars owned per lane',15,weight=800) + text(180,114,'Speed rose too. COE or ERP? The data cannot say.',13,INK,700) + text(180,191,'Main roads. Speed is at peak hour',13,INK2)
 
 def yen_balloons():
     m, u = 88, .62   # heights are shares of the whole rise: 31 up, 73 down (a 4% remainder runs the other way)
@@ -125,7 +125,7 @@ SCENES = {
  '2026-09-12': (car_vs_bike, 'Since 2022 the Category A car COE went up and the motorcycle COE went down.', 'From the same 2022 level, the Category A car premium is 43 per cent higher and the motorcycle premium 17 per cent lower in 2025 to 2026.'),
  '2026-09-19': (flat_years, 'A 4-room resale flat costs fewer years of pay than in 2013, but more than in 2019.', 'Three piles of blocks, one block for each year of median household income from work: 5.4 years in 2013, 4.0 in 2019, 5.0 in 2025.'),
  '2026-10-03': (loan_tide, 'The HDB rate stayed flat while the banks’ benchmark rose above it for a while, then sank back.', 'A pier at 2.6 per cent, the HDB loan rate, over a sea whose level is the 3-month SORA benchmark from 2010 to 2026. The sea covers the pier for 28 months.'),
- '2026-10-17': (road_cars, 'More cars owned for each lane, speeds held, and the data cannot say whether COE or ERP did it.', 'Cars owned for each kilometre of main-road lane rose by a quarter from 2005 to 2017, drawn as four cars and five. Peak-hour speed was 27 km/h, then 30.'),
+ '2026-10-17': (road_cars, 'More cars owned for each lane of main road, speed rose too, and the data cannot say whether COE or ERP did it.', 'Cars owned for each kilometre of main-road lane rose by a quarter from 2005 to 2017, drawn as four cars and five. Peak-hour speed was 27 km/h, then 30.'),
  '2026-11-14': (yen_balloons, 'Most of the Singapore dollar’s gain on the yen was the yen falling.', 'Two balloons that started level. The Singapore dollar rose by 31 per cent of the gap and the yen fell by 73 per cent of it; a 4 per cent remainder runs the other way.'),
  '2026-12-12': (voucher_plate, 'Hawker food rose about a cent more than usual at five CDC voucher launches, within normal swings.', 'A five-dollar plate of food and a small pile: on average about 1 cent more than usual against restaurant prices at five launches, within normal swings and under 2.5 cents, the line fixed in advance.'),
 }

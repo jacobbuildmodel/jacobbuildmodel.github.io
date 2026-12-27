@@ -1,7 +1,7 @@
 {
  "cdc_chart1_launches.svg": "b62af9cfa44f62fe06c0eaf3567f3298566d091960e8857a74c4e7ae83fd3be5",
  "chart1_hdb_vs_sora.svg": "d4ac1cb624c5682e33e92e75dfb72de8ee56ae44face78962743c7d9cffec549",
- "chart1_speed_vs_band.svg": "6e61fbed5bf39b4869d58947bd59612a037da9e7eec5465159b47fd37101d474",
+ "chart1_speed_vs_band.svg": "2d95918b683634da7754a6092b93d1c05d0e3fee9a651181df301ef19f12d62e",
  "chart2_breakeven_by_start_year.svg": "8c8b75653bcea64ac326a1ba0244ce3b1e875823973af3a5179d85554a67540a",
  "chart2_door_fee.svg": "784cab6692a9a728906beb76e986ca0f1ffb4d71432dc56c093afee680d928f6",
  "decomposition.svg": "5cb371aa4c1cd08e671c2fa1472706a3376e9bdadbb84f1ad7f4ffeec9b65708",
@@ -15,7 +15,7 @@
  "indexed.svg": "408c8ad1a80e76b6d072e63fb95b55e24f3e148bb81c87561cf5a15b8ed6e111",
  "mechanism.svg": "d7596896c17a4cef0941f100993ea1eace5c3fb505c82cc4d98d55e0d520511a",
  "moto_vs_car.svg": "e4fb34746a5c9839321d546083dc6b8aa73de57061a5032314096bc448ee3068",
- "pwm_chart1_gap.svg": "071b724906957bc45c0eb8133ad6022a4d357b6b2cc494f497c78258b1dbe22e",
+ "pwm_chart1_gap.svg": "224c1bd76ff4efdc3dad9f7689c53152ddb955966d5ada09aa372ce00effefe4",
  "pwm_chart2_pace.svg": "b967f9b576731b08ec855e6c7c88a4419fcda65d519570bc559c6fec7c72fa75",
  "pwm_chart3_rung.svg": "c5b6e96921ac0bf61f0b61b60ba4bcafbc3d418341bd120f104acc15a3860444",
  "sgd_chart1_split.svg": "bcf4a45aa0925ba6b3822745d133bd3fd1437f4a43fd0c491678bff59dc2aa1b",
