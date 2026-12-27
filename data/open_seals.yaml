@@ -13,8 +13,9 @@
 # body_md5 without a reason line.
 
 - path: content/open/2026-09-26-coe-or-erp.md
-  body_md5: 8a37cb9461c72f0598b8257849dead9e
+  body_md5: 11a3e147630a7fdc199484312534c6d6
   seal: https://github.com/jacobbuildmodel/coe-analysis/commit/6d2a345d90015b8911e3be5ccfc76730a9d57206
+  reason: 27 December 2026, on Jacob's word, a dated note added under one line - dated records of ERP before 2018 do exist, so half of the case for COE was not tested, not untestable; no sealed sentence changed
 
 - path: content/open/2026-09-28-minimum-wage-or-pwm.md
   body_md5: efb2f87601d23a1edd873a251e455fec

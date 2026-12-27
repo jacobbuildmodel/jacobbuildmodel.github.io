@@ -80,7 +80,7 @@ exception: fixed-width digits line up in columns. Added 1 Dec 2026; the first ve
   of the ridgeline covers): a small scene that says the finding in three seconds. Lengths and counts come from the
   article's numbers; labels are few and named in plain words; the thing that moves is the thing that was found, once.
 - **Work card** (`work_card.html`): picture, title, then method, score, facts. The whole card is the link; the title
-  underlines on hover. Used on Start here, Projects and Lessons. A page with no picture shows none.
+  underlines on hover. Used on Home, Projects and Lessons. A page with no picture shows none.
 - **The record in numbers** (`record_tally.html`): the total large, four results with their pillar glyphs, one bar in
   the same order. Read from `content/scorecard.md`; the build stops if the parts do not add up.
 - **Groups and rows** (`group.html`, `row.html` shortcodes): sections of a landing page; two side by side on a
@@ -97,7 +97,8 @@ exception: fixed-width digits line up in columns. Added 1 Dec 2026; the first ve
 - **Page button** (`page-button.html`): a link to another page, labelled with that page's own title.
 
 ## Layout
-- Landing pages (Start here, the record, Projects, Lessons) carry the class `landing`: a 1040px frame on a desktop,
+- Home and Start here are one page since 27 December 2026 (`content/_index.md` and `welcome_home.html`; `/start/` leads to it).
+- Landing pages (the lower part of Home, the record, Projects, Lessons) carry the class `landing`: a 1040px frame on a desktop,
   prose inside it kept to 68 characters a line. Reading pages keep the 660px measure.
 - Spacing has two speeds: tight inside a group (8 to 16px), generous between groups (48 to 64px); more space above a
   heading than below it.
