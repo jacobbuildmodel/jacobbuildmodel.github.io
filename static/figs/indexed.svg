@@ -24,7 +24,7 @@
 <text x="354" y="169.6" font-size="14" fill="var(--fig-ink-3,#55667a)">up 62%</text>
 <line x1="100.2" y1="91.4" x2="100.2" y2="220" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
 <text x="107.2" y="74.3" font-size="14" fill="var(--fig-ink-3,#55667a)">2013: quota at its lowest,</text>
-<text x="107.2" y="90.3" font-size="14" fill="var(--fig-ink-3,#55667a)">premium near its peak</text>
-<text x="44" y="256" font-size="14" fill="var(--fig-ink-3,#55667a)">Annual means of 24 bidding exercises per year.</text>
+<text x="107.2" y="90.3" font-size="14" fill="var(--fig-ink-3,#55667a)">premium at an earlier peak</text>
+<text x="44" y="256" font-size="14" fill="var(--fig-ink-3,#55667a)">Annual means of 24 bidding exercises a year (18 in 2020).</text>
 <text x="44" y="272" font-size="14" fill="var(--fig-ink-3,#55667a)">2026 covers 15 exercises to August.</text>
 </svg>
