@@ -176,8 +176,9 @@ acted on before a draft goes to Jacob for review.
   repository behind it — currently `coe-analysis`, `gst-passthrough`, and `hdb-affordability`,
   all under `github.com/jacobbuildmodel`. Link a new finding's repo the same way rather than
   inlining code in the post.
-- `content/about.md` is the portfolio page (Jacob, 4 Nov 2026). `tools/portfolio_pdf.py` turns
-  its text into the one-page PDF in `static/portfolio/`; rerun it whenever the page changes.
+- `content/about.md` is the portfolio page (Jacob, 4 Nov 2026). The one-page PDF made
+  from it in November was taken down on 27 December 2026 (Jacob): it still printed withdrawn words. Its old
+  address is an alias of `/about/`. `tools/portfolio_pdf.py` is kept but no PDF is on the site.
   The stock pages (`content/stocks/`) were removed the same day; their old URLs are aliases of
   `/about/`.
 - `content/process/` — the Method pages. `_index.md` is the hub at `/process/`, written for a retail

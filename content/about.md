@@ -5,8 +5,9 @@ showToc: false
 hidemeta: true
 # The stocks pages were removed on 4 Nov 2026 (history stays in git). Their
 # old URLs, and the sector and tag lists that served only them, now redirect
-# here instead of ending on a 404.
+# here instead of ending on a 404. So does the one-page PDF of November 2026, taken down on 27 December.
 aliases:
+  - /portfolio/Jacob-Ong-portfolio-2026-11.pdf/
   - /stocks/
   - /stocks/definitions/
   - /sectors/
@@ -112,7 +113,5 @@ partly by getting better at those.
 
 My email is [jacobong999@gmail.com](mailto:jacobong999@gmail.com). Questions and counter-arguments
 can also go through [the question form](/connect/).
-
-[A one-page summary of the projects (PDF)](/portfolio/Jacob-Ong-portfolio-2026-11.pdf), dated November 2026.
 
 Mistakes that reach publication are mine.
