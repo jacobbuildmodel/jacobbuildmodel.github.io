@@ -61,8 +61,8 @@ Status: **R** = the ratchet script enforces it today. **D** = already a rule in 
 
 **Counts on 28 December 2026** (28 pages at 390px, `LIMITS.json`): text under 12px, 0. Chart labels under 11px, 0.
 Links and buttons under 24px, 0. Pages with too many text sizes, 0. Pages over 350 KB, 0. Chart labels started at 508,
-nearly all of them at 10.6px: just under the line, not unreadable. Text sizes started at 15 pages. The tightest page now
-is `/corrections/`, almost at 350 KB.
+nearly all of them at 10.6px: just under the line, not unreadable. Text sizes started at 15 pages. `/corrections/` was
+almost at 350 KB until the hidden copy of its text was removed (`layouts/partials/templates/schema_json.html`).
 
 ## 4. Eight ideas, best first
 
