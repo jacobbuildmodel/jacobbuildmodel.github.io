@@ -68,22 +68,18 @@ It also came with a lesson. Nearly every rule on the How I work page exists
 because an early version of one of these systems produced something fluent and
 wrong. The rules are what's left after that. Two lapses that changed the rules are set out under [Lapses on record](/process/#lapses).
 
-I define the objectives, formulate the hypotheses, design the architecture, establish the analytical
-frameworks and set the standards for evidence and accuracy. AI agents serve as my research and
-analytical workforce: independently discovering information, investigating hypotheses, developing
-models, analysing data, challenging assumptions and continuously improving the system. They expand
-the scope and depth of what I can investigate, but they do not replace my judgement. I retain
-ownership of the research direction and final investment decisions for my own portfolio (not advice
-to anyone).
+I set the objectives, the hypotheses, the design and the standard of evidence. Within those, AI
+agents search for information, test the hypotheses, build the models, analyse the data and argue
+against my assumptions. They widen what I can investigate. They do not replace my judgement: I own
+the research direction and the final investment decisions for my own portfolio (not advice to
+anyone).
 
 That is how I work across the three systems I direct: the policy research on this site,
 [a private portfolio research system](/process/drive/), and [a research model](/process/models/). The last two are
 described under How I work.
 
-I do not want AI agents that merely follow instructions or produce summaries. I want an intelligent
-research ecosystem that can investigate independently, identify questions I have overlooked,
-challenge my assumptions, discover better methodologies and develop solutions beyond my initial
-ideas. I establish the mission and standards; the agents explore, build, analyse and improve. Every
+I do not want agents that only follow instructions or write summaries. I want them to find the
+question I overlooked, challenge what I assume and propose a better method than my first idea. Every
 conclusion must withstand evidence, and every sealed prediction on this site is published, with its result once it is known, or the reason it could not be scored.
 
 ## Why I built the site
