@@ -5,7 +5,7 @@
 # "overdue" from the next day, Singapore time, on the daily rebuild.
 #
 #   date   YYYY-MM-DD, the last day that keeps the promise
-#   what   what will be public by then: plain words, no result, no confidence
+#   what   what will be public by then: plain words that fit one line on a phone, no result, no confidence
 #   link   where the promise was made (optional)
 #   done   the page that kept it, added the day it is kept; the row then leaves the board
 #
@@ -14,12 +14,12 @@
 # or removed: it stays until `done`.
 
 - date: "2027-01-24"
-  what: "Budget 2027: my predictions sealed before the speech"
+  what: "Budget 2027 predictions sealed"
 
 - date: "2027-01-31"
-  what: "Million-dollar flats: the result published"
+  what: "Million-dollar flats result"
   link: "/open/2026-10-12-million-dollar-flats"
 
 - date: "2027-03-23"
-  what: "CDC vouchers: the January hawker price bet scored"
+  what: "January hawker prices scored"
   link: "/economics/2026-12-12"

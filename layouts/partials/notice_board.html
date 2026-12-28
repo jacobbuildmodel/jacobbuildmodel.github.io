@@ -21,7 +21,7 @@
     {{- range first 3 (sort . "date") }}
     {{- $late := lt .date $today }}
     <div class="notice{{ if $late }} is-late{{ end }}">
-      <dt><time datetime="{{ .date }}">{{ time.Format "2 Jan 2006" .date }}</time>{{ if $late }} <strong>overdue</strong>{{ end }}</dt>
+      <dt><time datetime="{{ .date }}">{{ time.Format "2 Jan" .date }}</time>{{ if $late }} <strong>overdue</strong>{{ end }}</dt>
       {{- $what := .what }}
       <dd>{{ with .link }}{{ $p := site.GetPage . }}{{ if not $p }}{{ errorf "notice_board.html: no page at %s" . }}{{ end }}<a href="{{ $p.RelPermalink }}">{{ $what }}</a>{{ else }}{{ $what }}{{ end }}</dd>
     </div>
