@@ -115,7 +115,7 @@ disableKinds = ["taxonomy", "term"]
       path = "/process/drive"
     [[params.welcome.whatido]]
       name = "Research model"
-      text = "Seeks to establish alpha, an edge over the market, in news and sentiment signals."
+      text = "Tests ideas about how news, big events and market mood find their way into prices."
       path = "/process/models"
     [[params.welcome.whatido]]
       name = "Website model"

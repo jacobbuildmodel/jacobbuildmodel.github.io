@@ -41,13 +41,13 @@ events, the macro news, and the mood around them: the language of the news, of a
 earnings calls, and signs in the market such as order flow, volatility and turnover. The aim is a
 game plan for direction and risk.
 
-## The current project: event-driven sentiment
+## The question behind it: news, mood and prices
 
 My question is how news and investor sentiment find their way into prices. If they spread
 gradually rather than all at once (gradual information diffusion, a common explanation for
 post-event drift), a macro event and the first reaction to it may say something about the
-direction that follows. The aim is a strategy built on both sentiment and macro events,
-validated before I trust it. The strategies it studies start from the economy and the
+direction that follows. A strategy built on that idea has to pass its test before I
+trust it. The strategies it studies start from the economy and the
 market, not from chart patterns; hedging against swings in volatility is one of them.
 
 ## The edge I am trying to build
