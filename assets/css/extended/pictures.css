@@ -9,6 +9,9 @@
 .pic { display: block; width: 100%; height: auto; border-radius: 4px; }
 .cover .pic { max-width: 560px; }
 .pic text { font-family: var(--font-sans); }
+/* The smallest labels (11.5 units, the years under the certificate piles) were 10.7px in a
+   335px home-page card: 12 units on a phone, the size the other scenes' year labels already have. */
+@media (max-width: 405px) { .pic [font-size="11.5"] { font-size: 12px; } }
 .pic-up { animation: pic-up 1s cubic-bezier(.2,.9,.3,1) both; transform-box: fill-box; transform-origin: 50% 100%; }
 @keyframes pic-up { from { transform: scaleY(0); } }
 .pic-drop { animation: pic-drop .85s cubic-bezier(.3,1.3,.5,1) both; }
