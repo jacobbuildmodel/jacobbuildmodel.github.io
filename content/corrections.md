@@ -14,8 +14,11 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **28 December 2026, later the same day.** [How I work](/process/) and [About](/about/). An independent check of that day's corrections found two more false statements. No prediction, confidence, result or score changed.
+  The corrected line said that one piece has figures missing from its public code. Two do: the wage page's range of 15 to 38 per cent, and its seven other ways of measuring the third bet, came from a private rebuild.
+  Step 4 said that a seal fingerprints "every script". On [CDC vouchers](/economics/2026-12-12/), the script that writes the results file and prints the January 2027 line was added on 9 December, after the data was opened. The scripts that score the tests were sealed.
 - **28 December 2026.** Dates and links that show the order of the work. No prediction, confidence, result or score changed.
-  [CDC vouchers](/economics/2026-12-12/): "Data opened" said 9 December, the day the bets were scored. The data was downloaded and committed on 5 December, the day after the seal, and the page now says so.
+  [CDC vouchers](/economics/2026-12-12/): "Data opened" said 9 December, the day the bets were scored. The data was downloaded and committed on 5 December, the day after the seal, and the page now says so. A dead link to the National Environment Agency now goes to the Singapore Budget page, which states the same facts.
   [HDB loan or bank loan](/economics/2026-10-03/): the seal and the results linked to copies made when the branch was merged, and GitHub shows both as added on 24 September. The links now go to the originals of 17 September, sealed 14 minutes before the results. The sealed text is the same in both.
   [GST rises](/economics/2026-09-08/) and [HDB affordability](/economics/2026-09-19/) said "No date recorded" for the data. Their files record the download, on 7 and 12 September, so the pages now print those days. The seals on these two pages are dated in the file itself; both went public after the work was done.
 - **28 December 2026.** [Minimum wage or the Progressive Wage Model](/economics/2026-10-31/). The list of bets said that pay would be "at least the ladder's entry wage every year". The sealed line was 97 per cent of it, as the record and the chart say. The lowest year was exactly 100 per cent, so the result is the same. The open question printed on the same page said it loosely too, and now carries a dated note.
