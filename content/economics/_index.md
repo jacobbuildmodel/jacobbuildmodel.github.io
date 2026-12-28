@@ -25,8 +25,8 @@ People around me have strong opinions about COE prices, housing and wages. Usual
 so do I. These are the ones where I went and checked, and some of the answers
 surprised me.
 
-The score counts the predictions I sealed before opening the data: held, failed, in between
-(neither a pass nor a fail) or void (could not be scored as sealed).
+The score counts the predictions I sealed before opening the data, one pillar each: held,
+failed, in between (neither a pass nor a fail) or void (could not be scored as sealed).
 
 > **Next questions.** Does MAS's exchange-rate policy reach the price of imports? Who gains from the
 > COE quota? Is Singapore's productivity slowdown real, or an artefact of how it is measured?
