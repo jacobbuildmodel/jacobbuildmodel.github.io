@@ -20,9 +20,9 @@ The weekly brief (content/briefs/) was retired on 7 September 2026.
 | Homepage intro text | `hugo.toml` → `[params.homeInfoParams]` |
 | Umami analytics ID | `hugo.toml` → `[params.analytics.umami]` |
 | Buttondown newsletter | `hugo.toml` → `[params.newsletter]` |
-| Method page | `content/process.md` |
+| How I work page | `content/process/_index.md` |
 | About / Disclaimer | `content/about.md`, `content/disclaimer.md` |
-| Post structure | `content/briefs/TEMPLATE.md` |
+| Post structure | `content/economics/TEMPLATE.md` |
 | Colours, badges, tables | `assets/css/extended/custom.css` |
 
 ## Source-tier badges

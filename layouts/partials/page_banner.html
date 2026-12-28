@@ -3,11 +3,19 @@
                fed by front matter, on every page in the section but its list.
        open:   once the question is answered, front matter `answered` holds the
                verdict's path and this banner links there -- but only once that
-               page is built (see answered_verdict.html). Nothing else on an
-               open page changes after publication. */}}
+               page is built (see answered_verdict.html). Until then, front
+               matter `testRun: true` prints one line saying the test has been
+               run and when the result is due (`answerDue`), because the body
+               is sealed and still says "Open question" (28 December 2026).
+               Nothing else on an open page changes after publication. */}}
 {{- if eq .Section "open" }}
   {{- with partial "answered_verdict.html" . }}
 <p class="page-banner page-banner-answered"><a href="{{ .RelPermalink }}">Answered: read the verdict</a></p>
+  {{- else }}
+    {{- if .Params.testRun }}
+      {{- if not .Params.answerDue }}{{ errorf "page_banner.html: %s has testRun but no answerDue" .RelPermalink }}{{ end }}
+<p class="page-banner">The test has been run. The result will be published by {{ .Params.answerDue }}.</p>
+    {{- end }}
   {{- end }}
 {{- else if and (eq .Section "decisions") (not .IsSection) }}
   {{- partial "decision_strip.html" . }}
