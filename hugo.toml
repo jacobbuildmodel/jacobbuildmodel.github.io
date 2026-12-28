@@ -7,6 +7,9 @@ baseURL        = "https://jacobbuildmodel.github.io/"
 languageCode   = "en-us"
 title          = "The New Void Deck"          # EDIT - your public site name
 enableRobotsTXT = true
+# A page's last change is the date of its last commit, for the sitemap and shared previews (28 December 2026).
+# Without it both used the page's own date, so the sitemap said Corrections had not changed since September.
+enableGitInfo  = true
 buildDrafts    = false
 buildFuture    = false
 pagination.pagerSize = 10
@@ -60,6 +63,8 @@ disableKinds = ["taxonomy", "term"]
   # SECTOR, STANDOUTS) and a "weekly market analysis" format that no longer
   # exists.
   description = "Singapore's favourite arguments, tested with public data."
+  # The home page's title in the browser tab and in search results (layouts/partials/head_labels.html).
+  homeTitle   = "The New Void Deck: Singapore economics by Jacob Ong"
   keywords    = ["Singapore economics", "COE", "HDB", "GST", "public data"]
   mainSections = ["economics"]
 

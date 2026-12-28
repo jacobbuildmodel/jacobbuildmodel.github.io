@@ -5,7 +5,7 @@
    or when the reader asks for less motion, the finished picture is simply
    there. An article's picture is left out of its printed page. */
 .cover { margin: 0 0 var(--s5); }
-.cover-credit { margin-top: var(--s2); font-family: var(--font-sans); font-size: 0.74rem; line-height: 1.45; color: var(--ink-3); }
+.cover-credit { margin-top: var(--s2); font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.45; color: var(--ink-3); }
 .pic { display: block; width: 100%; height: auto; border-radius: 4px; }
 .cover .pic { max-width: 560px; }
 .pic text { font-family: var(--font-sans); }

@@ -361,6 +361,8 @@ A fact, number or verdict was wrong.
 
 Wording made more accurate, meaning unchanged.
 
+- **27 December 2026.** [CDC vouchers and hawker prices](/economics/2026-12-12/). A dated note added under the January 2027 line, before the January vouchers arrive and before any price for those months is out:
+  the Government is also paying part of the rent of eligible hawker stalls from September 2026 to February 2027, which covers the months this bet is scored on. Bets, lines and numbers changed: none.
 - **20 November 2026.** [About](/about/). "since the GST piece on 4 September 2026" now reads "since the GST piece,
   sealed on 4 September 2026": the piece is dated 8 September and went live on 12 September; 4 September is the day its predictions
   were sealed. Numbers changed: none.

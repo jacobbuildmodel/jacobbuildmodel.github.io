@@ -234,7 +234,8 @@
   --band-h: 64px;
 }
 
-/* ---- dark ---- */
+/* ---- dark ---- on a screen only: paper is always printed in the light colours (28 December 2026). */
+@media screen {
 :root[data-theme="dark"] {
   --paper: #1d1e20;
   --surface: #26282c;
@@ -256,8 +257,9 @@
   --topic-work: #b29e15;       /* 6.2:1 */
   --topic-fx: #13b5a7;         /* 6.5:1 */
 }
+}
 /* No JavaScript: data-theme stays "auto", so follow the system setting. */
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
   :root[data-theme="auto"] {
     --paper: #1d1e20;
     --surface: #26282c;

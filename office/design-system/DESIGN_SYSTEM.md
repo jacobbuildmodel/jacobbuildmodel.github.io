@@ -124,6 +124,7 @@ without covers, 3,218px); the two Lessons notes dated 26 Nov (now ordered by a s
 on a date tie).
 
 ## The page check (before any layout or public-page change is shown to Jacob)
+0. The five-minute review in `ANTI_SLOP.md`, and its counts: `python tools/design_limits.py --root <built site>`.
 1. Screenshot the changed pages at 375px and 1280px, light and dark (`checker_tools/page_shots.py` in the WEBSITE
    folder; `THEME=dark` for dark).
 2. Squint test: can you name the first, second and third thing on the first screen? If every block weighs the same,

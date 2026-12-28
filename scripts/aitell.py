@@ -70,6 +70,26 @@ STACKED_HEDGES = [
     "may well", "somewhat likely", "relatively unclear",
 ]
 
+# Constructions added 28 December 2026, because the check above passed a paragraph full of them. Each is a warning,
+# never a block. Sources: "-ing" clauses at 5.3 times the human rate in GPT-4o (Reinhart et al., PNAS 2025,
+# arxiv.org/abs/2410.16107); "this matters" at 116 times and "more than a" at 98 times in Claude Opus 5.5 (Graphite,
+# reported by Inc., 5 October 2026); "rather than" up about sevenfold in language papers, 2019 to 2026
+# (arxiv.org/abs/2610.10092, abstract). (label, pattern, how many before it warns, what to do)
+CONSTRUCTIONS = [
+    ("', highlighting' and other -ing tails",
+     r", (?:thereby |thus )?(?:highlighting|underscoring|ensuring|reflecting|emphasi[sz]ing|demonstrating|enabling|"
+     r"allowing|reinforcing|illustrating|signalling|suggesting|making (?:it|this|them))\b",
+     0, "give the tail its own sentence, with a subject"),
+    ("'this matters'",
+     r"(?:^|[.!?:]\s+)(?:and |but |so )?(?:this|that) matters\b|\bwhy this matters\b(?! to someone)",
+     0, "state the consequence itself"),
+    ("'is more than a ...'",
+     r"\b(?:is|are|was|were) more than (?:just )?an? (?!third|quarter|half|fifth|tenth|year|month|week|day|dozen|hundred"
+     r"|thousand|million|billion|decade|percentage)",
+     0, "say what it is"),
+    ("'rather than'", r"\brather than\b", 3, "keep it only where someone holds the other view"),
+]
+
 CLOSERS = [
     "one thing is clear", "only time will tell", "the bottom line is",
     "in conclusion", "to sum up", "all in all", "at its core",
@@ -143,6 +163,11 @@ def find_all(prose_lower, needles):
         if c:
             hits[n] = c
     return hits
+
+
+def constructions(low):
+    """(label, count, allowed, fix) for each pattern in CONSTRUCTIONS, on lower-case prose."""
+    return [(label, len(re.findall(pattern, low, re.M)), allowed, fix) for label, pattern, allowed, fix in CONSTRUCTIONS]
 
 
 def bar(value, ceiling, width=28):
@@ -231,6 +256,10 @@ def analyse(path, show_numbers=False):
           f"{verdict(tricolon <= 2, tricolon <= 4)}   a third item invented to round the rhythm")
     if tricolon > 2:
         print("    fix: keep the two examples you actually have. Three is a cadence, not a count.")
+    for label, count, allowed, fix in constructions(low):
+        print(f"  {label:<38} {count:3d}   {verdict(count <= allowed, True)}")
+        if count > allowed:
+            print(f"    fix: {fix}.")
 
     # ---- 5. vocabulary --------------------------------------------------
     groups = [

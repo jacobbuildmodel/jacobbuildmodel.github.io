@@ -4,6 +4,8 @@ date: 2026-10-12
 draft: false
 answerDue: "31 January 2027"
 answered: "/economics/2027-01-09/"
+# The test has been run; the banner (page_banner.html) says so. Front matter, so the seal is untouched.
+testRun: true
 showToc: false
 # Folded into its results note (9 January 2027): this page is no longer built on its own.
 # Its address redirects to /economics/2027-01-09/, whose method block prints the body below
