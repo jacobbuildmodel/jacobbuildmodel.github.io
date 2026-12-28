@@ -136,6 +136,20 @@ path.calibration-dot { stroke: none; }
   .mn-toggle { display: none; }
   .mn { display: block; margin: 4pt 0; padding-left: 8pt; border-left: 1pt solid #999; }
 }
+/* A printed or saved page (28 December 2026): the words, the evidence and the address, without the parts that only
+   work on a screen. zoom sets the reading text near 11pt, so the type scale above is not written twice. */
+@media print {
+  :root[data-theme] { --content: var(--ink); color-scheme: light; }
+  .main { zoom: 0.8; max-width: none; padding: 0; }
+  .masthead-nav, .theme-toggle, #menu { display: none !important; }
+  .reply, .next-project, .cite-bibtex, .toc, .top-link, .footer, .page-footer { display: none !important; }
+  h1, h2, h3, h4 { break-after: avoid; }
+  figure, table, .seal-slip, .project-strip, blockquote, .replication-box, .cite-box { break-inside: avoid; }
+  p { orphans: 3; widows: 3; }
+  .md-content table { width: 100%; }
+}
+/* Links that stand alone in the end matter and the record table: 24px tall or more, so a thumb can hit them. */
+.replication-box dd a, .md-content .scoreboard-wrap table.scoreboard th a, .for-economists-list dd a { display: inline-block; padding-block: 3px; }
 /* a larger tap target for the margin-note toggle (44px with the label) */
 .mn-toggle { position: relative; }
 .mn-toggle::after { content: ""; position: absolute; inset: -12px; }
