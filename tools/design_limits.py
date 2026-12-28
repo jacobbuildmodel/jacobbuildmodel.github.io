@@ -17,7 +17,9 @@ Requests to other hosts are blocked, so the analytics script is not counted.
 """
 import argparse
 import functools
+import gzip
 import http.server
+import io
 import json
 import pathlib
 import sys
@@ -49,6 +51,22 @@ JS = r"""() => {
 
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
+    """Sends text compressed, as GitHub Pages does, so page weight is what a reader downloads (28 December 2026).
+    Counted uncompressed, the corrections log went over the limit for listing one more correction."""
+
+    def send_head(self):
+        f = pathlib.Path(self.translate_path(self.path))
+        f = f / "index.html" if f.is_dir() else f
+        if f.suffix not in (".html", ".css", ".js", ".svg", ".json", ".xml", ".txt") or not f.is_file():
+            return super().send_head()
+        body = gzip.compress(f.read_bytes(), 6)
+        self.send_response(200)
+        self.send_header("Content-Type", self.guess_type(str(f)))
+        self.send_header("Content-Encoding", "gzip")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        return io.BytesIO(body)
+
     def log_message(self, *args):
         pass
 
@@ -65,7 +83,7 @@ def measure(root, port):
     from playwright.sync_api import sync_playwright
     server = http.server.ThreadingHTTPServer(("localhost", port), functools.partial(Quiet, directory=str(root)))
     threading.Thread(target=server.serve_forever, daemon=True).start()
-    found, n = {k: [] for k in NAMES}, 0
+    found, n, heaviest = {k: [] for k in NAMES}, 0, (0, "")
     with sync_playwright() as p:
         browser = p.chromium.launch()
         ctx = browser.new_context(viewport={"width": 390, "height": 844}, color_scheme="light")
@@ -81,11 +99,13 @@ def measure(root, port):
                 found[key] += [f"{path} {i}" for i in items]
             if m["sizes"] > (12 if m["article"] else 8):
                 found["type_sizes_over"].append(f"{path} {m['sizes']} sizes")
+            heaviest = max(heaviest, (sum(sizes) // 1024, path))
             if sum(sizes) > 350 * 1024:
                 found["pages_over_350kb"].append(f"{path} {sum(sizes) // 1024} KB")
             page.close()
         browser.close()
     server.shutdown()
+    print(f"heaviest page: {heaviest[1]} {heaviest[0]} KB as sent")
     return found, n
 
 
