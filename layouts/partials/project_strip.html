@@ -2,6 +2,14 @@
    The one-line strip under a project's title (SMU week, PR A, November
    2026). Takes a dict: page, score (from score_of.html).
 
+   A scored project opens with the seal slip (28 December 2026): sealed,
+   data opened, published, as three steps in order, each date linked to its
+   commit. The order is the evidence, so it is drawn as steps and not as a
+   ruler of days: most pieces were sealed and opened on the same day, and
+   the slip then says so. The order of two commits on one day is in the
+   repository, one tap away. A piece with no opened date says that none is
+   recorded. The rest of the strip follows as one line.
+
    Every value is read, none is composed:
      sealed      front matter thesisSealed, as written there; linked to
                  front matter sealedLink (the seal commit, or THESIS.md for
@@ -23,17 +31,18 @@
    the page's own record gives (data/for_economists.yaml, sealed.text). */ -}}
 {{- $p := .page }}{{ $score := .score }}
 {{- $items := slice }}
+{{- $published := $p.PublishDate | time.Format "2 January 2006" }}
+{{- $slip := and $score.scored $p.Params.thesisSealed }}
+{{- /* Months are cut to three letters in the slip, so each date holds one line on a phone. */}}
+{{- $short := `([A-Z][a-z]{2})[a-z]+` }}
+{{- if $slip }}
+<ol class="seal-slip">
+  <li><span class="seal-slip-what">Predictions sealed</span> {{ with $p.Params.sealedLink }}<a href="{{ . }}">{{ replaceRE $short "$1" $p.Params.thesisSealed }}</a>{{ else }}{{ replaceRE $short "$1" $p.Params.thesisSealed }}{{ end }}</li>
+  <li><span class="seal-slip-what">Data opened</span> {{ if and $p.Params.opened $p.Params.openedLink }}<a href="{{ $p.Params.openedLink }}">{{ if eq $p.Params.opened $p.Params.thesisSealed }}Later that day{{ else }}{{ replaceRE $short "$1" $p.Params.opened }}{{ end }}</a>{{ else }}No date recorded{{ end }}</li>
+  <li><span class="seal-slip-what">Published</span> {{ replaceRE $short "$1" $published }}</li>
+</ol>
+{{- end }}
 {{- if $score.scored }}
-  {{- with $p.Params.thesisSealed }}
-    {{- with $p.Params.sealedLink }}
-      {{- $items = $items | append (printf `<a href="%s">Sealed %s</a>` (htmlEscape .) (htmlEscape $p.Params.thesisSealed) | safeHTML) }}
-    {{- else }}
-      {{- $items = $items | append (printf "Sealed %s" .) }}
-    {{- end }}
-  {{- end }}
-  {{- if and $p.Params.opened $p.Params.openedLink }}
-    {{- $items = $items | append (printf `<a href="%s">Data opened %s</a>` (htmlEscape $p.Params.openedLink) (htmlEscape $p.Params.opened) | safeHTML) }}
-  {{- end }}
   {{- /* The score's own words, with the pillar glyph beside each count. */}}
   {{- $items = $items | append (partial "with_pillars.html" (dict "html" $score.text "mode" "counts")) }}
   {{- with $p.Params.confidence }}{{ $items = $items | append (printf "Confidence going in: %s" .) }}{{ end }}
@@ -47,9 +56,9 @@
     {{- $items = $items | append "Not scored" }}
   {{- end }}
 {{- end }}
-{{- $items = $items | append (printf "Published %s" ($p.PublishDate | time.Format "2 January 2006")) }}
+{{- if not $slip }}{{ $items = $items | append (printf "Published %s" $published) }}{{ end }}
 {{- $updated := partial "updated_of.html" $p }}
-{{- if ne $updated ($p.PublishDate | time.Format "2 January 2006") }}{{ $items = $items | append (printf "Updated %s" $updated) }}{{ end }}
+{{- if ne $updated $published }}{{ $items = $items | append (printf "Updated %s" $updated) }}{{ end }}
 {{- $items = $items | append (printf "%d min read" (math.Ceil (div (float $p.WordCount) 220.0) | int)) }}
 <p class="project-strip">
   {{- range $i, $t := $items }}

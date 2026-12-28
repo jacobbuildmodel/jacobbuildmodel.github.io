@@ -1,7 +1,7 @@
 {
  "note": "Values allowed by scripts/design_ratchet.py. Lower it with --update when a PR removes values; a raise needs Jacob's approval named in the PR.",
  "counts": {
-  "font-size": 54,
+  "font-size": 53,
   "font-family": 2,
   "colour": 66,
   "uppercase rules": 6
@@ -12,7 +12,6 @@
   ".875rem",
   ".9375rem",
   "0.72em",
-  "0.74rem",
   "0.75em",
   "0.75rem",
   "0.78em",
