@@ -3,9 +3,10 @@
    data was opened, set apart from everything written after (28 December 2026).
 
    A sealed result sentence is a form: its wording was fixed with blanks in it,
-   and the sealed code filled the blanks. The page shows both. The words the
-   code filled in are written [[0.26]] in the Markdown and print bold, on a line, so
-   a reader sees which part was fixed first and which part the data gave.
+   and the sealed code filled the blanks. The words the code filled in are written
+   [[0.26]] in the Markdown. The paragraph prints plain; a reader who asks taps
+   once and those words are tinted. (They were bold and underlined at first: 13
+   marks in one paragraph read as 13 links.)
 
    The build stops if the text differs from its md5 in data/sealed_words.yaml.
    scripts/check_sealed_words.py checks that entry against the sealed file on
@@ -23,6 +24,9 @@
 {{- end }}
 {{- $blanks := in $raw "[[" }}
 <div class="sealed-words" role="group" aria-label="Sealed on {{ $e.sealed }}">
-<p class="sealed-words-label"><a href="{{ $e.url }}">Sealed on {{ $e.sealed }}</a>{{ if $blanks }}, before the data was opened. Only the words in <u>bold</u> were filled in later, by the sealed code.{{ else }}, before the data was opened, and printed here word for word.{{ end }}</p>
+<p class="sealed-words-label">{{ if $blanks }}<a href="{{ $e.url }}">Wording sealed on {{ $e.sealed }}</a>, before the data was opened. The data then filled its blanks.{{ else }}<a href="{{ $e.url }}">Sealed on {{ $e.sealed }}</a>, before the data was opened, and printed here word for word.{{ end }}</p>
 <p>{{ replaceRE `\[\[(.+?)\]\]` "<u>$1</u>" (.Page.RenderString $raw) | safeHTML }}</p>
+{{- if $blanks }}
+<details class="sealed-words-blanks"><summary>Which words came from the data?</summary><p>The tinted ones. The sealed code filled them in after the data was opened; every other word was fixed before.</p></details>
+{{- end }}
 </div>
