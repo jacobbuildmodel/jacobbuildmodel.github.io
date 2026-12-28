@@ -1,12 +1,10 @@
 /* The numbered directory: Projects at 600px and under (directory.html, 28 December 2026). The number
-   stands in its own column, so the eye runs down the questions. The theme is a heading, not a coloured bar. */
+   stands in its own column, so the eye runs down the questions. No theme headings: they broke the count into 01, 02, 03, 05. */
 .directory { display: none; }
 @media (max-width: 600px) {
   .directory { display: block; }
   .work-list.is-projects { display: none; }
-  .directory-note { margin: 0; font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.45; color: var(--ink-2); }
-  .landing .directory h2 { margin: var(--s6) 0 var(--s2); padding-bottom: var(--s2); border-bottom: var(--rule-strong); font-family: var(--font-serif); font-size: var(--fs-h2); font-weight: 600; line-height: 1.2; }
-  .directory ul { margin: 0; padding: 0; list-style: none; }
+  .directory ul { margin: var(--s4) 0 0; border-top: var(--rule-strong); padding: 0; list-style: none; }
   .directory li { border-bottom: var(--rule); }
   .directory a { display: grid; grid-template-columns: 1.75rem minmax(0, 1fr); gap: var(--s1) var(--s3); padding: var(--s3) 0; color: var(--ink); text-decoration: none; }
   .directory a > * { grid-column: 2; }

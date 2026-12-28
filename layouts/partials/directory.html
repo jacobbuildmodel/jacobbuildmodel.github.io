@@ -1,11 +1,10 @@
 {{- /* layouts/partials/directory.html
-   Projects on a phone (28 December 2026): a numbered directory under theme
-   headings, like a block's letterboxes: fixed numbers, in order, none
-   repeated. Each row gives the plain question, then the finding, then the
+   Projects on a phone (28 December 2026): a numbered directory, newest first,
+   like a block's letterboxes: fixed numbers, in order, none repeated or skipped. Each row gives the plain question, then the finding, then the
    pillars and the score in words.
      question   the page's own front matter; data/projects.yaml may give one
                 for a page that has none (`question`)
-     number     data/projects.yaml `number`: the order of first publication, never
+     number     data/projects.yaml `number`: the order in which results came out, never
                 a rank. It stays with a project for good, so a new project
                 takes the next number and moves no other.
    The build stops if a number is missing, repeated or skipped, or if a row
@@ -14,14 +13,9 @@
 {{- $rows := site.Data.projects.rows }}
 {{- $nos := slice }}{{ range $rows }}{{ $nos = $nos | append (int (.number | default 0)) }}{{ end }}
 {{- range seq (len $rows) }}{{ if not (in $nos .) }}{{ errorf "directory.html: data/projects.yaml has %d projects and none is number %d" (len $rows) . }}{{ end }}{{ end }}
-{{- $themes := slice }}{{ range $rows }}{{ if not (in $themes .theme) }}{{ $themes = $themes | append .theme }}{{ end }}{{ end }}
 <div class="directory">
-  <p class="directory-note">Numbered in the order published.</p>
-  {{- range $theme := $themes }}
-  <section>
-    <h2>{{ $theme }}</h2>
     <ul>
-      {{- range sort (where $rows "theme" $theme) "number" }}
+      {{- range sort $rows "number" "desc" }}
       {{- $p := site.GetPage .path }}
       {{- if not $p }}{{ errorf "directory.html: no page at %s" .path }}{{ end }}
       {{- $q := .question | default $p.Params.question }}
@@ -42,6 +36,4 @@
       </a></li>
       {{- end }}
     </ul>
-  </section>
-  {{- end }}
 </div>

@@ -6,8 +6,8 @@
 #   path    the content page (found with site.GetPage; a moved page stops the build)
 #   theme   one of: Transport, Housing, Prices and tax, Work and pay, Exchange rate
 #   method  a few words naming the method, so the range of methods shows at a glance
-#   number  its number in the phone directory (layouts/partials/directory.html): the order of first publication,
-#           fixed for good. A new project takes the next number; an open question keeps its number when answered
+#   number  its number in the phone directory (layouts/partials/directory.html): the order in which results came out,
+#           fixed for good. A new result takes the next number; the open question holds the number it will take
 #   question  only for a page with no question: line of its own
 #   kind    project (default), submission, or open (a sealed question still in progress)
 # Everything else in a row is read from the page itself: its title, its score
@@ -28,12 +28,12 @@ rows:
     method: Water prices in the two tax Januaries against the nine others
   - path: /economics/2026-10-31
     theme: Work and pay
-    number: 11
+    number: 10
     # 19 Nov 2026 (s41): what the two groups are
     method: "Difference-in-differences: jobs with a wage ladder against low-paid jobs without one"
   - path: /economics/2026-10-17
     theme: Transport
-    number: 9
+    number: 8
     method: Four sealed tests on peak-hour speeds and cars per lane-kilometre
   - path: /economics/2026-08-29
     theme: Transport
@@ -52,7 +52,7 @@ rows:
     method: Comparison across COE categories, 2022 against 2025-26
   - path: /decisions/lta-coe-categories
     theme: Transport
-    number: 10
+    number: 9
     question: "Should COE Categories A and B be merged?"
     method: Reply to a public consultation
     kind: submission
@@ -66,17 +66,17 @@ rows:
     method: Break-even interest margin by loan start year
   - path: /open/2026-10-12-million-dollar-flats
     theme: Housing
-    number: 8
+    number: 13
     question: "Million-dollar flats came with $100,000 COEs. Coincidence?"
     method: Three sealed predictions; resale prices by distance from the centre
     kind: open
   - path: /economics/2026-12-12
     theme: Prices and tax
-    number: 13
+    number: 12
     # 12 Dec 2026: the open question became its results note; three of the four sealed predictions are answered,
     # the fourth (January 2027) is due on 23 March 2027
     method: Hawker against restaurant prices at five CDC voucher launches, compared with the same months before the scheme
   - path: /economics/2026-11-14
     theme: Exchange rate
-    number: 12
+    number: 11
     method: Decomposition of a bilateral rate into two trade-weighted indices
