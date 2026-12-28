@@ -1,0 +1,12 @@
+/* Sealed words (layouts/shortcodes/sealed.html, 28 December 2026): the seal slip's mark, one strong
+   line with a tick at its start, over words fixed before the data was opened. A thin line closes them.
+   Reserved: nothing that is not word-for-word sealed may wear this. No tint and no side bar, which
+   other notes on the site already use. */
+.sealed-words { position: relative; margin: var(--s5) 0; padding: var(--s3) 0 var(--s4); border-top: var(--rule-strong); border-bottom: var(--rule); }
+.sealed-words::before { content: ""; position: absolute; top: -2px; left: 0; width: 2px; height: var(--s3); background: var(--ink); }
+.sealed-words p { margin: 0; }
+.sealed-words .sealed-words-label { margin-bottom: var(--s2); font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.45; color: var(--ink-2); }
+.sealed-words-label a { color: var(--accent); }
+/* The blanks: ink on a form. Heavier than the sealed wording, so the result can be read from them alone. */
+.sealed-words u { font-weight: 600; color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-color: var(--ink-3); }
+@media print { .sealed-words { break-inside: avoid; } }

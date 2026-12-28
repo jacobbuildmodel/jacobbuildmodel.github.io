@@ -1,0 +1,28 @@
+{{- /* layouts/shortcodes/sealed.html
+   {{< sealed id="cdc-result" >}} ... {{< /sealed >}}: words fixed before the
+   data was opened, set apart from everything written after (28 December 2026).
+
+   A sealed result sentence is a form: its wording was fixed with blanks in it,
+   and the sealed code filled the blanks. The page shows both. The words the
+   code filled in are written [[0.26]] in the Markdown and print bold, on a line, so
+   a reader sees which part was fixed first and which part the data gave.
+
+   The build stops if the text differs from its md5 in data/sealed_words.yaml.
+   scripts/check_sealed_words.py checks that entry against the sealed file on
+   GitHub, at its commit, so the md5 cannot be moved to fit an edit.
+
+   Only word-for-word sealed text goes inside. The mark above it is the seal
+   slip's (portfolio.css), and nothing else on the site may use it. */ -}}
+{{- $id := .Get "id" }}
+{{- $e := index site.Data.sealed_words $id }}
+{{- if not $e }}{{ errorf "sealed.html: %q in %s has no entry in data/sealed_words.yaml" $id .Page.File.Path }}{{ end }}
+{{- $raw := trim (replaceRE `\s+` " " .Inner) " " }}
+{{- $text := replaceRE `\[\[(.+?)\]\]` "$1" $raw }}
+{{- if ne (md5 $text) $e.md5 }}
+  {{- errorf "sealed.html: the sealed words %q in %s have changed (md5 %s, sealed %s). Sealed text is never edited: put the original words back." $id .Page.File.Path (md5 $text) $e.md5 }}
+{{- end }}
+{{- $blanks := in $raw "[[" }}
+<div class="sealed-words" role="group" aria-label="Sealed on {{ $e.sealed }}">
+<p class="sealed-words-label"><a href="{{ $e.url }}">Sealed on {{ $e.sealed }}</a>{{ if $blanks }}, before the data was opened. Only the words in <u>bold</u> were filled in later, by the sealed code.{{ else }}, before the data was opened, and printed here word for word.{{ end }}</p>
+<p>{{ replaceRE `\[\[(.+?)\]\]` "<u>$1</u>" (.Page.RenderString $raw) | safeHTML }}</p>
+</div>
