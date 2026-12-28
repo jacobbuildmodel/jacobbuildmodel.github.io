@@ -59,9 +59,9 @@ Status: **R** = the ratchet script enforces it today. **D** = already a rule in 
 
 **Two tiers.** Limits 4, 7, 14 and 19 never ship broken. The rest can be overruled with a reason written in the pull request.
 
-**Counts on 28 December 2026** (28 pages at 390px, `LIMITS.json`): text under 12px, 2. Chart labels under 11px, 508.
-Links and buttons under 24px, 0. Pages with too many text sizes, 15. Pages over 350 KB, 0. The chart labels are the
-biggest job left: see idea 4.
+**Counts on 28 December 2026** (28 pages at 390px, `LIMITS.json`): text under 12px, 2. Chart labels under 11px, 0.
+Links and buttons under 24px, 0. Pages with too many text sizes, 15. Pages over 350 KB, 0. The chart labels started at
+508, nearly all of them at 10.6px: just under the line, not unreadable. The text sizes are the biggest job left.
 
 ## 4. Eight ideas, best first
 
@@ -86,12 +86,10 @@ Each carries its own test. Build one at a time, on one page first, and show it a
 - *Size:* 3 hours. *Fails if* it becomes a news feed: three rows, no more.
 - *In a month:* no notice on the board is past due without an answer.
 
-**4. A phone cut of every chart.** *Page:* all articles.
-- *Three seconds:* at 390px the chart shows its finding title, the subject series and at most three labels, all readable.
-- *Why:* 508 chart labels on 14 pages render under 11px at phone width. Evidence that cannot be read is not evidence. Datawrapper's advice is to hide lesser labels on small screens, not shrink them ([Muth, 28 Sep 2022](https://www.datawrapper.de/blog/text-in-data-visualizations)).
-- *Build:* in `tools/restyle_figs.py`, tag secondary labels with a class; in CSS hide them below 480px and raise the rest to an 11px floor. Put the hidden detail in the caption.
-- *Size:* 6 hours across 11 pieces. *Fails if* a hidden label was the point of the chart.
-- *In a month:* the count in section 5 is 0.
+**4. A phone cut of every chart. FIRST STEP BUILT, 28 December 2026** (`layouts/partials/phone_chart_labels.html`).
+- *What it does:* on a phone every chart label is drawn at 11px or more. No mark moved: 1,223 positions were compared before and after.
+- *Still open, in the drawings themselves:* "1.02%" touches "0.97%" in the GST water chart; lines cross labels in the HDB affordability and COE quota charts; several charts carry eight lines of "how to read" text that a phone reader has to pass.
+- *Next:* for each chart, ask which labels the finding rests on, keep those, and move the rest to the caption. Datawrapper's advice is to hide lesser labels on small screens, not shrink them ([Muth, 28 Sep 2022](https://www.datawrapper.de/blog/text-in-data-visualizations)).
 
 **5. Pillars in place.** *Page:* articles.
 - *Three seconds:* the row of pillars under the title is a set of links. Each jumps to the paragraph that answers that bet, where the same pillar stands beside the first line.
