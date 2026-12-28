@@ -42,9 +42,13 @@
   <li><span class="seal-slip-what">Published</span> {{ replaceRE $short "$1" $published }}</li>
 </ol>
 {{- end }}
+{{- /* A page that marks where each bet is answered shows the bets as large linked pillars, and the
+       small glyphs beside the counts are left out (bet_row.html, 28 December 2026). */}}
+{{- $row := "" }}{{ with .body }}{{ $row = partial "bet_row.html" (dict "page" $p "body" .) }}{{ end }}
+{{- $row }}
 {{- if $score.scored }}
   {{- /* The score's own words, with the pillar glyph beside each count. */}}
-  {{- $items = $items | append (partial "with_pillars.html" (dict "html" $score.text "mode" "counts")) }}
+  {{- $items = $items | append (cond (ne (trim $row " \n") "") $score.text (partial "with_pillars.html" (dict "html" $score.text "mode" "counts"))) }}
   {{- with $p.Params.confidence }}{{ $items = $items | append (printf "Confidence going in: %s" .) }}{{ end }}
 {{- else }}
   {{- $why := "" }}

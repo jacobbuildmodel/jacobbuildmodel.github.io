@@ -1,0 +1,16 @@
+{{- /* layouts/partials/bets_of.html
+   Each sealed bet's result for one page, in the scorecard's order (28 December
+   2026). Returns a slice of dicts: n (1, 2, ...), state (the pillar's class in
+   deck.html) and word. Read from content/scorecard.md through score_of.html,
+   never typed, so a pillar and the record cannot disagree. */ -}}
+{{- $words := dict "Held" (slice "held" "held") "Failed" (slice "failed" "failed") "Neither" (slice "neither" "in between") "Void" (slice "void" "void") "Still open" (slice "open" "still open") "Not scored" (slice "open" "not scored") }}
+{{- $score := partial "score_of.html" . }}
+{{- $out := slice }}
+{{- if $score.scored }}
+  {{- range $i, $m := findRESubmatch `(?:<li>\s*<strong>(Held|Failed|Neither|Void)|<p>\s*(Still open|Not scored):)` $score.section }}
+    {{- $w := index $words (or (index $m 1) (index $m 2)) }}
+    {{- $out = $out | append (dict "n" (add $i 1) "state" (index $w 0) "word" (index $w 1)) }}
+  {{- end }}
+  {{- if ne (len $out) $score.total }}{{ errorf "bets_of.html: %s has %d bets by order and %d by count" .RelPermalink (len $out) $score.total }}{{ end }}
+{{- end }}
+{{- return $out -}}

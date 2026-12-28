@@ -1,0 +1,24 @@
+{{- /* layouts/partials/bet_row.html
+   The bets under the title, one pillar each, and each pillar a link to the
+   paragraph that answers it (28 December 2026). Takes a dict: page, body (the
+   article as rendered). Prints nothing on a page that marks no bet.
+   The build stops when a bet has no paragraph, or a paragraph no bet: a link
+   that lands on the wrong answer is worse than no link. The marks are put in
+   the article with layouts/shortcodes/bet.html. */ -}}
+{{- $p := .page }}{{ $body := .body }}
+{{- $marks := findRE `id="bet-\d+"` $body }}
+{{- if $marks }}
+  {{- $bets := partial "bets_of.html" $p }}
+  {{- range $bets }}
+    {{- $c := len (findRE (printf `id="bet-%d"` .n) $body) }}
+    {{- if ne $c 1 }}{{ errorf "bet_row.html: bet %d of %s is answered in %d marked paragraphs; it needs exactly 1 ({{< bet %d >}})" .n $p.RelPermalink $c .n }}{{ end }}
+  {{- end }}
+  {{- if ne (len $marks) (len $bets) }}{{ errorf "bet_row.html: %s marks %d paragraphs for %d bets" $p.RelPermalink (len $marks) (len $bets) }}{{ end }}
+<nav class="bet-row" aria-label="Go to the answer to each bet">
+  <ol>
+    {{- range $bets }}
+    <li><a href="#bet-{{ .n }}"><span class="deck" aria-hidden="true"><i class="is-{{ .state }}"></i></span><span class="bet-row-word">Bet {{ .n }}<br>{{ .word }}</span></a></li>
+    {{- end }}
+  </ol>
+</nav>
+{{- end }}

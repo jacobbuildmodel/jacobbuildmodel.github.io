@@ -1,0 +1,13 @@
+/* The bets under the title and at their answers (bet_row.html, bet.html, 28 December 2026).
+   The pillars are the deck's (zz-system.css), drawn large enough that held, failed and void are
+   told apart on a phone. One slab runs across the row because each pillar carries its own length. */
+.bet-row { margin: 0 0 var(--s4); }
+.bet-row ol { display: flex; margin: 0; padding: 0; list-style: none; border-top: var(--rule-strong); }
+.bet-row li { flex: 1 1 0; min-width: 0; max-width: 120px; margin: 0; }
+.bet-row a { display: block; min-height: 44px; padding: 0 0 var(--s1); color: var(--ink); text-decoration: none; }
+.bet-row .deck { --pw: 16px; --ph: 32px; --slab: 0px; margin: 0; color: var(--ink); }
+.bet-row-word { display: block; margin-top: var(--s2); font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.35; color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.bet-row + .project-strip { border-top: 0; padding-top: 0; }
+.bet-mark { display: flex; align-items: flex-end; gap: var(--s2); margin: var(--s5) 0 var(--s2); font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.4; color: var(--ink-2); scroll-margin-top: calc(var(--band-h) + var(--s4)); }
+.bet-mark strong { color: var(--ink); }
+.bet-mark .deck { --pw: 12px; --ph: 22px; --slab: 3px; --pg: 4px; flex: none; margin: 0; color: var(--ink); }
