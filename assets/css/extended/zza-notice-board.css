@@ -4,6 +4,7 @@
 .notice-board .open-strip-title { margin: 0; font-family: var(--font-serif); font-size: var(--fs-h2); font-weight: 600; line-height: 1.2; }
 .notice-board dl { margin: var(--s2) 0 0; border-top: var(--rule-strong); }
 .notice { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 0 var(--s2); align-items: baseline; padding: var(--s2) 0; border-bottom: var(--rule); }
+.notice.is-late { grid-template-columns: 6.5rem minmax(0, 1fr); } /* room for the year */
 .notice dt { font-family: var(--font-sans); font-size: 1rem; font-weight: 600; line-height: 1.35; color: var(--ink); font-variant-numeric: tabular-nums lining-nums; }
 .notice dt time { white-space: nowrap; }
 .notice dt strong { display: block; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
