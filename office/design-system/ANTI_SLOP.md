@@ -19,7 +19,7 @@ an idea is kept only on a reader test, never on a count.
 | Limit 9 | Counted a title's letters | Length stays for new titles; the test is that a reader can repeat the finding after one look |
 | Limit 10 | Covered new pages only, so the longest paragraph on the site was exempt twice: old, and sealed | Covers every page. Sealed wording is never cut; it is laid out as a form, so the result can be read from the filled-in words |
 | Limit 15 | Asked where a picture came from, not what is in it. The COE quota picture passed with a sun, grey blocks and a cartoon man | Every object in a picture carries a number or names a thing in the finding |
-| Limit 18 | Weighed pages uncompressed, so the corrections log failed for admitting one more error | Weighs pages as GitHub sends them (changed in pull request 114). Heaviest page: 165 KB |
+| Limit 18 | Weighed pages uncompressed, so the corrections log failed for admitting one more error | Weighs pages as GitHub sends them, against 200 KB (pull requests 114 and 120). Heaviest page: 165 KB |
 | Idea 2 | Put sealed words in the tinted well that notes, quotations and the flats banner already use | Uses the seal slip's mark, reserved for sealed words, and shows which words were filled in after the data was opened |
 | Idea 3 | Placed the board under the record, but let it mix promises with news | Promises only, above the pictures |
 | Idea 5 | Planned to use `verdict.html`, which these pages do not use | `bet.html`, reading each result from the scorecard |
@@ -78,7 +78,7 @@ Status: **R** = the ratchet script enforces it today. **D** = already a rule in 
 | 15 | Pictures | Every picture is drawn by code from the article's numbers and credited; every object in it carries a number or names a thing in the finding; 0 stock or generated images; every `<img>` has alt, width and height | eye, script | D | A picture that is not data is decoration. Today: 0 missing |
 | 16 | Charts | Title states the finding; 3 colours or fewer; labels on the lines, not in a key; 0 rotated text; source and date under it | eye | N | [Reuters Graphics guide](https://reuters-graphics.github.io/newsroom-datawrapper-guide/next-steps/dos-and-donts) and Datawrapper, above |
 | 17 | Icons | Only the pillar set and the theme toggle; 0 icons above headings; pillars at the sizes in section 0 | eye | N | An icon tile over each heading is a listed tell ([impeccable](https://github.com/pbakaus/impeccable)) |
-| 18 | Weight | Any page 350 KB or less on first load; CSS 75 KB or less; 0 third-party requests except analytics | `tools/design_limits.py` for the page | N | Today: largest 349 KB, CSS 70 KB |
+| 18 | Weight | Any page 200 KB or less on first load, compressed; CSS 75 KB or less; 0 third-party requests except analytics | `tools/design_limits.py` for the page | N | Today: largest 165 KB compressed, CSS 70 KB |
 | 19 | Touch | Stand-alone links and buttons at least 24 by 24px, and 44px tall in navigation and tables | `tools/design_limits.py`, then eye | N | Thumbs. Was 53 under 24px; now 0 |
 | 20 | Dark mode | Every changed page photographed in dark; limit 4 passes; pictures have a dark cut | eye, script | D, picture part N | Today pictures are the same in both themes |
 
