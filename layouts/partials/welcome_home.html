@@ -5,6 +5,8 @@
      the record in one line (record_line.html), read from the record's
        front matter at build time, and the same numbers as a deck of
        pillars (deck.html)
+     the notice board: the next three dated promises, above the pictures
+       (notice_board.html, 28 December 2026)
      two buttons: The record (/record/), How I work (/process/)
      "Three projects to read first": the three
        work cards (lead_projects.html), nothing typed again
@@ -46,6 +48,7 @@
     <a class="welcome-button" href="{{ $how.RelPermalink }}">{{ $how.Title }}</a>
   </nav>
 </header>
+{{- partial "notice_board.html" . }}
 <section class="welcome-projects" aria-labelledby="welcome-projects-title">
   <h2 id="welcome-projects-title" class="open-strip-title">Three projects to read first</h2>
   {{- partial "lead_projects.html" . }}

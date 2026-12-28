@@ -12,7 +12,9 @@
    all published." The void count is printed only while there is one.
    27 December 2026: "40 sealed predictions" left out four that are sealed and
    not yet answered, and blind readers could not tell what "sealed" meant, so
-   the line now says what is done and counts the resolved ones (answered or void). */ -}}
+   the line now says what is done and counts the resolved ones (answered or void).
+   28 December 2026: the four counts are said once, by the pillars under this
+   line (deck.html), whose labels are now read by screen readers too. */ -}}
 {{- $s := site.GetPage "/scorecard" }}
 {{- if not $s }}{{ errorf "record_line.html: no /scorecard page" }}{{ end }}
 {{- range slice "sealed" "held" "failed" "neither" }}
@@ -21,6 +23,4 @@
 {{- $p := $s.Params }}
 {{- if ne (int $p.sealed) (add (int $p.held) (int $p.failed) (int $p.neither) (int ($p.void | default 0))) }}
   {{- errorf "record_line.html: held + failed + neither + void does not equal sealed in content/scorecard.md" }}
-{{- end }}
-{{- $void := int ($p.void | default 0) }}
-<p class="record-line">I seal each prediction before I open the data, then publish the result. {{ $p.sealed }} are resolved so far: {{ $p.held }} held, {{ $p.failed }} failed{{ if $void }}, {{ $p.neither }} fell in between and {{ $void }} could not be scored{{ else }} and {{ $p.neither }} fell in between{{ end }}.</p>
+{{- end }}<p class="record-line">I seal each prediction before I open the data, then publish the result. {{ $p.sealed }} are resolved so far.</p>

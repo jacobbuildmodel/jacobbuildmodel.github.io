@@ -2,7 +2,8 @@
    The deck: one pillar for each sealed prediction, standing under one slab,
    in the record's own order (held, failed, in between, void, then any not
    scored or still open). A picture of numbers the words beside it already
-   state, so it is hidden from screen readers and adds no word.
+   state, so it is hidden from screen readers and adds no word; with labels
+   (home) the labels are read and only the pillars are hidden.
      held        a solid pillar
      failed      an outlined pillar struck through
      in between  an outlined pillar, its lower half filled
@@ -24,7 +25,7 @@
 {{- $labels := .labels }}
 {{- $sum := 0 }}{{ range $parts }}{{ $sum = add $sum .n }}{{ end }}
 {{- if $sum -}}
-<span class="deck{{ with .class }} {{ . }}{{ end }}" aria-hidden="true">
-{{- range $parts }}{{ $k := .k }}{{ if .n }}{{ if $labels }}<span class="deck-label"><b>{{ .n }}</b> {{ .label }}</span>{{ end }}<span class="deck-row">{{ range seq .n }}<i class="is-{{ $k }}"></i>{{ end }}</span>{{ end }}{{ end -}}
+<span class="deck{{ with .class }} {{ . }}{{ end }}"{{ if not $labels }} aria-hidden="true"{{ end }}>
+{{- range $parts }}{{ $k := .k }}{{ if .n }}{{ if $labels }}<span class="deck-label"><b>{{ .n }}</b> {{ .label }}</span>{{ end }}<span class="deck-row" aria-hidden="true">{{ range seq .n }}<i class="is-{{ $k }}"></i>{{ end }}</span>{{ end }}{{ end -}}
 </span>
 {{- end -}}

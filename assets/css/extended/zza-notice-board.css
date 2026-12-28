@@ -1,0 +1,12 @@
+/* The notice board on the home page (notice_board.html, 28 December 2026). The date leads each row,
+   in one column, so three dates are read before any word. "overdue" is a word in ink, never a colour. */
+.notice-board { max-width: var(--main-width); margin: var(--s6) 0 0; }
+.notice-board .open-strip-title { margin: 0; font-family: var(--font-serif); font-size: var(--fs-h2); font-weight: 600; line-height: 1.2; }
+.notice-board dl { margin: var(--s2) 0 0; border-top: var(--rule-strong); }
+.notice { display: grid; grid-template-columns: 7.25rem minmax(0, 1fr); gap: 0 var(--s4); align-items: baseline; padding: var(--s3) 0; border-bottom: var(--rule); }
+.notice dt { font-family: var(--font-sans); font-size: 1rem; font-weight: 600; line-height: 1.35; color: var(--ink); font-variant-numeric: tabular-nums lining-nums; }
+.notice dt time { white-space: nowrap; }
+.notice dt strong { display: block; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.notice dd { margin: 0; font-size: var(--fs-body); line-height: 1.4; color: var(--ink); }
+.notice dd a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.notice-rule { margin: var(--s2) 0 0; font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.45; color: var(--ink-2); }
