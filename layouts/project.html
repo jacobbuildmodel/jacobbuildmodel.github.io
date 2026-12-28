@@ -5,6 +5,7 @@
    layouts/single.html, so projects are moved over one at a time.
 
    Order on the page:
+     question       the argument in plain words, when the page has one
      title (the finding)
      strip          one line: sealed date or "not scored", score, confidence
                     going in, last change, reading time (project_strip.html)
@@ -31,6 +32,7 @@
 
    Front matter read here and in the partials:
      layout: project     this template
+     question            optional: printed above the title and used in the browser tab
      standfirst          optional: the finding in plain words, printed under the title;
                          a list prints one paragraph per item
      thesisSealed        seal date as text, copied from the sealed record
@@ -53,6 +55,11 @@
 {{- $topic := partial "topic_of.html" . }}
 <article class="post-single project{{ with $topic }} topic-{{ . }}{{ end }}">
   <header class="post-header">
+    {{- /* Front matter "question", above the finding that answers it: the same line and label
+           layouts/single.html prints (28 December 2026). */}}
+    {{- with .Params.question }}
+    <p class="entry-question"><span class="entry-question-label">The question:</span> {{ . }}</p>
+    {{- end }}
     <h1 class="post-title">{{ .Title }}</h1>
     {{- /* Optional front matter "standfirst" (results notes, December 2026): the finding in
            plain words, under a title that is sealed and cannot be reworded. */}}
