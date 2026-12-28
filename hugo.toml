@@ -107,6 +107,7 @@ disableKinds = ["taxonomy", "term"]
 
     # What I do: Jacob's own executive summary of his three systems, word for word (22 Nov 2026: "this is the
     # exact executive level summary for people who want to know what i do"); spelling fixed only.
+    # The second line was reworded on 28 December 2026, with his approval of that pull request.
     # The third line is his own rewording of 27 December 2026 (it said "Duo hat"). Printed on
     # the home page under the three lead projects (welcome_home.html). path: the page the name links to (optional).
     [[params.welcome.whatido]]

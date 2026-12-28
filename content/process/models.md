@@ -47,7 +47,7 @@ My question is how news and investor sentiment find their way into prices. If th
 gradually rather than all at once (gradual information diffusion, a common explanation for
 post-event drift), a macro event and the first reaction to it may say something about the
 direction that follows. A strategy built on that idea has to pass its test before I
-trust it. The strategies it studies start from the economy and the
+trust it. The strategies the model studies start from the economy and the
 market, not from chart patterns; hedging against swings in volatility is one of them.
 
 ## The edge I am trying to build
