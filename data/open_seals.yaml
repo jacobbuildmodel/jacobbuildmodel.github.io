@@ -18,8 +18,9 @@
   reason: 27 December 2026, on Jacob's word, a dated note added under one line - dated records of ERP before 2018 do exist, so half of the case for COE was not tested, not untestable; no sealed sentence changed
 
 - path: content/open/2026-09-28-minimum-wage-or-pwm.md
-  body_md5: efb2f87601d23a1edd873a251e455fec
+  body_md5: b5ecd6599d033564f259be46c691a289
   seal: https://github.com/jacobbuildmodel/coe-analysis/commit/e5f877b70f60f38a99248e6bd90a3e4063c45a65
+  reason: 28 December 2026, a dated note added under the fourth bet - the sealed line was 97 per cent of the entry wage, not the whole of it; no sentence of the page changed, and it goes live only if Jacob merges it
 
 - path: content/open/2026-10-03-singapore-dollar.md
   body_md5: e00e09ca8f676146dd0318b03fdd3e0c
