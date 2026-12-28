@@ -168,12 +168,12 @@ the way.
 
 {{< aside title="When something is wrong, in the source or in something published" >}}
 **In the source.** Government files contain errors. Checking the COE bidding results
-against internal consistency turned up two: a motorcycle premium recorded as $20,090 when
+against internal consistency turned up two in 2026: a motorcycle premium recorded as $20,090 when
 the correct figure was $852, and a quota recorded as 1,154 when it was 693. Both were
 values copied from the row above. Neither was corrected until it had been matched against
-an independently published figure for the same day, both corrections are stated in the
-piece that uses them, and the cleaning script asserts the original wrong value so it will
-fail loudly if the source is ever fixed.
+an independently published figure for the same day, and both corrections are stated in the
+piece that uses them. I reported them to data.gov.sg on 27 December 2026, with a third found
+later. All three were corrected in its file the next day.
 
 **In something I published.** A correction note goes at the end of the piece and on the corrections page, dated, saying
 what the figure was, what the correct figure is, and how the error happened. The original

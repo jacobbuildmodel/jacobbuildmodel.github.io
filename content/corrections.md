@@ -370,6 +370,7 @@ A fact, number or verdict was wrong.
 
 Wording made more accurate, meaning unchanged.
 
+- **28 December 2026.** [COE quota](/economics/2026-08-22/) and [How I work](/process/). Both said that two numbers in LTA's file on data.gov.sg are wrong. They were corrected there on 28 December, the day after I reported them, and both pages now say so. Numbers changed: none.
 - **28 December 2026.** [HDB loan or bank loan](/economics/2026-10-03/). Thirteen passages are shorter or plainer. Sentences about the page itself are cut, such as "That caveat is not decoration", with a repeated count of the results and the predictions' code names. The page now says plainly that a pass for 2010 to 2015 "may owe something" to the bias. Numbers changed: none.
 - **27 December 2026.** [CDC vouchers and hawker prices](/economics/2026-12-12/). A dated note added under the January 2027 line, before the January vouchers arrive and before any price for those months is out:
   the Government is also paying part of the rent of eligible hawker stalls from September 2026 to February 2027, which covers the months this bet is scored on. Bets, lines and numbers changed: none.
