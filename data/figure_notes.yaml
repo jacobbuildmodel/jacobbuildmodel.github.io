@@ -121,6 +121,19 @@ economics:
       "/figs/chart1_speed_vs_band.svg": "Source: LTA, Average Speed During Peak Hours, 2004-2025, and Annual Motor Vehicle Population by Vehicle Type and Length of Roads (Lane-Kilometres), 2005-2017, via data.gov.sg; target bands from the Ministry of Transport."
       "/figs/chart2_door_fee.svg": "Source: LTA, Average Annual Kilometres Travelled Per Vehicle, via data.gov.sg, 2005-2018; SingStat, Motor Vehicle Quota, Quota Premium And Prevailing Quota Premium, Monthly."
   "2026-11-14":
+    # What stands under a chart: short, always shown; full, the chart's original note, behind a tap (tools/phone_cut.py, 28 December 2026).
+    reading:
+      "/figs/sgd_chart1_split.svg":
+        short: "From January to March 2021 to October to December 2025, quarter averages. Partners: the BIS broad index. The moves compound, so they do not add up."
+        full: "Each bar is a move in per cent, from the average of January to March 2021 to the average of October to December 2025. Blue: the Singapore dollar against its trading partners (BIS broad index). Grey: the other currency against its trading partners (BIS broad index). Outlined: the Singapore dollar against that one currency. The moves compound rather than add, and a remainder that neither of the first two moves explains makes up the difference. Right of the line is a rise, left a fall."
+      "/figs/sgd_chart4_rolling.svg":
+        short: "Each point is one five-year window, placed where it ends. The windows overlap: only four fit end to end."
+        full: "Each point is one five-year window, placed at the month it ends; windows start every three months from August 2005, and each end is a three-month average. The windows overlap: only four five-year stretches fit end to end without overlapping. Blue: the Singapore dollar's rise against its trading partners, as a share of its rise against the yen. Grey: the yen's fall against its trading partners, as a share of the same rise. The shares are of log changes; with the remainder they add to 100. The dashed line marks half. Shaded: windows in which the Singapore dollar did not rise against the yen, where no share is defined. Where the rise was tiny the shares run past the scale and are drawn at its edge, -50 or 150."
+      "/figs/sgd_chart3_path.svg":
+        short: "Middle row, after each decision: a bar up when MAS set its band to rise, down when it was lowered or set to fall, a dot when it was held flat."
+        full: "Top, the Singapore dollar's broad index, January 2001 = 100. Middle, MAS's setting after each decision: a bar up when the band was set to rise (taller when MAS also lifted the whole band), down when it was lowered or set to fall, a dot when it was held flat. Bottom, Singapore's GDP growth, year on year, in per cent, averaged over each stretch between decisions. Read along each stretch: the test asked whether faster climbs in the index lined up with taller MAS bars more than with higher growth. Inflation, not drawn, lined up with the path about as well as MAS's decisions did."
+      "/figs/sgd_chart2_steady.svg":
+        short: "How much each currency's value against its trading partners (BIS broad index) typically moved in a month, August 2005 on. Shorter is steadier."
     changelog:
       - "27 December 2026: the opening shortened to put the answer first (see Corrections); no number changed."
       - "20 November 2026: moved to the project layout, with the sealed open-question page printed inside it; nine review marks gathered into one note (see Corrections); no result changed."

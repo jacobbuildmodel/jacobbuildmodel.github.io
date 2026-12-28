@@ -1,8 +1,8 @@
 {
- "cdc_chart1_launches.svg": "b62af9cfa44f62fe06c0eaf3567f3298566d091960e8857a74c4e7ae83fd3be5",
+ "cdc_chart1_launches.svg": "57f10fd3ce365785fa3eeec3e3e0bea0a928e6cebee07cc09ee279cd88b2c271",
  "chart1_hdb_vs_sora.svg": "d4ac1cb624c5682e33e92e75dfb72de8ee56ae44face78962743c7d9cffec549",
- "chart1_speed_vs_band.svg": "2d95918b683634da7754a6092b93d1c05d0e3fee9a651181df301ef19f12d62e",
- "chart2_breakeven_by_start_year.svg": "8c8b75653bcea64ac326a1ba0244ce3b1e875823973af3a5179d85554a67540a",
+ "chart1_speed_vs_band.svg": "560c8491f251c906a236b7be07012e98bd2d894457d18667be63381c419a7761",
+ "chart2_breakeven_by_start_year.svg": "e6a58877f0e7174a05e4bb6e56635beea5d0c2de7bf2b477aad5e209c8b83158",
  "chart2_door_fee.svg": "784cab6692a9a728906beb76e986ca0f1ffb4d71432dc56c093afee680d928f6",
  "decomposition.svg": "5cb371aa4c1cd08e671c2fa1472706a3376e9bdadbb84f1ad7f4ffeec9b65708",
  "fig1-signal-vs-noise.svg": "c5e76e0a052675c2c4e3a55766cacc3029882deadcd62ba14c5bf661fcb47c28",
@@ -18,9 +18,9 @@
  "pwm_chart1_gap.svg": "224c1bd76ff4efdc3dad9f7689c53152ddb955966d5ada09aa372ce00effefe4",
  "pwm_chart2_pace.svg": "b967f9b576731b08ec855e6c7c88a4419fcda65d519570bc559c6fec7c72fa75",
  "pwm_chart3_rung.svg": "c5b6e96921ac0bf61f0b61b60ba4bcafbc3d418341bd120f104acc15a3860444",
- "sgd_chart1_split.svg": "bcf4a45aa0925ba6b3822745d133bd3fd1437f4a43fd0c491678bff59dc2aa1b",
- "sgd_chart2_steady.svg": "363372334eccc6fcc9a35e213c03ef9f3ed92b3ca401fdc722f86736cbdfc1e4",
- "sgd_chart3_path.svg": "c367d949e2d95bdee38645840bc448aa532a45c5042b8ba854180abc5af17232",
- "sgd_chart4_rolling.svg": "05c74f60962afa268e153c5536434d41f03fd48cc7a08cf89c2be64508b56e24",
+ "sgd_chart1_split.svg": "e99f45ac1dfaa013c48b7139d80db5ed2ab60983fad636796ffc75736f60c3b7",
+ "sgd_chart2_steady.svg": "30ac860c9ac06980429415bdfa9d0219e64863a3c78d2efae111a289c53b8354",
+ "sgd_chart3_path.svg": "efbbe5e0cf1e25f7cea8f329bc7c96b9301fdb4848fbf0ba81621ced79e02bd0",
+ "sgd_chart4_rolling.svg": "8f1fb09395e849ce0fc973a23730d201faca5cad4ac8b8f72759c2f58dffafd2",
  "winrate.svg": "c7b83d2f350b3672e218b4f5af2fe27d2d5fac1e35d21080177dd8b7d135165e"
 }

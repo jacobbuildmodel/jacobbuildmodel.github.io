@@ -1,0 +1,7 @@
+/* Charts on a phone (28 December 2026): what the marks mean stands under the drawing, as text.
+   layouts/partials/with_fig_sources.html (reading), tools/phone_cut.py. */
+.post-content svg.fig-1to1 { max-width: 480px; }
+.fig-full { margin: 0 0 var(--s5); font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.5; color: var(--ink-3); }
+.fig-full summary { min-height: 44px; display: flex; align-items: center; width: max-content; cursor: pointer; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.fig-full p { margin: 0; font-size: inherit; }
+@media print { .fig-full summary { display: none; } .fig-full::details-content { content-visibility: visible; display: block; } }

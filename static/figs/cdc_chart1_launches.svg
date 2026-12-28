@@ -109,7 +109,7 @@
 <line x1="16" x2="456" y1="282.0" y2="282.0" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
 <text x="16.0" y="307.0" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">Average</text>
 <rect x="265.2" y="295.0" width="14" height="14" fill="var(--fig-subject,#6a3c75)" stroke="var(--fig-surface,#ffffff)" stroke-width="1.5" transform="rotate(45 272.2 302.0)"/>
-<text x="258.2" y="307.0" text-anchor="end" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600" stroke="var(--fig-surface,#ffffff)" stroke-width="5" paint-order="stroke" stroke-linejoin="round">+0.24</text>
+<text x="272.2" y="324.0" text-anchor="middle" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600" stroke="var(--fig-surface,#ffffff)" stroke-width="5" paint-order="stroke" stroke-linejoin="round">+0.24</text>
 <line x1="92.0" x2="92.0" y1="328" y2="333" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
 <text x="92.0" y="349.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">-1</text>
 <line x1="164.8" x2="164.8" y1="328" y2="333" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>

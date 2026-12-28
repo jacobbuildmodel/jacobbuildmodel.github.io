@@ -1,55 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 635" role="img" aria-labelledby="sgd-chart1-title sgd-chart1-desc" class="fig fig-blue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 362 456" role="img" aria-labelledby="sgd-chart1-title sgd-chart1-desc" class="fig fig-blue fig-1to1">
 <title id="sgd-chart1-title">Yen: mostly the yen falling against its trading partners. Ringgit: mostly the Singapore dollar rising against its trading partners.</title>
-<desc id="sgd-chart1-desc">How to read: each bar is a move in per cent, from the average of January to March 2021 to the average of October to December 2025. Blue, "Singapore dollar vs all": the Singapore dollar against its trading partners (BIS broad index). Grey, "yen vs all" or "ringgit vs all": the other currency against its trading partners (BIS broad index). Outlined, "Singapore dollar vs yen" or "vs ringgit": the Singapore dollar against that one currency. The moves compound rather than add, and a remainder that neither "vs all" move explains makes up the difference. Right of the line is a rise, left a fall.</desc>
+<desc id="sgd-chart1-desc">How to read: each bar is a move in per cent, from the average of January to March 2021 to the average of October to December 2025. Blue: the Singapore dollar against its trading partners (BIS broad index). Grey: the other currency against its trading partners (BIS broad index). Outlined: the Singapore dollar against that one currency. The moves compound rather than add, and a remainder that neither of the first two moves explains makes up the difference. Right of the line is a rise, left a fall.</desc>
 <style>.fig{--fig-ink:#0f1d2e;--fig-ink-2:#33475c;--fig-ink-3:#55667a;--fig-rule:#cfd7e1;--fig-surface:#ffffff;--fig-subject:#0048b1;--fig-subject-2:#33475c;--fig-context:#667587;}@media (prefers-color-scheme: dark){.fig{--fig-ink:#e6e6e7;--fig-ink-2:#b4b8be;--fig-ink-3:#9a9fa6;--fig-rule:#454951;--fig-surface:#1d1e20;--fig-subject:#008cf0;--fig-subject-2:#b4b8be;--fig-context:#8e9299;}}.fig text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}</style>
-<rect x="0" y="0" width="480" height="635" fill="var(--fig-surface,#ffffff)"/>
-<text x="16.0" y="28.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">Yen: mostly the yen falling against its</text>
-<text x="16.0" y="49.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">trading partners. Ringgit: mostly the</text>
-<text x="16.0" y="70.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">Singapore dollar rising against its trading</text>
-<text x="16.0" y="91.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">partners.</text>
-<line x1="214.0" x2="214.0" y1="126" y2="350" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
-<text x="214.0" y="368.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">-40</text>
-<line x1="254.0" x2="254.0" y1="126" y2="350" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
-<text x="254.0" y="368.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">-20</text>
-<line x1="294.0" x2="294.0" y1="126" y2="350" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
-<text x="294.0" y="368.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">0</text>
-<line x1="334.0" x2="334.0" y1="126" y2="350" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
-<text x="334.0" y="368.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">20</text>
-<line x1="374.0" x2="374.0" y1="126" y2="350" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
-<text x="374.0" y="368.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">40</text>
-<line x1="414.0" x2="414.0" y1="126" y2="350" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
-<text x="414.0" y="368.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">60</text>
-<line x1="294.0" x2="294.0" y1="126" y2="350" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
-<text x="16.0" y="142.0" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">The yen</text>
-<text x="206.0" y="165.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">Singapore dollar vs all</text>
-<rect x="294.0" y="152.0" width="26.3" height="17" fill="var(--fig-subject,#0048b1)"/>
-<text x="326.3" y="165.0" font-size="14" fill="var(--fig-ink,#0f1d2e)">up 13%</text>
-<text x="206.0" y="191.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">yen vs all</text>
-<rect x="243.0" y="178.0" width="51.0" height="17" fill="var(--fig-context,#667587)"/>
-<text x="300.0" y="191.0" font-size="14" fill="var(--fig-ink,#0f1d2e)">down 25%</text>
-<text x="206.0" y="217.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">Singapore dollar vs yen</text>
-<rect x="294.8" y="204.8" width="97.4" height="15.5" fill="var(--fig-surface,#ffffff)" stroke="var(--fig-ink,#0f1d2e)" stroke-width="1.5"/>
-<text x="398.9" y="217.0" font-size="14" fill="var(--fig-ink,#0f1d2e)">up 49.5%</text>
-<text x="16.0" y="254.0" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">The ringgit</text>
-<text x="206.0" y="277.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">Singapore dollar vs all</text>
-<rect x="294.0" y="264.0" width="26.3" height="17" fill="var(--fig-subject,#0048b1)"/>
-<text x="326.3" y="277.0" font-size="14" fill="var(--fig-ink,#0f1d2e)">up 13%</text>
-<text x="206.0" y="303.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">ringgit vs all</text>
-<rect x="294.0" y="290.0" width="17.3" height="17" fill="var(--fig-context,#667587)"/>
-<text x="317.3" y="303.0" font-size="14" fill="var(--fig-ink,#0f1d2e)">up 9%</text>
-<text x="206.0" y="329.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">Singapore dollar vs ringgit</text>
-<rect x="294.8" y="316.8" width="8.5" height="15.5" fill="var(--fig-surface,#ffffff)" stroke="var(--fig-ink,#0f1d2e)" stroke-width="1.5"/>
-<text x="310.0" y="329.0" font-size="14" fill="var(--fig-ink,#0f1d2e)">up 5%</text>
-<text x="16.0" y="394.0" font-size="14" fill="var(--fig-ink-3,#55667a)">How to read: each bar is a move in per cent, from the</text>
-<text x="16.0" y="413.0" font-size="14" fill="var(--fig-ink-3,#55667a)">average of January to March 2021 to the average of</text>
-<text x="16.0" y="432.0" font-size="14" fill="var(--fig-ink-3,#55667a)">October to December 2025. Blue, "Singapore dollar vs</text>
-<text x="16.0" y="451.0" font-size="14" fill="var(--fig-ink-3,#55667a)">all": the Singapore dollar against its trading</text>
-<text x="16.0" y="470.0" font-size="14" fill="var(--fig-ink-3,#55667a)">partners (BIS broad index). Grey, "yen vs all" or</text>
-<text x="16.0" y="489.0" font-size="14" fill="var(--fig-ink-3,#55667a)">"ringgit vs all": the other currency against its</text>
-<text x="16.0" y="508.0" font-size="14" fill="var(--fig-ink-3,#55667a)">trading partners (BIS broad index). Outlined,</text>
-<text x="16.0" y="527.0" font-size="14" fill="var(--fig-ink-3,#55667a)">"Singapore dollar vs yen" or "vs ringgit": the</text>
-<text x="16.0" y="546.0" font-size="14" fill="var(--fig-ink-3,#55667a)">Singapore dollar against that one currency. The moves</text>
-<text x="16.0" y="565.0" font-size="14" fill="var(--fig-ink-3,#55667a)">compound rather than add, and a remainder that neither</text>
-<text x="16.0" y="584.0" font-size="14" fill="var(--fig-ink-3,#55667a)">"vs all" move explains makes up the difference. Right</text>
-<text x="16.0" y="603.0" font-size="14" fill="var(--fig-ink-3,#55667a)">of the line is a rise, left a fall.</text>
+<rect x="0" y="0" width="362" height="456" fill="var(--fig-surface,#ffffff)"/>
+<text x="0.0" y="20.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">Yen: mostly the yen falling against its</text>
+<text x="0.0" y="41.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">trading partners. Ringgit: mostly the</text>
+<text x="0.0" y="62.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">Singapore dollar rising against its trading</text>
+<text x="0.0" y="83.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">partners.</text>
+<line x1="0" x2="362" y1="112" y2="112" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
+<text x="0.0" y="137.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">The yen</text>
+<text x="0.0" y="161.0" font-size="14" fill="var(--fig-ink-2,#33475c)">Singapore dollar, against all its partners</text>
+<text x="362.0" y="161.0" text-anchor="end" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">up 13%</text>
+<rect x="123.1" y="168" width="63.4" height="12" fill="var(--fig-subject,#0048b1)"/>
+<line x1="123.1" x2="123.1" y1="165" y2="183" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
+<text x="0.0" y="204.0" font-size="14" fill="var(--fig-ink-2,#33475c)">Yen, against all its partners</text>
+<text x="362.0" y="204.0" text-anchor="end" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">down 25%</text>
+<rect x="0.0" y="211" width="123.1" height="12" fill="var(--fig-context,#667587)"/>
+<line x1="123.1" x2="123.1" y1="208" y2="226" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
+<text x="0.0" y="247.0" font-size="14" fill="var(--fig-ink-2,#33475c)">Singapore dollar, against the yen</text>
+<text x="362.0" y="247.0" text-anchor="end" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">up 49.5%</text>
+<rect x="123.9" y="254.75" width="237.4" height="10.5" fill="var(--fig-surface,#ffffff)" stroke="var(--fig-ink,#0f1d2e)" stroke-width="1.5"/>
+<line x1="123.1" x2="123.1" y1="251" y2="269" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
+<line x1="0" x2="362" y1="284" y2="284" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
+<text x="0.0" y="309.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">The ringgit</text>
+<text x="0.0" y="333.0" font-size="14" fill="var(--fig-ink-2,#33475c)">Singapore dollar, against all its partners</text>
+<text x="362.0" y="333.0" text-anchor="end" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">up 13%</text>
+<rect x="123.1" y="340" width="63.4" height="12" fill="var(--fig-subject,#0048b1)"/>
+<line x1="123.1" x2="123.1" y1="337" y2="355" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
+<text x="0.0" y="376.0" font-size="14" fill="var(--fig-ink-2,#33475c)">Ringgit, against all its partners</text>
+<text x="362.0" y="376.0" text-anchor="end" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">up 9%</text>
+<rect x="123.1" y="383" width="41.8" height="12" fill="var(--fig-context,#667587)"/>
+<line x1="123.1" x2="123.1" y1="380" y2="398" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
+<text x="0.0" y="419.0" font-size="14" fill="var(--fig-ink-2,#33475c)">Singapore dollar, against the ringgit</text>
+<text x="362.0" y="419.0" text-anchor="end" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">up 5%</text>
+<rect x="123.9" y="426.75" width="22.6" height="10.5" fill="var(--fig-surface,#ffffff)" stroke="var(--fig-ink,#0f1d2e)" stroke-width="1.5"/>
+<line x1="123.1" x2="123.1" y1="423" y2="441" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
 </svg>

@@ -37,7 +37,7 @@
 <text x="40.0" y="366.7" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">125</text>
 <polyline points="60.4,420.3 74.8,402.0 89.1,384.4 103.5,386.7 117.9,374.0 132.3,365.2 146.7,361.0 161.0,354.3 175.4,361.9 189.8,364.1 204.2,370.8 218.6,374.9 233.0,369.8" fill="none" stroke="var(--fig-ink-2,#33475c)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="60.4,420.3 74.8,404.0 89.1,385.3 103.5,369.2 117.9,355.3 132.3,346.6 146.7,351.4 161.0,347.2 175.4,349.9 189.8,356.6 204.2,363.6 218.6,366.7 233.0,361.6" fill="none" stroke="var(--fig-subject,#0048b1)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="241.0" y="363.6" font-size="14" fill="var(--fig-ink-2,#33475c)" font-weight="600">+25%</text>
+<text x="241.0" y="353.0" font-size="14" fill="var(--fig-ink-2,#33475c)" font-weight="600">+25%</text>
 <text x="241.0" y="385.8" font-size="14" fill="var(--fig-ink-2,#33475c)" font-weight="600">+22%</text>
 <text x="60.4" y="452.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2005</text>
 <text x="132.3" y="452.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2010</text>
