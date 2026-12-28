@@ -24,7 +24,7 @@
 <path d="M 60.0 156.3 L 83.2 148.5 L 106.3 144.1 L 129.5 140.8 L 152.7 137.5 L 175.8 133.3 L 199.0 130.1 L 222.2 134.9 L 245.3 128.4 L 268.5 118.9 L 291.7 104.3 L 314.8 97.4 L 338.0 85.7" fill="none" stroke="var(--fig-subject,#951a0f)" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="338.0" cy="85.7" r="4" fill="var(--fig-subject,#951a0f)" stroke="var(--fig-surface,#ffffff)" stroke-width="2"/><text class="lbl" x="348.0" y="89.7" fill="var(--fig-subject,#951a0f)">10,591</text><text class="note" x="348.0" y="105.7">median income</text>
 <circle cx="271.5" cy="117.0" r="5" fill="none" stroke="var(--fig-ink,#0f1d2e)" stroke-width="2"/>
-<text class="note" x="271.5" y="103.0" text-anchor="middle">crosses 2022.1</text>
+<text class="note" x="276.0" y="103.0" text-anchor="end">crosses 2022.1</text>
 <rect x="8.0" y="8.0" width="10" height="10" rx="2" fill="var(--fig-subject,#951a0f)"/>
 <text class="ax" x="24.0" y="18.0">Median household income</text>
 <rect x="8.0" y="28.0" width="10" height="10" rx="2" fill="var(--fig-subject-2,#33475c)"/>

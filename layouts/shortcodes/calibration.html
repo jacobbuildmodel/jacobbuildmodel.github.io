@@ -31,6 +31,14 @@
 {{- /* Geometry, in viewBox units: the axis runs from x0 to x1 at y = base. */}}
 {{- $x0 := 16.0 }}{{ $x1 := 344.0 }}{{ $base := 74.0 }}{{ $r := 4.0 }}
 {{- $seen := dict }}
+{{- /* On a phone the strip is about as wide as its 360-unit viewBox, so its 10-unit labels were
+   10px or less (9.3px on the record page). 12 units below 481px and 14 below 380px keep them at
+   11px or more down to a 358px screen; wider screens are unchanged. The rule travels with the
+   strip so it is sent only where the strip is (28 December 2026). */}}
+<style>
+@media (max-width: 480px) { .calibration-tick, .calibration-label { font-size: 12px; } }
+@media (max-width: 379px) { .calibration-tick, .calibration-label { font-size: 14px; } }
+</style>
 <figure class="calibration">
 <svg class="calibration-svg" viewBox="0 0 360 112" role="img" aria-labelledby="calibration-title calibration-desc">
   <title id="calibration-title">{{ $n }} sealed predictions by the confidence written before the data was opened</title>
