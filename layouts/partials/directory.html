@@ -1,0 +1,47 @@
+{{- /* layouts/partials/directory.html
+   Projects on a phone (28 December 2026): a numbered directory under theme
+   headings, like a block's letterboxes: fixed numbers, in order, none
+   repeated. Each row gives the plain question, then the finding, then the
+   pillars and the score in words.
+     question   the page's own front matter; data/projects.yaml may give one
+                for a page that has none (`question`)
+     number     data/projects.yaml `number`: the order of first publication, never
+                a rank. It stays with a project for good, so a new project
+                takes the next number and moves no other.
+   The build stops if a number is missing, repeated or skipped, or if a row
+   has no question. Desktops keep the picture cards (layouts/economics/list.html);
+   only one of the two lists is ever displayed. */ -}}
+{{- $rows := site.Data.projects.rows }}
+{{- $nos := slice }}{{ range $rows }}{{ $nos = $nos | append (int (.number | default 0)) }}{{ end }}
+{{- range seq (len $rows) }}{{ if not (in $nos .) }}{{ errorf "directory.html: data/projects.yaml has %d projects and none is number %d" (len $rows) . }}{{ end }}{{ end }}
+{{- $themes := slice }}{{ range $rows }}{{ if not (in $themes .theme) }}{{ $themes = $themes | append .theme }}{{ end }}{{ end }}
+<div class="directory">
+  <p class="directory-note">Numbered in the order published.</p>
+  {{- range $theme := $themes }}
+  <section>
+    <h2>{{ $theme }}</h2>
+    <ul>
+      {{- range sort (where $rows "theme" $theme) "number" }}
+      {{- $p := site.GetPage .path }}
+      {{- if not $p }}{{ errorf "directory.html: no page at %s" .path }}{{ end }}
+      {{- $q := .question | default $p.Params.question }}
+      {{- if not $q }}{{ errorf "directory.html: %s has no question; add one to its row in data/projects.yaml" .path }}{{ end }}
+      {{- $kind := .kind | default "project" }}
+      <li><a href="{{ $p.RelPermalink }}">
+        <span class="directory-no">{{ printf "%02d" (int .number) }}</span>
+        <span class="directory-q">{{ $q }}</span>
+        {{- if eq $kind "project" }}
+        {{- $s := partial "score_of.html" $p }}
+        <span class="directory-a">{{ $p.Title }}</span>
+        <span class="directory-score">{{ if $s.scored }}{{ partial "deck.html" (dict "held" $s.held "failed" $s.failed "neither" $s.neither "void" $s.void "open" (add $s.notscored $s.open)) }}{{ end }}{{ $s.text | strings.FirstUpper }}</span>
+        {{- else if eq $kind "submission" }}
+        <span class="directory-score">My reply to a public consultation</span>
+        {{- else }}
+        <span class="directory-score">{{ partial "deck.html" (dict "open" 3) }}Answer due {{ $p.Params.answerDue | default "later" }}</span>
+        {{- end }}
+      </a></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</div>

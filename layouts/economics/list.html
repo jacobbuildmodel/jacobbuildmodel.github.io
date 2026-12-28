@@ -20,6 +20,8 @@
 {{- with index $parts 0 }}
 <div class="post-content md-content projects-intro">{{ . | safeHTML }}</div>
 {{- end }}
+{{- /* Under 601px the numbered directory replaces the cards (28 December 2026). */}}
+{{ partial "directory.html" . }}
 <ul class="work-list is-three is-projects">
   {{- range site.Data.projects.rows }}
     {{- $p := site.GetPage .path }}

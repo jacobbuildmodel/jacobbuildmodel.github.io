@@ -1,0 +1,18 @@
+/* The numbered directory: Projects at 600px and under (directory.html, 28 December 2026). The number
+   stands in its own column, so the eye runs down the questions. The theme is a heading, not a coloured bar. */
+.directory { display: none; }
+@media (max-width: 600px) {
+  .directory { display: block; }
+  .work-list.is-projects { display: none; }
+  .directory-note { margin: 0; font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.45; color: var(--ink-2); }
+  .landing .directory h2 { margin: var(--s6) 0 var(--s2); padding-bottom: var(--s2); border-bottom: var(--rule-strong); font-family: var(--font-serif); font-size: var(--fs-h2); font-weight: 600; line-height: 1.2; }
+  .directory ul { margin: 0; padding: 0; list-style: none; }
+  .directory li { border-bottom: var(--rule); }
+  .directory a { display: grid; grid-template-columns: 1.75rem minmax(0, 1fr); gap: var(--s1) var(--s3); padding: var(--s3) 0; color: var(--ink); text-decoration: none; }
+  .directory a > * { grid-column: 2; }
+  .directory a > .directory-no { grid-column: 1; grid-row: 1; padding-top: 0.2em; font-family: var(--font-figures); font-size: 1rem; line-height: 1.3; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+  .directory-q { font-family: var(--font-serif); font-size: var(--fs-h3); font-weight: 600; line-height: 1.3; }
+  .directory-a, .directory-score { font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.45; color: var(--ink-2); }
+  .directory-score .deck { color: var(--ink); }
+  .directory a:hover .directory-q, .directory a:focus-visible .directory-q { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+}
