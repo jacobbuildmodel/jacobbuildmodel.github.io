@@ -6,7 +6,8 @@ that day, not seen rendered.
 
 ## 0. What was wrong with this standard, and what changed (28 December 2026, later the same day)
 
-Two attacks: Fable wrote what makes the site forgettable before reading this file, then read it; and four of the ideas were built.
+Three attacks: Fable wrote what makes the site forgettable before reading this file, then read it; four of the ideas were built; and
+a second Fable attacked the drafts from pictures alone.
 
 **The main fault.** Nearly every limit read "today 0" on a site a stranger would still forget. The limits measure tidiness.
 They stop a page looking careless; they cannot make it worth remembering. So the review below now starts with memory, and
@@ -20,10 +21,10 @@ an idea is kept only on a reader test, never on a count.
 | Limit 10 | Covered new pages only, so the longest paragraph on the site was exempt twice: old, and sealed | Covers every page. Sealed wording is never cut; it is laid out as a form, so the result can be read from the filled-in words |
 | Limit 15 | Asked where a picture came from, not what is in it. The COE quota picture passed with a sun, grey blocks and a cartoon man | Every object in a picture carries a number or names a thing in the finding |
 | Limit 18 | Weighed pages uncompressed, so the corrections log failed for admitting one more error | Weighs pages as GitHub sends them, against 200 KB (pull requests 114 and 120). Heaviest page: 165 KB |
-| Idea 2 | Put sealed words in the tinted well that notes, quotations and the flats banner already use | Uses the seal slip's mark, reserved for sealed words, and shows which words were filled in after the data was opened |
-| Idea 3 | Placed the board under the record, but let it mix promises with news | Promises only, above the pictures |
+| Idea 2 | Put sealed words in the tinted well that notes, quotations and the flats banner already use | Uses the seal slip's mark, reserved for sealed words. The paragraph prints plain and tints the words the data filled in only on a tap: marked all the time, 13 of them read as 13 links |
+| Idea 3 | Placed the board under the record, but let it mix promises with news | Promises only, one line each, above the pictures. At three lines each it pushed the first finding off two screens |
 | Idea 5 | Planned to use `verdict.html`, which these pages do not use | `bet.html`, reading each result from the scorecard |
-| Idea 6 | Judged by height (under 3,000px) | Judged by whether a reader finds a project faster. It is 93px longer than before, because a row now says the question and the finding |
+| Idea 6 | Judged by height (under 3,000px) | Judged by whether a reader finds a project faster. Newest first, with no theme headings: grouped by theme, the numbers ran 01, 02, 03, 05 and looked broken |
 
 ## 1. The five-minute review, before any layout pull request
 
