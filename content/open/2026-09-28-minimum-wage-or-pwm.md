@@ -7,7 +7,7 @@ answered: "/economics/2026-10-31/"
 showToc: false
 # Folded into its project (SMU week, November 2026): this page is no longer built on its
 # own. Its address redirects to /economics/2026-10-31/, whose method block prints the body
-# below word for word. The body is unchanged and stays under its checksum.
+# below word for word. The sealed words are unchanged; one dated note was added on 28 December 2026.
 build:
   render: never
   list: never
@@ -109,6 +109,9 @@ and bet 3 tests it.
    Why: Even if security's 2022 raise came after June, paying the previous
    step still clears 97%. Landscape is the weak group, because it is unclear
    whether firms without government contracts were bound.
+
+> **Note, 28 December 2026.** The fourth bet is worded loosely here. The sealed line was 97 per cent of
+> the entry wage, not the whole of it. The lowest year was exactly 100 per cent, so it held either way.
 
 If my confidences are right, about 1.8 of these 4 would hold.
 

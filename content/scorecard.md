@@ -198,6 +198,8 @@ Sealed 11 September 2026. Revisit 19 September 2027.
   buyer's by 10.3 points more: heterogeneity without sign divergence.
 - **Held.** Grants would fully offset the price rise for lower-income buyers. Result:
   measured from 2013, their repayment share fell from 60.4 to 47.1 per cent.
+  *Note, 28 December 2026:* by 2025 the loan-to-value cap set the loan, so that share would
+  be 47.1 per cent with no grant at all. The result stands as the bet was worded.
 - **Neither.** Correcting for which flats sold would change the answer by more than
   3 points. Result: 2.2 points.
 - **Neither.** Two correction methods would agree within 2 points. Result: 4.8 points
