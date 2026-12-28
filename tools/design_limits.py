@@ -31,7 +31,7 @@ NAMES = {
     "small_chart_text": "chart labels under 11px as drawn",
     "small_targets": "stand-alone links and buttons under 24px",
     "type_sizes_over": "pages with too many text sizes (landing 8, article 12)",
-    "pages_over_350kb": "pages over 350 KB on first load",
+    "pages_over_200kb": "pages over 200 KB on first load, compressed as sent",
 }
 JS = r"""() => {
   const shown = e => { const r = e.getBoundingClientRect(), c = getComputedStyle(e);
@@ -100,8 +100,8 @@ def measure(root, port):
             if m["sizes"] > (12 if m["article"] else 8):
                 found["type_sizes_over"].append(f"{path} {m['sizes']} sizes")
             heaviest = max(heaviest, (sum(sizes) // 1024, path))
-            if sum(sizes) > 350 * 1024:
-                found["pages_over_350kb"].append(f"{path} {sum(sizes) // 1024} KB")
+            if sum(sizes) > 200 * 1024:
+                found["pages_over_200kb"].append(f"{path} {sum(sizes) // 1024} KB")
             page.close()
         browser.close()
     server.shutdown()
