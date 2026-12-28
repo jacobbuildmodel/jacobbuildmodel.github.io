@@ -57,7 +57,7 @@
 .brand-mark svg { display: block; height: 28px; width: auto; fill: currentColor; }
 .masthead-tagline {
   margin: 2px 0 0;
-  font-size: 13px;
+  font-size: var(--fs-meta);
   line-height: 16px;
   font-weight: 400;
   color: var(--on-navy-2);
@@ -116,7 +116,6 @@
   }
   .logo { flex: 0 1 auto; min-height: var(--band-h); }
   .logo .brand a { font-size: 24px; line-height: 28px; }
-  .masthead-tagline { font-size: 14px; line-height: 16px; }
   .header .menu {
     flex: 0 0 auto;
     margin-inline-start: auto;
@@ -168,7 +167,7 @@
 .footer {
   max-width: var(--front-max);
   font-family: var(--font-sans);
-  font-size: 13px;
+  font-size: var(--fs-meta);
   line-height: 20px;
   color: var(--ink-3);
 }

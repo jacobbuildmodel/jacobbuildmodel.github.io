@@ -40,8 +40,8 @@ Status: **R** = the ratchet script enforces it today. **D** = already a rule in 
 | 2 | Colour | Colour does three jobs plus topic; a result is never a colour: yes or no | eye | D | Held and failed must survive colour blindness |
 | 3 | Colour | 0 gradients on text, buttons, cards or the page; patterns for data states allowed by name | script on built CSS | N | The best-known tell. Today: 4, all hatches |
 | 4 | Contrast | Text 4.5:1 or more (3:1 at 24px and up), both themes: 0 failures | script, rendered | D, new as a script | Phones in daylight. Today: 0 |
-| 5 | Type | 0 font sizes or faces outside the tokens in source | `design_ratchet.py` | R | 54 old sizes remain underneath |
-| 6 | Type | Rendered sizes per page: 8 or fewer on a landing page, 12 or fewer on an article, charts excluded | `tools/design_limits.py` | N | Source can pass while the page drifts. Today up to 24 |
+| 5 | Type | 0 font sizes or faces outside the tokens in source | `design_ratchet.py` | R | 43 old sizes remain underneath |
+| 6 | Type | Rendered sizes per page: 8 or fewer on a landing page, 12 or fewer on an article, charts excluded | `tools/design_limits.py` | N | Source can pass while the page drifts. Today: 0 pages over |
 | 7 | Type | 0 HTML text under 12px; 0 chart text under 11px at 390px | `tools/design_limits.py` | N | Small grey text is where trust leaks |
 | 8 | Type | 0 uppercase or tracked labels rendered; 0 small label above a heading | script, then eye | R at source | Listed tell in [hallmark](https://github.com/Nutlope/hallmark). Today: 0 rendered |
 | 9 | Wording | New titles 60 characters or fewer | script | D, new as a script | The hook must share the first screen |
@@ -59,9 +59,10 @@ Status: **R** = the ratchet script enforces it today. **D** = already a rule in 
 
 **Two tiers.** Limits 4, 7, 14 and 19 never ship broken. The rest can be overruled with a reason written in the pull request.
 
-**Counts on 28 December 2026** (28 pages at 390px, `LIMITS.json`): text under 12px, 2. Chart labels under 11px, 0.
-Links and buttons under 24px, 0. Pages with too many text sizes, 15. Pages over 350 KB, 0. The chart labels started at
-508, nearly all of them at 10.6px: just under the line, not unreadable. The text sizes are the biggest job left.
+**Counts on 28 December 2026** (28 pages at 390px, `LIMITS.json`): text under 12px, 0. Chart labels under 11px, 0.
+Links and buttons under 24px, 0. Pages with too many text sizes, 0. Pages over 350 KB, 0. Chart labels started at 508,
+nearly all of them at 10.6px: just under the line, not unreadable. Text sizes started at 15 pages. `/corrections/` was
+almost at 350 KB until the hidden copy of its text was removed (`layouts/partials/templates/schema_json.html`).
 
 ## 4. Eight ideas, best first
 

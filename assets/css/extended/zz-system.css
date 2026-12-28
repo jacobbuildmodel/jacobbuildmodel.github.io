@@ -27,14 +27,8 @@
 /* ---- 1. Labels: sentence case everywhere ----
    Both design-review rule sets read for the redesign (hallmark rule 9,
    impeccable craft floor) ban small tracked capitals above a heading. The
-   words were already typed in sentence case; only the styling changes. */
-.post-content h2 .h2-label,
-.entry-question-label,
-.open-strip-title,
-.post-content .verdict-card dt {
-  text-transform: none;
-  letter-spacing: 0;
-}
+   words are typed in sentence case and no rule changes them; the capitals the
+   older files set were deleted on 28 December 2026. */
 .post-content h2 .h2-label { font-size: var(--fs-meta); }
 .open-strip-title { font-size: 1rem; color: var(--ink); }
 

@@ -123,6 +123,9 @@ def main():
     base = json.loads(BASELINE.read_text(encoding="utf-8")) if BASELINE.is_file() else None
     if base is None and not a.update:
         sys.exit(f"{BASELINE} is missing: run with --update once")
+    if base is not None and set(base) != set(NAMES) and not a.update:
+        # A renamed limit once had no baseline here, so it was printed and never enforced (28 December 2026).
+        sys.exit(f"{BASELINE.name} and this tool name different limits: {sorted(set(base) ^ set(NAMES))}. An unmatched limit is not checked.")
     rose = []
     print(f"{n} pages at 390px")
     for k, label in NAMES.items():
