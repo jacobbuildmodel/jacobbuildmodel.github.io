@@ -35,9 +35,9 @@ opened, in a form I cannot quietly change later.
 3. **Write the code blind.** The analysis scripts are written and tested on
    invented data, so no real number can shape them.
 4. **Seal it.** One commit records a fingerprint (an md5 hash) of the thesis and
-   of every script. Any later change breaks the match.
-5. **Publish the bet.** The same day, an open question page goes up with the
-   predictions and a link to the sealed commit.
+   of every script that scores a test. Any later change breaks the match.
+5. **Publish the bet.** An open question page goes up with the predictions and
+   a link to the sealed commit, on the day of the seal or soon after.
 6. **Then open the data.** Only once that page is live does a separate commit
    add the small file the scripts look for before they will read the raw data.
 7. **List every later change.** `THESIS_ADDENDUM.md` records anything touched
@@ -53,8 +53,7 @@ A commit date can be faked. The open question page is one outside
 record of when a bet was made. The car-gradient thesis is also registered on
 OSF, an independent research archive whose time stamp I cannot edit
 ([osf.io/rntsk](https://osf.io/rntsk), 12 October 2026, 21 minutes after its
-data key). From the next piece on, the registration comes before the data is
-opened.
+data key). The next piece, on CDC vouchers, was not registered there.
 {{< /aside >}}
 
 {{< aside title="What a seal contains" >}}
@@ -219,8 +218,8 @@ deregistered, and LTA can adjust it.
 
 **A conditional claim.** The relationship holds once something is held constant, and the
 piece says what and why. Year fixed effects, for example, mean the comparison runs between
-bidding exercises inside the same year, so anything that moved slowly across the whole
-period cannot be producing the result.
+bidding exercises inside the same year, so anything that stays the same within each year
+cannot be producing the result. A trend inside a year still can.
 
 **A correlation, called a correlation.** Two series move together and nothing in the data
 separates cause from effect. The piece says so, and says what evidence would settle it.
@@ -258,7 +257,13 @@ so the arithmetic can be repeated.
 {{< aside title="Replication" >}}
 Every piece links to a directory containing the raw file as downloaded, the cleaning script
 with its corrections, the analysis scripts in the order they run, and the exact
-specifications reported. Running them in order reproduces every figure in the piece.
+specifications reported. Running them in order reproduces the figures in the piece, with two
+known exceptions.
+
+On [HDB affordability](/economics/2026-09-19/), the 2013 grant figures and one
+correction method, both added on 20 November 2026, are not in the directory yet. On
+[the wage ladders](/economics/2026-10-31/), neither are the range of 15 to 38 per cent and the
+seven other ways of measuring the third bet, both added on 27 December 2026.
 {{< /aside >}}
 
 ## Two market models
