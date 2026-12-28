@@ -7,17 +7,22 @@
    commit. The order is the evidence, so it is drawn as steps and not as a
    ruler of days: most pieces were sealed and opened on the same day, and
    the slip then says so. The order of two commits on one day is in the
-   repository, one tap away. A piece with no opened date says that none is
-   recorded. The rest of the strip follows as one line.
+   repository, one tap away. The rest of the strip follows as one line.
 
    Every value is read, none is composed:
      sealed      front matter thesisSealed, as written there; linked to
                  front matter sealedLink (the seal commit, or THESIS.md for
                  the two pieces sealed before their repository was public)
      opened      front matter opened and openedLink: the first commit after
-                 the seal that scored the predictions on the real data, date
-                 in Singapore time. A piece without the fields shows no
-                 opened date (scholarly layer, November 2026).
+                 the seal that holds the real data or a result drawn from it,
+                 whichever is earlier, date in Singapore time (28 December
+                 2026; it was the scoring commit, which came four days after
+                 the data on CDC vouchers).
+     downloaded  front matter downloaded and downloadedLink, for a piece whose
+                 repository went public after the work was done: the day the
+                 raw file was downloaded, as its RETRIEVED.txt records it.
+                 Printed as "Data downloaded", because no commit shows when
+                 the data was opened. A piece with neither says none is recorded.
      score       counted from the scorecard's own bullets (score_of.html)
      confidence  front matter confidence, printed word for word; a project
                  with no sealed confidence shows none. Never inferred,
@@ -38,7 +43,7 @@
 {{- if $slip }}
 <ol class="seal-slip">
   <li><span class="seal-slip-what">Predictions sealed</span> {{ with $p.Params.sealedLink }}<a href="{{ . }}">{{ replaceRE $short "$1" $p.Params.thesisSealed }}</a>{{ else }}{{ replaceRE $short "$1" $p.Params.thesisSealed }}{{ end }}</li>
-  <li><span class="seal-slip-what">Data opened</span> {{ if and $p.Params.opened $p.Params.openedLink }}<a href="{{ $p.Params.openedLink }}">{{ if eq $p.Params.opened $p.Params.thesisSealed }}Later that day{{ else }}{{ replaceRE $short "$1" $p.Params.opened }}{{ end }}</a>{{ else }}No date recorded{{ end }}</li>
+  <li><span class="seal-slip-what">{{ if and $p.Params.downloaded (not $p.Params.opened) }}Data downloaded{{ else }}Data opened{{ end }}</span> {{ if and $p.Params.opened $p.Params.openedLink }}<a href="{{ $p.Params.openedLink }}">{{ if eq $p.Params.opened $p.Params.thesisSealed }}Later that day{{ else }}{{ replaceRE $short "$1" $p.Params.opened }}{{ end }}</a>{{ else if and $p.Params.downloaded $p.Params.downloadedLink }}<a href="{{ $p.Params.downloadedLink }}">{{ replaceRE $short "$1" $p.Params.downloaded }}</a>{{ else }}No date recorded{{ end }}</li>
   <li><span class="seal-slip-what">Published</span> {{ replaceRE $short "$1" $published }}</li>
 </ol>
 {{- end }}

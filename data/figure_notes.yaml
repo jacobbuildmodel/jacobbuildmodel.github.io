@@ -13,6 +13,7 @@
 economics:
   "2026-12-12":
     changelog:
+      - "28 December 2026: the day the data was opened corrected from 9 to 5 December 2026, and a dead link replaced (see Corrections); no number, bet or result changed."
       - "27 December 2026: a dated note added to the January 2027 line, on rent support that hawkers receive from September 2026 to February 2027 (see Corrections); no number, bet or result changed."
     figures:
       "/figs/cdc_chart1_launches.svg": "Source: SingStat Table Builder M213751, Consumer Price Index (2024 as base year), monthly, 2005 to October 2026. Note: hawker prices are the row for hawker centres, food courts, coffee shops and kiosks; restaurant prices are the rows for restaurants, cafes and pubs and for fast-food restaurants, averaged. Usual is the average change over the same calendar months of 2005 to 2021 (2005 to 2020 for December)."
@@ -57,6 +58,7 @@ economics:
       "/figs/winrate.svg": "Source: LTA, COE bidding results, via data.gov.sg, January 2010 to August 2026. Note: win rate is successful bids divided by bids received in each exercise; annual figures are means across that year's exercises, 15 in 2026 to August."
   "2026-09-08":
     changelog:
+      - "28 December 2026: the day the data was downloaded, 7 September 2026, added beside the seal (see Corrections); no number changed."
       - "27 December 2026: three sentences on the January 2024 inflation rate cut from My view, because the main text has them (see Corrections); no number changed."
       - "27 December 2026: the opening shortened to put the answer first (see Corrections); no number changed."
       - "26 December 2026: the publication day printed on this page corrected from 8 September to 12 September 2026, the first day a reader could open it (see Corrections); no result changed."
@@ -84,6 +86,7 @@ economics:
       "/figs/moto_vs_car.svg": "Source: LTA, COE Bidding Results / Prices, via data.gov.sg, 2019 to August 2026. Note: premiums in Singapore dollars, not adjusted for inflation."
   "2026-09-19":
     changelog:
+      - "28 December 2026: the day the data was downloaded, 12 September 2026, added beside the seal (see Corrections); no number changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
       - "26 December 2026: the publication day printed on this page corrected from 19 September to 21 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: one sentence corrected: the income ceiling reached 16,000 dollars in August 2026, after the years measured (see Corrections); no result changed."
@@ -97,6 +100,7 @@ economics:
       "/figs/fig2_ehg_crossing.svg": "Source: SingStat, Monthly Household Employment Income excluding employer CPF contributions, via data.gov.sg; HDB, Enhanced CPF Housing Grant table; 2013 to 2025."
   "2026-10-03":
     changelog:
+      - "28 December 2026: the links to the seal and the results now go to the original commits of 17 September 2026 (see Corrections); no number changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
       - "26 December 2026: one sentence corrected: it said the page is in the past tense throughout (see Corrections); no result changed."
       - "23 December 2026: three sentences and a chart caption corrected, on when SORA was far below 2.6 per cent and on MAS's interbank rate to 2013 (see Corrections); no result changed."
@@ -126,6 +130,7 @@ economics:
       - "20 November 2026: moved to the project layout, with the sealed open-question page printed inside it; nine review marks gathered into one note (see Corrections); no result changed."
   "2026-10-31":
     changelog:
+      - "28 December 2026: the fourth bet's line given as sealed, 97 per cent of the entry wage (see Corrections); no result changed."
       - "27 December 2026: eight statements and the first chart's title corrected, and five made fuller, after an independent rebuild; a dated note added under My view (see Corrections); no number, result or score changed."
       - "27 December 2026: the opening shortened and three section headings reworded (see Corrections); no number changed."
       - "19 December 2026: the summary and one heading now say three of the four years compared (see Corrections); no result changed."
