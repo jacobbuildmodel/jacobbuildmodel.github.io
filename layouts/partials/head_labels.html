@@ -1,0 +1,27 @@
+{{- /* layouts/partials/head_labels.html
+   PaperMod's own head.html with two lines swapped (28 December 2026), so the theme's file is not copied
+   and an upgrade still arrives whole:
+     title         a page with front matter "question" uses the question in the browser tab and in search
+                   results, where its finding (82 to 129 characters) was cut off. The page's heading is
+                   still the finding. Home adds the topic and the author's name (params.homeTitle).
+     description   read from share_description.html, so search and shared previews print the same text, at
+                   most 155 characters.
+   Called by layouts/baseof.html. The build stops if the theme stops printing either line exactly once.
+   strings.Replace, not replaceRE: a dollar sign in a title must stay a dollar sign. */ -}}
+{{- $head := partial "head.html" . }}
+{{- $title := site.Params.homeTitle | default site.Title }}
+{{- if not .IsHome }}
+  {{- $title = site.Title }}
+  {{- with .Params.question | default .Title }}{{ $title = printf "%s | %s" . site.Title }}{{ end }}
+{{- end }}
+{{- $swaps := slice
+  (dict "find" `<title>[^<]*</title>` "put" (printf `<title>%s</title>` (htmlEscape $title)))
+  (dict "find" `<meta name="description" content="[^"]*">` "put" (printf `<meta name="description" content="%s">` (htmlEscape (partial "share_description.html" .))))
+}}
+{{- range $swaps }}
+  {{- $old := findRE .find $head }}
+  {{- if ne (len $old) 1 }}{{ errorf "head_labels.html: expected one match for %q on %s, found %d; the theme's head.html has changed" .find $.RelPermalink (len $old) }}{{ else }}
+  {{- $head = strings.Replace $head (index $old 0) .put }}{{ end }}
+{{- end }}
+{{- $out := safeHTML $head }}
+{{- return $out }}
