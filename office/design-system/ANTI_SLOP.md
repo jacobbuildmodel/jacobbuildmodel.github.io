@@ -88,7 +88,7 @@ Each carries its own test. Build one at a time, on one page first, and show it a
 
 **4. A phone cut of every chart. FIRST STEP BUILT, 28 December 2026** (`layouts/partials/phone_chart_labels.html`).
 - *What it does:* on a phone every chart label is drawn at 11px or more. No mark moved: 1,223 positions were compared before and after.
-- *Still open, in the drawings themselves:* "1.02%" touches "0.97%" in the GST water chart; lines cross labels in the HDB affordability and COE quota charts; several charts carry eight lines of "how to read" text that a phone reader has to pass.
+- *Still open, in the drawings themselves:* several charts carry eight lines of "how to read" text that a phone reader has to pass. Fixed 28 December 2026, by moving labels only: "1.02%" no longer touches "0.97%" in the GST water chart, and no line crosses a label in the two HDB affordability charts (years of income, grant ceiling) or the two COE quota charts (index, supply and demand).
 - *Next:* for each chart, ask which labels the finding rests on, keep those, and move the rest to the caption. Datawrapper's advice is to hide lesser labels on small screens, not shrink them ([Muth, 28 Sep 2022](https://www.datawrapper.de/blog/text-in-data-visualizations)).
 
 **5. Pillars in place.** *Page:* articles.

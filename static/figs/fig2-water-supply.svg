@@ -13,7 +13,7 @@
   <line class="grid" stroke="var(--fig-rule,#cfd7e1)" x1="58" y1="46.0" x2="462" y2="46.0"/>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="50" y="50.0" text-anchor="end" font-variant-numeric="tabular-nums">1.25%</text>
   <line class="accs" stroke="var(--fig-subject,#6a3c75)" x1="58" y1="87.9" x2="462" y2="87.9" stroke-width="1.5"/>
-  <text class="lbl-b acc" fill="var(--fig-subject,#6a3c75)" x="58" y="79.9">what the tax alone should add, 0.93%</text>
+  <text class="lbl-b acc" fill="var(--fig-subject,#6a3c75)" x="58" y="103">what the tax alone should add, 0.93%</text>
   <line class="axis" stroke="var(--fig-ink-3,#55667a)" x1="58" y1="212.1" x2="462" y2="212.1"/>
   <line class="ctxs" stroke="var(--fig-context,#667587)" x1="67.2" y1="212.1" x2="85.5" y2="212.1" stroke-width="2.5"/>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="76.4" y="248" text-anchor="middle">16</text>
@@ -33,7 +33,7 @@
   <text class="lbl-b acc" fill="var(--fig-subject,#6a3c75)" x="333.5" y="68.1" text-anchor="middle">1.02%</text>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="333.5" y="248" text-anchor="middle">23</text>
   <rect class="acc" fill="var(--fig-subject,#6a3c75)" x="361.0" y="82.7" width="18.4" height="129.3"/>
-  <text class="lbl-b acc" fill="var(--fig-subject,#6a3c75)" x="370.2" y="74.7" text-anchor="middle">0.97%</text>
+  <text class="lbl-b acc" fill="var(--fig-subject,#6a3c75)" x="361" y="74.7" text-anchor="start">0.97%</text>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="370.2" y="248" text-anchor="middle">24</text>
   <line class="ctxs" stroke="var(--fig-context,#667587)" x1="397.7" y1="212.1" x2="416.1" y2="212.1" stroke-width="2.5"/>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="406.9" y="248" text-anchor="middle">25</text>
