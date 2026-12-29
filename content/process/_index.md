@@ -261,7 +261,9 @@ specifications reported. Running them in order reproduces the figures in the pie
 known exceptions.
 
 On [HDB affordability](/economics/2026-09-19/), the 2013 grant figures and one
-correction method, both added on 20 November 2026, are not in the directory yet. On
+correction method, both added on 20 November 2026, are not in the directory yet, and its
+results file still prints two figures from 2019 as they were before the correction of
+30 December. On
 [the wage ladders](/economics/2026-10-31/), neither are the range of 15 to 38 per cent and the
 seven other ways of measuring the third bet, both added on 27 December 2026.
 {{< /aside >}}
