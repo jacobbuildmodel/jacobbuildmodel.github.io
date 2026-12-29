@@ -14,6 +14,7 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **30 December 2026.** [HDB affordability](/economics/2026-09-19/). Measured from 2019, the 20th-percentile buyer's repayment share started at 37.7 per cent, not 37.8, and the 80th percentile's rose 0.5 points, not 0.6. Both had been rounded twice. No result or score changed.
 - **28 December 2026, later the same day.** [How I work](/process/) and [About](/about/). An independent check of that day's corrections found two more false statements. No prediction, confidence, result or score changed.
   The corrected line said that one piece has figures missing from its public code. Two do: the wage page's range of 15 to 38 per cent, and its seven other ways of measuring the third bet, came from a private rebuild.
   Step 4 said that a seal fingerprints "every script". On [CDC vouchers](/economics/2026-12-12/), the script that writes the results file and prints the January 2027 line was added on 9 December, after the data was opened. The scripts that score the tests were sealed.
