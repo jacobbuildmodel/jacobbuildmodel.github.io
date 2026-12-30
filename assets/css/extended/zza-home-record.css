@@ -13,3 +13,4 @@
 @media (min-width: 1000px) {
   .deck.is-hero { --pw: 9px; --ph: 30px; --pg: 5px; --slab: 4px; gap: var(--s5) var(--s4); margin: 0; padding: var(--s5); }
 }
+@media (max-width: 359px) { .deck.is-hero { --pg: 2px; padding: var(--s3); column-gap: var(--s2); } }
