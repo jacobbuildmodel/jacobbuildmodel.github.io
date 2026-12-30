@@ -37,7 +37,7 @@
   {{- else }}{{ errorf "welcome_home.html: content/_index.md needs intro: in its front matter" }}
   {{- end }}
   {{- /* Why he does this, before what came of it (Jacob, 30 December 2026: "I want a reader to see how I think, why I do
-         this ... Results are supporting evidence, not the story"). His own sentence, moved up from "Next", not reworded. */}}
+         this ... Results are supporting evidence, not the story"). The sentence moved up from "Next", not reworded (who wrote which words: hugo.toml). */}}
   {{- with $w.why }}
   <p class="welcome-why">{{ . }}</p>
   {{- else }}{{ errorf "welcome_home.html: hugo.toml needs params.welcome.why" }}
