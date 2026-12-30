@@ -178,8 +178,8 @@ Sealed 17 September 2026. Revisit 3 October 2027.
   and hardly at all for 2022-2025. Result: the reverse, 0.30 against 1.26 points.
 - **Failed.** Switching from HDB to a bank in 2021 would leave every borrower worse
   off, and switching early, in 2012 or 2015, would pay for 2010-2011 starts at margins
-  up to 0.75. The seal fails it if either half fails. Result: in 2021, 31 of 66 cases
-  worse, 35 not. *Detail, not counted:* the early switch paid in 12 of 12 cases.
+  up to 0.75. Result: in 2021, 31 of 66 cases
+  worse, 35 not. The seal fails it if either half fails. *Detail, not counted:* the early switch paid in 12 of 12 cases.
 - **Held.** The finance-company housing rate stayed above 2.6 per cent in every
   published month. Result: 150 of 150 months.
 
