@@ -23,4 +23,5 @@
 {{- $p := $s.Params }}
 {{- if ne (int $p.sealed) (add (int $p.held) (int $p.failed) (int $p.neither) (int ($p.void | default 0))) }}
   {{- errorf "record_line.html: held + failed + neither + void does not equal sealed in content/scorecard.md" }}
-{{- end }}<p class="record-line">I seal each prediction before I open the data, then publish the result. {{ $p.sealed }} are resolved so far, one pillar each.</p>
+{{- end }}
+<p class="record-line">I seal each prediction before I open the data, then publish the result. {{ $p.sealed }} are resolved so far, one pillar each.</p>

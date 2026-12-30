@@ -3,7 +3,7 @@
  "counts": {
   "font-size": 43,
   "font-family": 2,
-  "colour": 66,
+  "colour": 68,
   "uppercase rules": 2
  },
  "font-size": [
@@ -74,6 +74,7 @@
   "#1d5c9c",
   "#1f3a5f",
   "#23426e",
+  "#24374d",
   "#25272b",
   "#26282c",
   "#263040",
@@ -103,6 +104,7 @@
   "#b29e15",
   "#b4b8be",
   "#b9c2ce",
+  "#b9d6ff",
   "#c2410c",
   "#c3d0df",
   "#c76c56",
