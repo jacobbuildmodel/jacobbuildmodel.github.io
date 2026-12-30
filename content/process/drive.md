@@ -59,7 +59,7 @@ The choice had a cost. 95 score cards carried or mentioned the table's figure: 5
 
 ## How DRIVE works
 
-I set the goals and rule on disputes. AI writes all the code, drafts formulas and tests, and runs them. The system has no brokerage access.
+I set the goals and the rules, and I rule on disputes. AI writes the rules up, writes all the code, drafts formulas and tests, and runs them. The system has no brokerage access.
 
 AI assistants, each with one job, collect public data and score it. Where findings disagree, the better evidence wins: filed accounts first, then what the company says, then the market, then analysts. A critic then argues against each candidate. I decide, and the decision is logged before its outcome is known.
 
