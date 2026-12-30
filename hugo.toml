@@ -101,8 +101,8 @@ disableKinds = ["taxonomy", "term"]
   #   byline    the tagline in the masthead band on every page (header.html)
   #   heading   the home page's heading: his words of 28 Oct 2026, the first sentence
   #             of the old promise
-  #   why       why economics, in his own words (16 Nov 2026, as he fixed them on 18 Nov 2026); printed on the home page under "Next"
-  #             by the welcome-why shortcode
+  #   why       why economics, in his own words (16 Nov 2026, as he fixed them on 18 Nov 2026); printed on the home page
+  #             under who he is, before the record (30 Dec 2026)
   # The identity and method lines left the home page, and this file, with Jacob's look choice L6 (option A,
   # 2 Dec 2026): the home page now shows three projects instead.
   [params.welcome]

@@ -2,6 +2,7 @@
    The home page. Start-here PR (Jacob, 26 November 2026): one identity,
    calibrated judgement shown in public, readable in 15 seconds. In order:
      the tagline (site.Params.welcome.heading), unchanged
+     who he is (`intro`), then why he does this (site.Params.welcome.why)
      the record in one line (record_line.html), read from the record's
        front matter at build time, and the same numbers as a deck of
        pillars (deck.html)
@@ -34,6 +35,12 @@
   {{- with .Params.intro }}
   <p class="welcome-intro">{{ . }}</p>
   {{- else }}{{ errorf "welcome_home.html: content/_index.md needs intro: in its front matter" }}
+  {{- end }}
+  {{- /* Why he does this, before what came of it (Jacob, 30 December 2026: "I want a reader to see how I think, why I do
+         this ... Results are supporting evidence, not the story"). His own sentence, moved up from "Next", not reworded. */}}
+  {{- with $w.why }}
+  <p class="welcome-why">{{ . }}</p>
+  {{- else }}{{ errorf "welcome_home.html: hugo.toml needs params.welcome.why" }}
   {{- end }}
   {{- partial "record_line.html" . }}
   {{- /* The record line as a picture: one pillar a sealed prediction (deck.html), read from the

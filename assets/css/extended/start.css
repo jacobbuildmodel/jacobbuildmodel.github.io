@@ -4,13 +4,14 @@
    no script. Checked at 390 px, light and dark. */
 
 /* ---- home: who he is, the record in one line, then two buttons ---- */
-.welcome-intro {
+.welcome-intro, .welcome-why {
   margin: var(--s3) 0 0;
   font-family: var(--font-serif);
   font-size: var(--fs-body);
   line-height: 1.5;
   color: var(--ink-2);
 }
+.welcome-why { color: var(--ink); } /* why he does this leads; who he is stays quieter */
 .record-line {
   margin: 10px 0 0;
   font-family: var(--font-serif);

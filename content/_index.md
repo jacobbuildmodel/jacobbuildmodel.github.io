@@ -42,7 +42,6 @@ every page. Mistakes that reach publication are mine.
 ## Next
 
 I want to learn economics properly at university, so that I can direct this kind of research well.
-{{< welcome-why >}}
 
 Two short notes: [Skill or luck](/lessons/skill-or-luck/) and
 [How a fixed quota sets a price](/lessons/fixed-quota-coe/).
