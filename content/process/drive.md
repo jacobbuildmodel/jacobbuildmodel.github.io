@@ -44,7 +44,12 @@ DRIVE scores quality from filed accounts, and valuation from those accounts and 
 
 I was offered three ways to settle it. Keeping the table as it was would draw on three studies, not one, and leave the work already done standing. Splitting by company size would allow for one rule not suiting every company. Using the main study directly would rest the figure on one published source. I chose the study.
 
+<!-- In this paragraph "should" is Jacob on his own conduct, not a direction to the reader. -->
+<!-- vale Site.Directives = NO -->
+
 My reasons were not recorded that day. This is how I judge it today. A table that is too generous can make a company look better value than the evidence supports. The danger is that the score still looks precise. I can see why a blend is tempting: it feels balanced, and it saves some of the work already done. But when my model's own rule of thumb is mixed into published evidence and nobody records how, the result is not evidence. It is a number that nobody can defend. If I believed the study was wrong for my purpose, I should say so, label my own figure as an assumption and test it. I should not hide it inside a blend. An assumption can be wise, but it must never be sold as a measurement.
+
+<!-- vale Site.Directives = YES -->
 
 The choice had a cost. 95 score cards carried or mentioned the table's figure: 54 recorded a number from it, and the other 41 only mentioned it. All were kept and marked for redoing. By 25 November all 54 had a new verdict. Of the other 41, 38 have one, and three have none logged.
 
@@ -74,4 +79,4 @@ Five ways a system like this can fool its owner, and the checks that reduce each
 
 The search has also given me my next question for economics: how to tell skill from luck in a short record of overlapping outcomes.
 
-Most facts about the system come from its own AI: a summary of its private records as of 18 November 2026, and answers of 30 December, drawn from its log and files, on the September ruling and on growth. The account of catalysts and trend comes from my own answers. The rulings are mine. AI drafted this page under my direction, including the reasons for the first two rulings, from principles I had already stated. I reviewed and adopted them.
+Most facts about the system come from its own AI: a summary of its private records as of 18 November 2026, and answers of 30 December, drawn from its log and files, on the September ruling and on growth. The account of catalysts and trend comes from answers I approved. The rulings are mine. AI drafted this page under my direction, including the reasons for the first two rulings, from principles I had already stated. I reviewed and adopted them.
