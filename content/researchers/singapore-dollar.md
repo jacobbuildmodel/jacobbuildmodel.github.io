@@ -202,7 +202,7 @@ read.
 | T4 the slow path | SGD's rank <= 2. | SGD's rank >= 6 (steadier than at most five of the ten partners). | SD of monthly log change: SG 0.0047, rank 1 of 11; HK 0.0100; JP 0.0216, the least steady | SURVIVE | 80% |
 | T7 policy or growth | D >= 0.20 and rho_p > 0. | D <= 0 (growth lines up at least as well). | rho_p 0.4653, rho_g 0.1127, D 0.3526 (0.1117 to 0.5867), 61 intervals | SURVIVE | 35% |
 
-The confidences are Jacob's, set alone before the data was opened. Held: 4
+The confidences are Jacob's decision, made with AI's context and analysis before the data was opened. Held: 4
 of 5, against an expected 2.680, the sum of the confidences. The Brier score
 was 0.136:
 
@@ -327,8 +327,8 @@ reproduced, since it is not scored.
 
 ## 9. Process
 
-Jacob chose the question and set every confidence alone, before the data was
-opened. AI models wrote the code, the coding of the statements under the
+Jacob chose the question and confirmed every confidence, with AI's context and
+analysis, before the data was opened. AI models wrote the code, the coding of the statements under the
 sealed rule, and the drafts. An independent checker recomputed every scored
 number with its own code from a fresh clone. Every change after the seal is
 listed, dated and with md5s, in
