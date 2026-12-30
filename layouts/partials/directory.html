@@ -1,6 +1,6 @@
 {{- /* layouts/partials/directory.html
    Projects on a phone (28 December 2026): a numbered directory, newest first,
-   like a block's letterboxes: fixed numbers, in order, none repeated or skipped. Each row gives the plain question, then the finding, then the
+   like a block's letterboxes: fixed numbers, in order, none repeated or skipped. The number is lit like the floor sign in a lift (digits.html, 30 December). Each row gives the plain question, then the finding, then the
    pillars and the score in words.
      question   the page's own front matter; data/projects.yaml may give one
                 for a page that has none (`question`)
@@ -22,7 +22,7 @@
       {{- if not $q }}{{ errorf "directory.html: %s has no question; add one to its row in data/projects.yaml" .path }}{{ end }}
       {{- $kind := .kind | default "project" }}
       <li><a href="{{ $p.RelPermalink }}">
-        <span class="directory-no">{{ printf "%02d" (int .number) }}</span>
+        <span class="directory-no board">{{ partial "digits.html" (printf "%02d" (int .number)) }}</span>
         <span class="directory-q">{{ $q }}</span>
         {{- if eq $kind "project" }}
         {{- $s := partial "score_of.html" $p }}
