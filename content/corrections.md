@@ -14,6 +14,12 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **30 December 2026, later the same day.** [DRIVE](/process/drive/). The page has been rewritten, and four statements on the old one were wrong or said too much. The first three were about the ruling of 23 September.
+  "Offered a blend of the two, I chose the source": the blend was the table itself, built from three published studies and a rule of thumb of the model's own. The choice was to keep it, to split it by company size, or to use the main study directly.
+  "Three cases where I overruled the AI": in that case a check the AI ran found the mismatch, and the study was one of the options it offered. The heading now says "Three rulings I made".
+  "95 score cards had used it": 95 carried or mentioned the table's figure, and 54 of them recorded a number from it.
+  "Every figure is checked against a primary filing": that is the rule, not a record that every figure was checked. The table came from studies, and its mismatch with the main one was found only after score cards had recorded numbers from it.
+  The source is what the system's AI reported from its private log on 30 December, so a reader cannot check it.
 - **30 December 2026.** [HDB affordability](/economics/2026-09-19/). Measured from 2019, the 20th-percentile buyer's repayment share started at 37.7 per cent, not 37.8, and the 80th percentile's rose 0.5 points, not 0.6. Both had been rounded twice. No result or score changed.
 - **28 December 2026, later the same day.** [How I work](/process/) and [About](/about/). An independent check of that day's corrections found two more false statements. No prediction, confidence, result or score changed.
   The corrected line said that one piece has figures missing from its public code. Two do: the wage page's range of 15 to 38 per cent, and its seven other ways of measuring the third bet, came from a private rebuild.
