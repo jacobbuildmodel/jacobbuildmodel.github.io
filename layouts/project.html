@@ -76,6 +76,10 @@
   <div class="post-content md-content project-body" data-reading-path>
     {{- partial "anchored_headings.html" $body -}}
   </div>
+  {{- /* Where the bets stand under the title as rows (bet_row.html), the confidence and the last change are said here. */}}
+  {{- if findRE `id="bet-\d+"` $body 1 }}
+  <p class="project-end" data-outside-reading-path>{{ with .Params.confidence }}Confidence going in: {{ . }}. {{ end }}Updated {{ partial "updated_of.html" . }}.</p>
+  {{- end }}
   {{- /* Who did what, in one visible line on every project. The words are
          params.aiNote in hugo.toml (the sentence Jacob approved for the LTA
          page on 22 October 2026); a page may set its own in ai_note. */}}

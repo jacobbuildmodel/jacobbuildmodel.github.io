@@ -40,6 +40,14 @@
 {{- $slip := and $score.scored $p.Params.thesisSealed }}
 {{- /* Months are cut to three letters in the slip, so each date holds one line on a phone. */}}
 {{- $short := `([A-Z][a-z]{2})[a-z]+` }}
+{{- /* A page that marks where each bet is answered (bet_row.html) has one line of dates and then the bets, a row each; the
+       confidence and the date of the last change stand at the end of the article (project.html). Jacob, 30 December 2026. */}}
+{{- $row := "" }}{{ with .body }}{{ $row = trim (partial "bet_row.html" (dict "page" $p "body" .)) " \n" }}{{ end }}
+{{- $minutes := printf "%d min read" (math.Ceil (div (float $p.WordCount) 220.0) | int) }}
+{{- if $row }}
+<p class="project-dates">Sealed <a href="{{ $p.Params.sealedLink }}">{{ replaceRE $short "$1" $p.Params.thesisSealed }}</a>, before {{ with $p.Params.openedLink }}<a href="{{ . }}">the data was opened</a>{{ else }}the data was opened{{ end }}. Published {{ $p.PublishDate | time.Format "2 Jan" }}. {{ $minutes }}.</p>
+{{ $row | safeHTML }}
+{{- else }}
 {{- if $slip }}
 <ol class="seal-slip">
   <li><span class="seal-slip-what">Predictions sealed</span> {{ with $p.Params.sealedLink }}<a href="{{ . }}">{{ replaceRE $short "$1" $p.Params.thesisSealed }}</a>{{ else }}{{ replaceRE $short "$1" $p.Params.thesisSealed }}{{ end }}</li>
@@ -47,13 +55,9 @@
   <li><span class="seal-slip-what">Published</span> {{ replaceRE $short "$1" $published }}</li>
 </ol>
 {{- end }}
-{{- /* A page that marks where each bet is answered shows the bets as large linked pillars, and the
-       counts are left out: the pillars already say them (bet_row.html, 28 December 2026). */}}
-{{- $row := "" }}{{ with .body }}{{ $row = partial "bet_row.html" (dict "page" $p "body" .) }}{{ end }}
-{{- $row }}
 {{- if $score.scored }}
   {{- /* The score's own words, with the pillar glyph beside each count. */}}
-  {{- if eq (trim $row " \n") "" }}{{ $items = $items | append (partial "with_pillars.html" (dict "html" $score.text "mode" "counts")) }}{{ end }}
+  {{- $items = $items | append (partial "with_pillars.html" (dict "html" $score.text "mode" "counts")) }}
   {{- with $p.Params.confidence }}{{ $items = $items | append (printf "Confidence going in: %s" .) }}{{ end }}
 {{- else }}
   {{- $why := "" }}
@@ -68,9 +72,10 @@
 {{- if not $slip }}{{ $items = $items | append (printf "Published %s" $published) }}{{ end }}
 {{- $updated := partial "updated_of.html" $p }}
 {{- if ne $updated $published }}{{ $items = $items | append (printf "Updated %s" $updated) }}{{ end }}
-{{- $items = $items | append (printf "%d min read" (math.Ceil (div (float $p.WordCount) 220.0) | int)) }}
+{{- $items = $items | append $minutes }}
 <p class="project-strip">
   {{- range $i, $t := $items }}
   {{- if $i }}<span class="project-strip-sep" aria-hidden="true"> &middot; </span>{{ end }}<span class="project-strip-item">{{ $t }}</span>
   {{- end }}
 </p>
+{{- end }}
