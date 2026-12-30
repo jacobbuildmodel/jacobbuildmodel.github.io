@@ -10,6 +10,10 @@
    label at 11px or more down to a 358px screen. The calibration strip has
    the same rule in its own shortcode (layouts/shortcodes/calibration.html).
 
+   A chart drawn at phone size (fig-1to1, 362 units wide, no label under 13)
+   keeps 11px without the extra width down to 340px, so there it lines up
+   with the text around it.
+
    Only the size of the words changes. No mark, number or position does, the
    files in static/figs are not touched, and from 406px up nothing changes at
    all. Sizes are SVG user units of the chart's own viewBox, not screen
@@ -30,7 +34,10 @@
   .post-content svg.fig { overflow: visible; }
 }
 @media (max-width: 379px) {
-  .post-content svg.fig { width: calc(100% + 24px); max-width: none !important; margin-inline: -12px; }
+  .post-content svg.fig:not(.fig-1to1) { width: calc(100% + 24px); max-width: none !important; margin-inline: -12px; }
+}
+@media (max-width: 339px) {
+  .post-content svg.fig-1to1 { width: calc(100% + 24px); max-width: none !important; margin-inline: -12px; }
 }
 </style>
 {{- end }}
