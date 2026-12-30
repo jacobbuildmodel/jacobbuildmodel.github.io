@@ -14,6 +14,11 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **30 December 2026.** [The record](/record/) and every page that prints its count. The record now counts 38 sealed predictions, not 40: 19 held, 10 failed, 6 in between and 3 void. It said 21 held. The other three counts are the same.
+  Two sealed predictions had each been split into two results after the answers were known, and both extra results were "held". Each now counts once, as its seal numbers it.
+  [HDB affordability](/economics/2026-09-19/): the first bet counts as in between, on the sealed window from 2013. The rise from 2017 stays on the page as a detail, so that page counts 8 predictions, not 9.
+  [HDB loan or bank loan](/economics/2026-10-03/): Prediction 4 has one fail line, and the switch in 2021 met it, so it counts as failed. The early switch, which paid in 12 of 12 cases, stays on the page as a detail, so that page counts 7 predictions, not 8.
+  No figure changed. Neither prediction carried a confidence, so the Brier score is the same. Older entries below keep the counts they gave on their dates.
 - **30 December 2026.** [HDB affordability](/economics/2026-09-19/). Measured from 2019, the 20th-percentile buyer's repayment share started at 37.7 per cent, not 37.8, and the 80th percentile's rose 0.5 points, not 0.6. Both had been rounded twice. No result or score changed.
 - **28 December 2026, later the same day.** [How I work](/process/) and [About](/about/). An independent check of that day's corrections found two more false statements. No prediction, confidence, result or score changed.
   The corrected line said that one piece has figures missing from its public code. Two do: the wage page's range of 15 to 38 per cent, and its seven other ways of measuring the third bet, came from a private rebuild.
