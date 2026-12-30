@@ -12,6 +12,10 @@
 
 economics:
   "2026-12-12":
+    reading:
+      "/figs/cdc_chart1_launches.svg":
+        short: "Filled dots: the five launches. Open dots: the same months in earlier years."
+        full: "Filled dots: each launch, the change in hawker prices against restaurant prices from the month before to the month after, less the usual change for those months. Open dots: the same months in each earlier year: 2005 to 2020 for December, 2005 to 2021 for May and June."
     changelog:
       - "28 December 2026: the day the data was opened corrected from 9 to 5 December 2026, and a dead link replaced (see Corrections); no number, bet or result changed."
       - "27 December 2026: a dated note added to the January 2027 line, on rent support that hawkers receive from September 2026 to February 2027 (see Corrections); no number, bet or result changed."
@@ -131,8 +135,15 @@ economics:
     # What stands under a chart: short, always shown; full, the chart's original note, behind a tap (tools/phone_cut.py, 28 December 2026).
     reading:
       "/figs/sgd_chart1_split.svg":
-        short: "From January to March 2021 to October to December 2025, quarter averages. Partners: the BIS broad nominal index. The moves compound, so they do not add up."
-        full: "Each bar is a move in per cent, from the average of January to March 2021 to the average of October to December 2025. Blue: the Singapore dollar against its trading partners (BIS broad nominal index). Grey: the other currency against its trading partners (BIS broad nominal index). Outlined: the Singapore dollar against that one currency. The moves compound rather than add, and a remainder that neither of the first two moves explains makes up the difference. Right of the line is a rise, left a fall."
+        facts:
+          - lead: "S$1 in late 2025 bought 49.5% more yen."
+            text: "Mostly the yen falling."
+          - lead: "It bought 5% more ringgit."
+            text: "Both rose; the Singapore dollar rose more."
+        short: "Quarter averages. Source: BIS broad nominal index; MAS exchange rates."
+        tap: "Month by month, and how the figures fit together"
+        chart: "/figs/sgd_chart1b_monthly.svg"
+        full: "Each column runs from the average of January to March 2021 to the average of October to December 2025, and the figures beside the lines are those same averages. Trading partners: the BIS broad nominal index, 64 economies. The moves compound, so they do not add up: the rise against the yen is the Singapore dollar's rise, the yen's fall and a small remainder that neither explains."
       "/figs/sgd_chart4_rolling.svg":
         short: "Each point is one five-year window, placed where it ends. The windows overlap: only four fit end to end."
         full: "Each point is one five-year window, placed at the month it ends; windows start every three months from August 2005, and each end is a three-month average. The windows overlap: only four five-year stretches fit end to end without overlapping. Blue: the Singapore dollar's rise against its trading partners, as a share of its rise against the yen. Grey: the yen's fall against its trading partners, as a share of the same rise. The shares are of log changes; with the remainder they add to 100. The dashed line marks half. Shaded: windows in which the Singapore dollar did not rise against the yen, where no share is defined. Where the rise was tiny the shares run past the scale and are drawn at its edge, -50 or 150."
@@ -145,6 +156,16 @@ economics:
       - "27 December 2026: the opening shortened to put the answer first (see Corrections); no number changed."
       - "20 November 2026: moved to the project layout, with the sealed open-question page printed inside it; nine review marks gathered into one note (see Corrections); no result changed."
   "2026-10-31":
+    reading:
+      "/figs/pwm_chart1_gap.svg":
+        short: "One dot for each June: pay at the one-in-four mark, in per cent above or below jobs with no ladder. Compare the Before band with the After band."
+        full: "Each panel is one covered job: how far its pay at the one-in-four mark (the 25th percentile of gross pay: a quarter of workers earned this or less) sat above or below the same mark in jobs with no ladder, in per cent, one dot per June. Dark bands: the years compared, before and after the ladder. Pale band: the transition, left out. Dashed box: 2020-21, left out. Dashed lines: the before and after averages; look for the step between the dark bands. Grey panels failed the design test, so their step is not read: security guards were already gaining before their ladder; for cleaners, four years are too few to tell."
+      "/figs/pwm_chart2_pace.svg":
+        short: "Solid: jobs with no ladder until 2022, at the one-in-four mark. Dashed: the median worker. Change from the 2010-12 average, in per cent."
+        full: "Solid line: pay at the one-in-four mark (the 25th percentile of gross pay) in the jobs that had no ladder until 2022. Dashed line: the median worker's income. Both show the change from their 2010-12 average, in per cent. Shaded: the start (2010-12) and end (2017-19) years compared. A solid line that ends below the dashed one fell behind; the bet failed if the gap at the end reached about 5 per cent."
+      "/figs/pwm_chart3_rung.svg":
+        short: "Basic pay at the one-in-four mark as a share of the ladder's entry wage. A dot under the dashed line, 97 per cent, would have failed the bet."
+        full: "Each panel is one covered job: its basic pay at the one-in-four mark (the 25th percentile: a quarter of workers earned this or less), as a share of the ladder's entry rung in force on 1 June, one dot per year compared. Solid line: 100 per cent, pay exactly at the rung. Dashed line: 97 per cent; a dot below it would have failed the bet."
     changelog:
       - "28 December 2026: the fourth bet's line given as sealed, 97 per cent of the entry wage (see Corrections); no result changed."
       - "27 December 2026: eight statements and the first chart's title corrected, and five made fuller, after an independent rebuild; a dated note added under My view (see Corrections); no number, result or score changed."
