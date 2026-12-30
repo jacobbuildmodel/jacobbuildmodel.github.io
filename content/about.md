@@ -60,8 +60,8 @@ Next comes economics at university. I completed the FMVA certification in Octobe
 I design the intelligence, direct the research, make the decisions, and hold the system accountable to results.
 
 I designed and run the research workflow behind this site. Inside it, Claude, an AI
-model made by Anthropic, does the research, coding and drafting. I write the
-specifications, decide what counts as evidence, and do the editorial pass. That came
+model made by Anthropic, does the research, coding and drafting. I set the
+rules, decide what counts as evidence, and do the editorial pass. That came
 out of a view I formed early: AI is going to change how this kind of research gets
 done, and I want to learn the economics properly so that I can direct it well.
 
@@ -101,10 +101,8 @@ about it.
 
 ## Interests
 
-Badminton, Texas hold'em, and American mahjong. All three reward the same thing:
-reading a situation with incomplete information, staying calm when it turns, and
-thinking a few moves ahead. I got better at reasoning with incomplete information
-partly by getting better at those.
+Badminton, Texas hold'em and American mahjong. All three reward staying calm when
+things turn and thinking a few moves ahead.
 
 ## Contact
 

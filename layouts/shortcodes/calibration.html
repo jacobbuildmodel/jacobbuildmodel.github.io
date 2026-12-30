@@ -10,7 +10,7 @@
    from content/scorecard.md's front matter (brier, brierN). The build stops
    if the rows do not reproduce them: the row count must equal brierN and the
    Brier score computed here (held = 1, anything else = 0, as the record
-   scores it) must round to brier. A confidence is Jacob's alone; nothing
+   scores it) must round to brier. A confidence is Jacob's decision; nothing
    here sets or changes one.
 
    Dots at the same confidence stack upwards. Usage: {{< calibration >}}. */ -}}
@@ -75,6 +75,6 @@
   <span class="calibration-stat"><span class="calibration-stat-n">{{ $s.Param "brier" }}</span> Brier score</span>
   <span class="calibration-stat"><span class="calibration-stat-n">N = {{ $n }}</span> scored predictions</span>
   <span class="calibration-stat"><span class="calibration-stat-n">{{ $held }}</span> held, against {{ printf "%.2f" $exp }} expected</span>
-  <span class="calibration-note">Each dot is one sealed prediction, placed at the confidence I wrote down before its data was opened. {{ $n }} predictions are too few for a calibration curve, so none is drawn.{{ if lt $held (sub $n (len (where $rows "result" "failed"))) }} A result in between counts as not held in the Brier score.{{ end }}</span>
+  <span class="calibration-note">Each dot is one sealed prediction, placed at the confidence sealed before its data was opened. {{ $n }} predictions are too few for a calibration curve, so none is drawn.{{ if lt $held (sub $n (len (where $rows "result" "failed"))) }} A result in between counts as not held in the Brier score.{{ end }}</span>
 </figcaption>
 </figure>

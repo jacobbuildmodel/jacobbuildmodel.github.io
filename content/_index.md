@@ -24,8 +24,8 @@ From the GST project:
 - **Checked separately:** a separate AI checker recomputes every scored number.
 - **Nothing removed:** failures stay on the record, and [corrections](/corrections/) are listed by date.
 
-AI models write the code and the first drafts. I set the rules and every confidence, and approve
-every page. Mistakes that reach publication are mine.
+AI models write the code and the first drafts. I set the rules, decide every confidence and
+approve every page. Mistakes that reach publication are mine.
 {{% /group %}}
 {{% /row %}}
 

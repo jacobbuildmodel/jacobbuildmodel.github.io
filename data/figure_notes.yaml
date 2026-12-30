@@ -13,12 +13,14 @@
 economics:
   "2026-12-12":
     changelog:
+      - "30 December 2026: a line added under the bets says that AI suggested the four confidences and Jacob adopted them before the data was opened, and a line above My view says that he approved the wording (see Corrections); no number, bet or result changed."
       - "28 December 2026: the day the data was opened corrected from 9 to 5 December 2026, and a dead link replaced (see Corrections); no number, bet or result changed."
       - "27 December 2026: a dated note added to the January 2027 line, on rent support that hawkers receive from September 2026 to February 2027 (see Corrections); no number, bet or result changed."
     figures:
       "/figs/cdc_chart1_launches.svg": "Source: SingStat Table Builder M213751, Consumer Price Index (2024 as base year), monthly, 2005 to October 2026. Note: hawker prices are the row for hawker centres, food courts, coffee shops and kiosks; restaurant prices are the rows for restaurants, cafes and pubs and for fast-food restaurants, averaged. Usual is the average change over the same calendar months of 2005 to 2021 (2005 to 2020 for December)."
   "2026-08-22":
     changelog:
+      - "30 December 2026: the line above My view now says that Jacob approved the wording, not that the words are his own (see Corrections); no number, result or word of the view changed."
       - "28 December 2026: the section on LTA's file now says that the two numbers were corrected at the source that day (see Corrections); no number changed."
       - "27 December 2026: corrected after an independent rebuild: when the quota is counted from, trends inside a year, the comparison between Categories B and A, the fake-break figures, two notes on the first chart and other sentences (see Corrections); the estimate, its interval, and the 62% and 287% did not change."
       - "27 December 2026: headline changed (see Corrections); no number changed."
@@ -59,13 +61,14 @@ economics:
       "/figs/winrate.svg": "Source: LTA, COE bidding results, via data.gov.sg, January 2010 to August 2026. Note: win rate is successful bids divided by bids received in each exercise; annual figures are means across that year's exercises, 15 in 2026 to August."
   "2026-09-08":
     changelog:
+      - "30 December 2026: the line above My view now says that Jacob approved the wording, not that the words are his own (see Corrections); no number, result or word of the view changed."
       - "28 December 2026: the day the data was downloaded, 7 September 2026, added beside the seal (see Corrections); no number changed."
       - "27 December 2026: three sentences on the January 2024 inflation rate cut from My view, because the main text has them (see Corrections); no number changed."
       - "27 December 2026: the opening shortened to put the answer first (see Corrections); no number changed."
       - "26 December 2026: the publication day printed on this page corrected from 8 September to 12 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: statements corrected on the still prices, on what MAS said of the 2023 rise, on how the sealed tests were run, with the summary, three headings, a chart caption and a chart note (see Corrections); no result changed."
       - "19 December 2026: five statements corrected, on the July 2007 step, an average, MAS's three to six months, the untaxed share and PUB's tariff (see Corrections); no result changed."
-      - "11 December 2026: four statements corrected, on January 2024, water, the power of the headline test and who issued the 2024 forecast; the January 2024 sentence of My view replaced in Jacob's own words (see Corrections); no sealed result changed."
+      - "11 December 2026: four statements corrected, on January 2024, water, the power of the headline test and who issued the 2024 forecast; the January 2024 sentence of My view replaced with Jacob's approval (see Corrections); no sealed result changed."
       - "5 December 2026: two sentences corrected so one rule on the change of basket covers water and polytechnic fees (see Corrections); no result changed."
       - "20 November 2026: moved to the project layout; two sentences corrected and one clarified; one scorecard line void and one reworded (see Corrections)."
       - "29 October 2026: headline and summary corrected, and one sentence limited to water; no number changed."
@@ -133,6 +136,7 @@ economics:
       - "20 November 2026: moved to the project layout, with the sealed open-question page printed inside it; nine review marks gathered into one note (see Corrections); no result changed."
   "2026-10-31":
     changelog:
+      - "30 December 2026: the line above My view now says that Jacob approved the wording, not that the words are his own (see Corrections); no number, result or word of the view changed."
       - "28 December 2026: the fourth bet's line given as sealed, 97 per cent of the entry wage (see Corrections); no result changed."
       - "27 December 2026: eight statements and the first chart's title corrected, and five made fuller, after an independent rebuild; a dated note added under My view (see Corrections); no number, result or score changed."
       - "27 December 2026: the opening shortened and three section headings reworded (see Corrections); no number changed."
