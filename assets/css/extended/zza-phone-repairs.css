@@ -1,0 +1,33 @@
+/* assets/css/extended/zza-phone-repairs.css
+   Three faults measured on a 375px phone, 30 December 2026. No colour, font
+   or size is added. Each rule finishes one that already existed. */
+
+/* 1. How I work: the closed blocks' "+" touched its label. The summary is a
+   flex row, and a flex row drops the space typed after the "+". The sign
+   also stood between the lines of a two-line label; it now sits on the first. */
+.howiwork .post-content details.aside summary { align-items: baseline; gap: 0.4em; }
+
+@media screen and (max-width: 768px) {
+  /* 2. One side margin on every page: 16px, the header's own. Landing pages
+     and the home page took the margin twice (28px) and reading pages once
+     (14px), so the text moved sideways from page to page. */
+  :root { --gap: 16px; }
+  body .main:has(.landing),
+  body .main:has(.welcome) { max-width: none; }
+
+  /* 3. Nothing to tap is under 44px. Where the words keep their size, the
+     area around them takes the tap. */
+  .welcome-button { display: flex; align-items: center; justify-content: center; min-height: 44px; }
+  .next-project a { padding-block: 12px; }
+  .top-link { width: 44px; height: 44px; padding: 12px; }
+  .logo .brand a,
+  .what-i-do-list a,
+  .seal-slip a { position: relative; }
+  .logo .brand a::after,
+  .what-i-do-list a::after,
+  .seal-slip a::after { content: ""; position: absolute; inset: -10px 0; }
+  /* The record's tables: the whole cell opens the project. */
+  .md-content .scoreboard-wrap table.scoreboard tbody :is(th, td):has(> a) { position: relative; height: 45px; }
+  .md-content .scoreboard-wrap table.scoreboard:not(.by-project) tbody td { vertical-align: middle; }
+  .md-content .scoreboard-wrap table.scoreboard tbody :is(th, td) > a::after { content: ""; position: absolute; inset: 0; }
+}
