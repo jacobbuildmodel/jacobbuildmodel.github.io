@@ -14,6 +14,7 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
+- **30 December 2026.** [HDB affordability](/economics/2026-09-19/). Measured from 2019, the 20th-percentile buyer's repayment share started at 37.7 per cent, not 37.8, and the 80th percentile's rose 0.5 points, not 0.6. Both had been rounded twice. No result or score changed.
 - **28 December 2026, later the same day.** [How I work](/process/) and [About](/about/). An independent check of that day's corrections found two more false statements. No prediction, confidence, result or score changed.
   The corrected line said that one piece has figures missing from its public code. Two do: the wage page's range of 15 to 38 per cent, and its seven other ways of measuring the third bet, came from a private rebuild.
   Step 4 said that a seal fingerprints "every script". On [CDC vouchers](/economics/2026-12-12/), the script that writes the results file and prints the January 2027 line was added on 9 December, after the data was opened. The scripts that score the tests were sealed.
@@ -370,6 +371,7 @@ A fact, number or verdict was wrong.
 
 Wording made more accurate, meaning unchanged.
 
+- **28 December 2026.** [COE quota](/economics/2026-08-22/) and [How I work](/process/). Both said that two numbers in LTA's file on data.gov.sg are wrong. They were corrected there on 28 December, the day after I reported them, and both pages now say so. Numbers changed: none.
 - **28 December 2026.** [HDB loan or bank loan](/economics/2026-10-03/). Thirteen passages are shorter or plainer. Sentences about the page itself are cut, such as "That caveat is not decoration", with a repeated count of the results and the predictions' code names. The page now says plainly that a pass for 2010 to 2015 "may owe something" to the bias. Numbers changed: none.
 - **27 December 2026.** [CDC vouchers and hawker prices](/economics/2026-12-12/). A dated note added under the January 2027 line, before the January vouchers arrive and before any price for those months is out:
   the Government is also paying part of the rent of eligible hawker stalls from September 2026 to February 2027, which covers the months this bet is scored on. Bets, lines and numbers changed: none.
