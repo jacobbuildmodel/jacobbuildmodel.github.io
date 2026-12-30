@@ -8,4 +8,4 @@
 .fig-full { margin: 0 0 var(--s5); font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.5; color: var(--ink-3); }
 .fig-full summary { min-height: 44px; display: flex; align-items: center; width: max-content; cursor: pointer; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .fig-full p { margin: 0; font-size: inherit; }
-@media print { .fig-full summary { display: none; } .fig-full::details-content { content-visibility: visible; display: block; } }
+@media print { .fig-full summary { display: none; } .fig-full::details-content { content-visibility: visible; display: block; height: auto; opacity: 1; transition: none; } }
