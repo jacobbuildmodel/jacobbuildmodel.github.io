@@ -13,14 +13,14 @@
 /* The result first (Jacob's mock-up, 28 December 2026): the number, the number against his line, the verdict; the sealed text behind a tap. */
 .sealed-result { max-width: 480px; margin: var(--s5) 0; font-family: var(--font-sans); color: var(--ink); }
 .post-content .sealed-result p { margin: 0; font-family: var(--font-sans); }
-.post-content .sealed-result .sealed-result-no { font-size: 3.5rem; font-weight: 600; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums lining-nums; }
-.post-content .sealed-result .sealed-result-what { margin-top: var(--s2); font-size: 1rem; line-height: 1.45; color: var(--ink-2); }
+.post-content .sealed-result .sealed-result-no { font-size: 2.75rem; font-weight: 600; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums lining-nums; }
+.post-content .sealed-result .sealed-result-what { margin-top: var(--s2); font-size: var(--fs-body); line-height: 1.45; color: var(--ink-2); }
 .sealed-gauge { position: relative; height: 64px; margin: var(--s4) 0 var(--s3); font-size: var(--fs-meta); line-height: 1.2; }
 .sealed-gauge::after { content: ""; position: absolute; top: 40px; left: 0; right: 0; border-top: 1px solid var(--ink-3); }
 .sealed-gauge-bar { position: absolute; top: 24px; left: 0; width: var(--at); height: 16px; background: var(--topic, var(--accent)); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .sealed-gauge-line { position: absolute; top: 0; right: calc(100% - var(--line)); height: 48px; padding-right: var(--s2); border-right: 2px solid var(--ink); font-weight: 600; white-space: nowrap; }
 .sealed-gauge-zero { position: absolute; top: 45px; left: 0; color: var(--ink-3); }
-.post-content .sealed-result .sealed-result-verdict { font-size: 1.1875rem; font-weight: 600; line-height: 1.35; }
+.post-content .sealed-result .sealed-result-verdict { font-size: var(--fs-lead); font-weight: 600; line-height: 1.35; }
 .sealed-full { margin-top: var(--s3); }
 .sealed-full summary { display: flex; align-items: center; width: max-content; max-width: 100%; min-height: 44px; font-size: 1rem; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .sealed-full .sealed-words { margin: var(--s2) 0 0; }
