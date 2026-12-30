@@ -138,7 +138,7 @@ A prediction that carries a confidence can be shown to be overconfident, not onl
 {{< aside title="How each confidence is set and scored" >}}
 So, from the COE or ERP piece (sealed 26 September 2026) on, every scored
 prediction carries a number, set before the seal. I decide those
-numbers. AI gives me context and analysis; I review it, direct it and confirm the final number.
+numbers. AI gives me context and information; I review it, direct it and confirm the final number.
 On [CDC vouchers](/economics/2026-12-12/), AI suggested the four numbers, and I adopted
 them before the data was opened; the page did not say so at the time. The researcher may propose a number with a reason, and it is printed
 beside mine, so anyone can see where the two numbers differed. The checker may raise
