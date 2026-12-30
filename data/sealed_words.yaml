@@ -8,8 +8,11 @@
 #   wording   the sealed file. A blank in it is written [W] or [rose|fell].
 #   filled    for a form with blanks: the file the sealed code printed
 #   md5       of the text with runs of white space made one space
+#   value, line, scale, what, verdict, means: only for a result shown as a number against
+#             its line. These are the page's words, not sealed ones. `value` must be a number
+#             the sealed code filled in, and `line` must be in the sealed text.
 #
-# An entry is never changed after its page is published. New words get a new entry.
+# The sealed part of an entry is never changed after its page is published. New words get a new entry.
 
 cdc-result:
   sealed: "4 December 2026"
@@ -17,6 +20,12 @@ cdc-result:
   wording: "coe-analysis/8e9d09f6fa3841a438256cd19d97845ffd2cfde1/cdc/THESIS.md"
   filled: "coe-analysis/7a7bd9ea75ecf510960fda27c413d767ef318ce0/cdc/out/headline.txt"
   md5: "bd8e72f657a75fe9a47afdd313ef789b"
+  value: "0.24"
+  line: "0.5"
+  scale: "0.6"
+  what: "percentage points: how much more than usual hawker prices rose against restaurant prices, on average, at five CDC voucher launches"
+  verdict: "Under the line, so the bet held."
+  means: "On a S$5 plate, that is a little over one cent. A gap this large turns up about 1 time in 12 in the years before the scheme."
 
 cdc-weak-evidence:
   sealed: "4 December 2026"

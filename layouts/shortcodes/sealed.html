@@ -4,9 +4,14 @@
 
    A sealed result sentence is a form: its wording was fixed with blanks in it,
    and the sealed code filled the blanks. The words the code filled in are written
-   [[0.26]] in the Markdown. The paragraph prints plain; a reader who asks taps
-   once and those words are tinted. (They were bold and underlined at first: 13
-   marks in one paragraph read as 13 links.)
+   [[0.26]] in the Markdown and tinted on the page.
+
+   With `value` in its entry (Jacob's mock-up, 28 December; his ruling, 30 December
+   2026) the result comes first: the number, the number against the line he fixed,
+   the verdict; the full sealed text stands behind a tap and prints open. The
+   panel's own words are not sealed words, and it does not say they are. The
+   number must be one the code filled in and the line must be in the sealed text,
+   or the build stops.
 
    The build stops if the text differs from its md5 in data/sealed_words.yaml.
    scripts/check_sealed_words.py checks that entry against the sealed file on
@@ -23,10 +28,26 @@
   {{- errorf "sealed.html: the sealed words %q in %s have changed (md5 %s, sealed %s). Sealed text is never edited: put the original words back." $id .Page.File.Path (md5 $text) $e.md5 }}
 {{- end }}
 {{- $blanks := in $raw "[[" }}
+{{- $words := replaceRE `\[\[(.+?)\]\]` "<u>$1</u>" (.Page.RenderString $raw) | safeHTML }}
+{{- with $e.value }}
+{{- if not (in $raw (printf "[[%s]]" .)) }}{{ errorf "sealed.html: %q shows %s, which the sealed code did not fill in" $id . }}{{ end }}
+{{- if not (in $text (printf "%s-point" $e.line)) }}{{ errorf "sealed.html: %q draws a line at %s, which is not in the sealed text" $id $e.line }}{{ end }}
+{{- $at := printf "%.2f%%" (mul 100 (div (float .) (float $e.scale))) }}{{ $line := printf "%.2f%%" (mul 100 (div (float $e.line) (float $e.scale))) }}
+<div class="sealed-result">
+<p class="sealed-result-no">+{{ . }}</p>
+<p class="sealed-result-what">{{ $e.what }}</p>
+<div class="sealed-gauge" style="{{ printf "--at:%s;--line:%s" $at $line | safeCSS }}"><span class="sealed-gauge-line">My line: {{ $e.line }}</span><span class="sealed-gauge-bar" aria-hidden="true"></span><span class="sealed-gauge-zero" aria-hidden="true">0</span></div>
+<p class="sealed-result-verdict">{{ $e.verdict }}</p>
+<p class="sealed-result-what">{{ $e.means }}</p>
+<details class="sealed-full"><summary>Read the wording sealed on {{ $e.sealed }}</summary>
 <div class="sealed-words" role="group" aria-label="Sealed on {{ $e.sealed }}">
-<p class="sealed-words-label">{{ if $blanks }}<a href="{{ $e.url }}">Wording sealed on {{ $e.sealed }}</a>, before the data was opened. The data then filled its blanks.{{ else }}<a href="{{ $e.url }}">Sealed on {{ $e.sealed }}</a>, before the data was opened, and printed here word for word.{{ end }}</p>
-<p>{{ replaceRE `\[\[(.+?)\]\]` "<u>$1</u>" (.Page.RenderString $raw) | safeHTML }}</p>
-{{- if $blanks }}
-<details class="sealed-words-blanks"><summary>Which words came from the data?</summary><p>The tinted ones. The sealed code filled them in after the data was opened; every other word was fixed before.</p></details>
-{{- end }}
+<p>{{ $words }}</p>
+<p class="sealed-words-label">The data filled in the tinted words. Every other word was fixed before it was opened: <a href="{{ $e.url }}">the sealed file</a>.</p>
+</div></details>
 </div>
+{{- else }}
+<div class="sealed-words" role="group" aria-label="Sealed on {{ $e.sealed }}">
+<p class="sealed-words-label">{{ if $blanks }}<a href="{{ $e.url }}">Wording sealed on {{ $e.sealed }}</a>, before the data was opened. The data then filled in the tinted words.{{ else }}<a href="{{ $e.url }}">Sealed on {{ $e.sealed }}</a>, before the data was opened, and printed here word for word.{{ end }}</p>
+<p>{{ $words }}</p>
+</div>
+{{- end }}
