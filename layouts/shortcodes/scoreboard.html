@@ -1,14 +1,22 @@
 {{- /* layouts/shortcodes/scoreboard.html
    The record as a scoreboard (start-here PR, Jacob, 26 November 2026): one
-   row per sealed prediction, oldest seal first, with its project, the date
-   it was sealed, its confidence and its result, then a calibration line.
+   row per sealed prediction, oldest seal first, with what was predicted, its
+   project, the date it was sealed, its confidence and its result, then a
+   calibration line.
 
    Nothing is typed. Every row is read at build time from the rendered
    record (content/scorecard.md): each project's section gives the link, the
    "Sealed ..." date and the bullets; a bullet's first bold word is its
    result and "Confidence N%" in its text is its confidence, printed exactly
    as the record prints it. The project's short name is the one in the
-   record's count table. The calibration line is computed from
+   record's count table. What was predicted (Jacob, 30 December 2026: "Show in
+   every row what I predicted") is the bullet's own words, from after the bold
+   result up to "Confidence N%" or "Result:", whichever comes first. A void
+   bullet may have neither, because nothing was scored; its prediction then ends
+   at its first colon, where the reason starts. The build stops if a bullet
+   yields no prediction, holds more than one "Result:", or repeats another
+   bullet's prediction, so each row is exactly one entry of the record.
+   The calibration line is computed from
    data/calibration.yaml, which tools/build_calibration.py writes from the
    same record.
 
@@ -34,6 +42,7 @@
   {{- end }}
 {{- end }}
 {{- $rows := slice }}
+{{- $seen := dict }}
 {{- range $parts }}
   {{- $bullets := findRESubmatch `(?s)<li>\s*<strong>(Held|Failed|Neither|Void)[^<]*</strong>(.*?)</li>` . }}
   {{- if $bullets }}
@@ -50,7 +59,18 @@
     {{- range $j, $b := $bullets }}
       {{- $conf := "" }}
       {{- with findRESubmatch `Confidence\s+(\d+)%` (index $b 2) 1 }}{{ $conf = index (index . 0) 1 }}{{ end }}
-      {{- $rows = $rows | append (dict "key" (printf "%s-%02d" $iso $j) "date" (printf "%d %s %s" $day (substr (index $d 2) 0 3) (index $d 3)) "href" $href "name" $name "result" (index $b 1) "conf" $conf) }}
+      {{- /* What was predicted: the record's own words, cut out and never retyped. */}}
+      {{- $said := "" }}
+      {{- with findRESubmatch `(?s)^\s*(.*?)\s*(?:Confidence\s+\d+%|Result:)` (index $b 2) 1 }}
+        {{- $said = index (index . 0) 1 }}
+      {{- else }}
+        {{- if eq (index $b 1) "Void" }}{{ with findRESubmatch `(?s)^\s*(.*?)\s*:\s` (index $b 2) 1 }}{{ $said = index (index . 0) 1 }}{{ end }}{{ end }}
+      {{- end }}
+      {{- if or (not $said) (strings.Contains $said "<") }}{{ errorf "scoreboard shortcode: cannot read what was predicted in bullet %d of the record's section for %s: it needs plain words after the bold result, then \"Confidence N%%\" or \"Result:\" (or, for a void one, a colon)" (add $j 1) $href }}{{ end }}
+      {{- if gt (len (findRE `Result:` (index $b 2))) 1 }}{{ errorf "scoreboard shortcode: bullet %d of the record's section for %s holds more than one \"Result:\", so it is not one prediction" (add $j 1) $href }}{{ end }}
+      {{- if isset $seen $said }}{{ errorf "scoreboard shortcode: two bullets of the record make the same prediction, %q (%s)" $said $href }}{{ end }}
+      {{- $seen = merge $seen (dict $said true) }}
+      {{- $rows = $rows | append (dict "said" $said "key" (printf "%s-%02d" $iso $j) "date" (printf "%d %s %s" $day (substr (index $d 2) 0 3) (index $d 3)) "href" $href "name" $name "result" (index $b 1) "conf" $conf) }}
     {{- end }}
   {{- end }}
 {{- end }}
@@ -97,10 +117,17 @@
 <div class="scoreboard-wrap">
 <table class="scoreboard">
   <caption>Oldest seal first.</caption>
-  <thead><tr><th scope="col" class="sb-n">#</th><th scope="col">Project</th><th scope="col">Sealed</th><th scope="col" class="sb-num">Confidence</th><th scope="col">Result</th></tr></thead>
+  {{- /* Two lines a prediction: what was predicted across the full width, then its
+         facts. The same markup fits a phone and a desktop, so nothing is hidden or
+         scrolled sideways. The one inline style takes off the line between the two. */}}
+  <thead>
+    <tr><th scope="col" class="sb-n" rowspan="2">#</th><th scope="colgroup" colspan="4" style="border-bottom: 0">What I predicted</th></tr>
+    <tr><th scope="col">Project</th><th scope="col">Sealed</th><th scope="col" class="sb-num">Confidence</th><th scope="col">Result</th></tr>
+  </thead>
   <tbody>
   {{- range $i, $r := sort $rows "key" }}
-    <tr class="is-{{ lower $r.result }}"><td class="sb-n">{{ add $i 1 }}</td><td><a href="{{ $r.href }}">{{ $r.name }}</a></td><td class="sb-date">{{ $r.date }}</td><td class="sb-num">{{ with $r.conf }}{{ . }}%{{ else }}–{{ end }}</td><td class="sb-res">{{ index $labels $r.result }}</td></tr>
+    <tr class="is-{{ lower $r.result }}"><td class="sb-n" rowspan="2">{{ add $i 1 }}</td><td class="sb-said" colspan="4" style="border-bottom: 0">{{ $r.said | safeHTML }}</td></tr>
+    <tr class="is-{{ lower $r.result }}"><td><a href="{{ $r.href }}">{{ $r.name }}</a></td><td class="sb-date">{{ $r.date }}</td><td class="sb-num">{{ with $r.conf }}{{ . }}%{{ else }}–{{ end }}</td><td class="sb-res">{{ index $labels $r.result }}</td></tr>
   {{- end }}
   </tbody>
 </table>
