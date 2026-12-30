@@ -9,8 +9,8 @@ showToc: false
 *Update, 12 December 2026.* Two more confidences have been scored since this note was written, both
 from the [CDC vouchers piece](/economics/2026-12-12/), and both held. AI suggested those two numbers, and I adopted
 them before the data was opened. The count is now 10 of 15
-held against 7.59 expected, with a Brier score of 0.174. The note below is as written on 26
-November 2026, about the first thirteen.
+held against 7.59 expected, with a Brier score of 0.174. The note below was written on 26
+November 2026, about the first thirteen; one phrase in it was changed on 30 December 2026.
 
 Since the COE or ERP piece, sealed on 26 September 2026, every prediction I score carries a
 confidence: a number written down before the data is opened, saying how likely I think it is
