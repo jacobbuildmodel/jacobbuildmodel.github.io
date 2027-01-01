@@ -10,7 +10,7 @@
    from content/scorecard.md's front matter (brier, brierN). The build stops
    if the rows do not reproduce them: the row count must equal brierN and the
    Brier score computed here (held = 1, anything else = 0, as the record
-   scores it) must round to brier. A confidence is Jacob's alone; nothing
+   scores it) must round to brier. A confidence is Jacob's decision; nothing
    here sets or changes one.
 
    Dots at the same confidence stack upwards. Usage: {{< calibration >}}. */ -}}
@@ -31,6 +31,14 @@
 {{- /* Geometry, in viewBox units: the axis runs from x0 to x1 at y = base. */}}
 {{- $x0 := 16.0 }}{{ $x1 := 344.0 }}{{ $base := 74.0 }}{{ $r := 4.0 }}
 {{- $seen := dict }}
+{{- /* On a phone the strip is about as wide as its 360-unit viewBox, so its 10-unit labels were
+   10px or less (9.3px on the record page). 12 units below 481px and 14 below 380px keep them at
+   11px or more down to a 358px screen; wider screens are unchanged. The rule travels with the
+   strip so it is sent only where the strip is (28 December 2026). */}}
+<style>
+@media (max-width: 480px) { .calibration-tick, .calibration-label { font-size: 12px; } }
+@media (max-width: 379px) { .calibration-tick, .calibration-label { font-size: 14px; } }
+</style>
 <figure class="calibration">
 <svg class="calibration-svg" viewBox="0 0 360 112" role="img" aria-labelledby="calibration-title calibration-desc">
   <title id="calibration-title">{{ $n }} sealed predictions by the confidence written before the data was opened</title>
@@ -67,6 +75,6 @@
   <span class="calibration-stat"><span class="calibration-stat-n">{{ $s.Param "brier" }}</span> Brier score</span>
   <span class="calibration-stat"><span class="calibration-stat-n">N = {{ $n }}</span> scored predictions</span>
   <span class="calibration-stat"><span class="calibration-stat-n">{{ $held }}</span> held, against {{ printf "%.2f" $exp }} expected</span>
-  <span class="calibration-note">Each dot is one sealed prediction, placed at the confidence I wrote down before its data was opened. {{ $n }} predictions are too few for a calibration curve, so none is drawn.{{ if lt $held (sub $n (len (where $rows "result" "failed"))) }} A result in between counts as not held in the Brier score.{{ end }}</span>
+  <span class="calibration-note">Each dot is one sealed prediction, placed at the confidence sealed before its data was opened. {{ $n }} predictions are too few for a calibration curve, so none is drawn.{{ if lt $held (sub $n (len (where $rows "result" "failed"))) }} A result in between counts as not held in the Brier score.{{ end }}</span>
 </figcaption>
 </figure>

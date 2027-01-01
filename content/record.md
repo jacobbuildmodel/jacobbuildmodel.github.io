@@ -10,6 +10,8 @@ hidemeta: true
 
 {{< scoreboard part="by-project" >}}
 
+{{< scoreboard part="limits" >}}
+
 Before any data is opened, each piece except
 [the first four on COEs](/process/#before-the-rule-existed) writes its predictions into a file
 called `THESIS.md` and seals it in a dated commit (for the first two sealed pieces, the file's own dated header).

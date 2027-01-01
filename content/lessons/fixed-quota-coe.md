@@ -64,3 +64,5 @@ The remainder needs a test of its own, sealed before the data is opened. Credit 
 place to start, because its changes are dated: the Monetary Authority of Singapore (MAS) capped car loans in 2013 and eased the caps in
 2016. Next, I would test whether the Category A premium moved after each of those dates by more
 than its quota alone implies, with the prediction and my confidence in it sealed first.
+
+*AI drafted this note under my direction; I approved it.*

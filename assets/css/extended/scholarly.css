@@ -22,7 +22,7 @@
   padding-top: var(--s3);
   border-top: var(--rule);
   font-family: var(--font-sans);
-  font-size: 0.88rem;
+  font-size: var(--fs-meta);
   line-height: 1.55;
   color: var(--ink-2);
 }
@@ -31,7 +31,7 @@
 .cite-box h2 {
   margin: 0 0 var(--s2);
   font-family: var(--font-sans);
-  font-size: 0.88rem;
+  font-size: var(--fs-meta);
   font-weight: 600;
   line-height: 1.4;
   color: var(--ink);
@@ -70,7 +70,7 @@
 .calibration-dot.is-held { fill: var(--ink); }
 .calibration-dot.is-open { fill: none; }
 path.calibration-dot { stroke: none; }
-.calibration-caption { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) var(--s3); margin-top: var(--s2); font-family: var(--font-sans); font-size: 0.82rem; line-height: 1.4; color: var(--ink-2); }
+.calibration-caption { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) var(--s3); margin-top: var(--s2); font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.4; color: var(--ink-2); }
 .calibration-stat-n { display: block; font-family: var(--font-serif); font-size: 1.35rem; line-height: 1.15; font-weight: 600; color: var(--ink); font-variant-numeric: lining-nums tabular-nums; }
 .calibration-note { grid-column: 1 / -1; color: var(--ink-3); }
 
@@ -78,7 +78,7 @@ path.calibration-dot { stroke: none; }
 /* 10 x 16px beside 14px text: the glyph's own grid, so its lines fall on whole pixels. */
 .pillar { display: inline-block; width: 0.714em; height: 1.143em; margin-right: 0.3em; vertical-align: -0.2em; color: inherit; overflow: visible; }
 .pillar-count { white-space: nowrap; }
-.pillar-legend { margin: var(--s2) 0 var(--s3); font-family: var(--font-sans); font-size: 0.82rem; line-height: 1.6; color: var(--ink-2); }
+.pillar-legend { margin: var(--s2) 0 var(--s3); font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.6; color: var(--ink-2); }
 .pillar-legend-label { margin-right: 0.4em; color: var(--ink-3); }
 .pillar-legend .pillar-count { margin-right: 0.9em; }
 .record-project li > .pillar, .method-body li > .pillar { margin-right: 0.4em; }

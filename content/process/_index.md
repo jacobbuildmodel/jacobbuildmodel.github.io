@@ -102,7 +102,7 @@ review pieces.
 | Step | Who |
 |---|---|
 | Picks the question | Jacob |
-| Decides the prediction and sets its confidence | Jacob |
+| Decides the prediction and its confidence | Jacob |
 | Approves the seal before the data is opened | Jacob |
 | Research, code, first drafts and the seal commit | Claude (an AI model by Anthropic), under rules Jacob sets |
 | Recomputes every number from a fresh copy | a separate AI checker |
@@ -137,8 +137,10 @@ A prediction that carries a confidence can be shown to be overconfident, not onl
 
 {{< aside title="How each confidence is set and scored" >}}
 So, from the COE or ERP piece (sealed 26 September 2026) on, every scored
-prediction carries a number, set before the seal. I set those numbers
-alone. The researcher may propose a number with a reason, and it is printed
+prediction carries a number, set before the seal. I decide those
+numbers. AI gives me context and information; I review it, direct it and confirm the final number.
+On [CDC vouchers](/economics/2026-12-12/), AI suggested the four numbers, and I adopted
+them before the data was opened; the page did not say so at the time. The researcher may propose a number with a reason, and it is printed
 beside mine, so anyone can see where the two numbers differed. The checker may raise
 considerations but never suggests a number. If a debate moves one of my numbers
 before the seal, both values are published.
@@ -168,12 +170,12 @@ the way.
 
 {{< aside title="When something is wrong, in the source or in something published" >}}
 **In the source.** Government files contain errors. Checking the COE bidding results
-against internal consistency turned up two: a motorcycle premium recorded as $20,090 when
+against internal consistency turned up two in August 2026: a motorcycle premium recorded as $20,090 when
 the correct figure was $852, and a quota recorded as 1,154 when it was 693. Both were
 values copied from the row above. Neither was corrected until it had been matched against
-an independently published figure for the same day, both corrections are stated in the
-piece that uses them, and the cleaning script asserts the original wrong value so it will
-fail loudly if the source is ever fixed.
+an independently published figure for the same day, and both corrections are stated in the
+piece that uses them. I reported them to data.gov.sg on 27 December 2026, with a third that a
+comparison with LTA's PDFs found in December. All three were corrected in its file the next day.
 
 **In something I published.** A correction note goes at the end of the piece and on the corrections page, dated, saying
 what the figure was, what the correct figure is, and how the error happened. The original
@@ -261,7 +263,9 @@ specifications reported. Running them in order reproduces the figures in the pie
 known exceptions.
 
 On [HDB affordability](/economics/2026-09-19/), the 2013 grant figures and one
-correction method, both added on 20 November 2026, are not in the directory yet. On
+correction method, both added on 20 November 2026, are not in the directory yet, and its
+results file still prints two figures from 2019 as they were before the correction of
+30 December. On
 [the wage ladders](/economics/2026-10-31/), neither are the range of 15 to 38 per cent and the
 seven other ways of measuring the third bet, both added on 27 December 2026.
 {{< /aside >}}

@@ -85,7 +85,7 @@
 .lta-road-table { font-size: 14px; }
 .lta-road-table summary { cursor: pointer; font-weight: 600; color: var(--lr-ink); min-height: 32px; }
 .lta-road-table-scroll { overflow-x: auto; }
-.post-content .lta-road-table table { margin: 8px 0 0; font-variant-numeric: tabular-nums; }
+.post-content .lta-road-table table { margin: 8px 0 0; font-size: var(--fs-meta); font-variant-numeric: tabular-nums; }
 .lta-road-marked td { color: var(--lr-accent); font-weight: 600; }
 
 /* ---- What I sent, changelog ---- */

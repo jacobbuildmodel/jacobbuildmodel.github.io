@@ -1,0 +1,36 @@
+{{- /* layouts/partials/phone_chart_labels.html
+   Chart labels on a phone (28 December 2026). Called from extend_head.html.
+
+   The charts in static/figs are drawn 480 units wide with 14-unit labels, so
+   in a 362px column a label was 10.6px, and smaller on a narrower phone
+   (tools/design_limits.py counted 508 labels under 11px). Below 406px the
+   labels are set one unit larger (11.3px at 390px). Below 380px the chart
+   also takes 12px of the page margin on each side, because two units larger
+   made labels touch in six charts (tested at 375px); together they keep a
+   label at 11px or more down to a 358px screen. The calibration strip has
+   the same rule in its own shortcode (layouts/shortcodes/calibration.html).
+
+   Only the size of the words changes. No mark, number or position does, the
+   files in static/figs are not touched, and from 406px up nothing changes at
+   all. Sizes are SVG user units of the chart's own viewBox, not screen
+   pixels. Titles (16 units and up) keep their size. overflow: visible, so
+   the tail of a "g" on a last line that now ends 1px past the drawing's
+   edge is not cut.
+
+   Why here and not in the stylesheet: the rules are sent only to the pages
+   that hold a chart. The shared stylesheet is on every page, and the
+   corrections page was 90 bytes under the 350 KB limit. !important: three
+   charts carry style="max-width:100%" in the file, which is part of the
+   recorded drawing (tools/figs_drawings.json). */ -}}
+{{- if findRE `/figs/[A-Za-z0-9_.-]+\.svg` .RawContent 1 }}
+<style>
+@media (max-width: 405px) {
+  .post-content svg.fig :is([font-size="14"], .ax, .note, .lbl-b),
+  .post-content svg.fig:not(.viz) .lbl { font-size: 15px; }
+  .post-content svg.fig { overflow: visible; }
+}
+@media (max-width: 379px) {
+  .post-content svg.fig { width: calc(100% + 24px); max-width: none !important; margin-inline: -12px; }
+}
+</style>
+{{- end }}
