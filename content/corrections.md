@@ -14,7 +14,7 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
-- **31 December 2026.** [The record](/record/) and every page that prints its count. The record now counts 38 sealed predictions, not 40: 19 held, 10 failed, 6 in between and 3 void. It said 21 held. The other three counts are the same.
+- **1 January 2027.** [The record](/record/) and every page that prints its count. The record now counts 38 sealed predictions, not 40: 19 held, 10 failed, 6 in between and 3 void. It said 21 held. The other three counts are the same.
   Two sealed predictions had each been split into two results after the answers were known, and both extra results were "held". Each now counts once, as its seal numbers it.
   [HDB affordability](/economics/2026-09-19/): the first bet counts as in between, on the sealed window from 2013. The rise from 2017 stays on the page as a detail, so that page counts 8 predictions, not 9.
   [HDB loan or bank loan](/economics/2026-10-03/): Prediction 4 has one fail line, and the switch in 2021 met it, so it counts as failed. The early switch, which paid in 12 of 12 cases, stays on the page as a detail, so that page counts 7 predictions, not 8.
