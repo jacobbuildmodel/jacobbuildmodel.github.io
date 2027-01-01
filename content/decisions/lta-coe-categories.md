@@ -24,6 +24,7 @@ data_url: "https://github.com/jacobbuildmodel/coe-analysis/blob/a3ca1ed8a5bd4817
 changelog:
   - "27 Oct 2026: first version, six days before the consultation closes."
   - "3 Nov 2026: comments closed on 2 November; findings are expected in the first half of 2027."
+  - "3 Jan 2027: two sentences now say that the prediction planned for December 2026 was dropped and never sealed (see Corrections)."
 ---
 **Jacob Ong**, 22 October 2026. The question and choices here are mine; the text was drafted by AI under my direction; a separate AI checker recomputed every number.
 
