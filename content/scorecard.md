@@ -53,7 +53,8 @@ Four sealed predictions are not in the count yet: the three on million-dollar fl
 scored, and the fourth CDC vouchers bet, scored on 23 March 2027.
 
 **Calibration.** From the COE or ERP piece on, each scored prediction also carries
-a confidence, written before the data was opened. The first fifteen: 10 of 15 held,
+a confidence, written before the data was opened. On CDC vouchers, AI suggested the
+numbers and I adopted them before the data was opened. The first fifteen: 10 of 15 held,
 against 7.59 expected from those confidences. Brier score 0.174, where 0 is perfect
 and a flat 50 per cent on everything scores 0.25.
 

@@ -102,7 +102,7 @@ review pieces.
 | Step | Who |
 |---|---|
 | Picks the question | Jacob |
-| Decides the prediction and sets its confidence | Jacob |
+| Decides the prediction and its confidence | Jacob |
 | Approves the seal before the data is opened | Jacob |
 | Research, code, first drafts and the seal commit | Claude (an AI model by Anthropic), under rules Jacob sets |
 | Recomputes every number from a fresh copy | a separate AI checker |
@@ -137,8 +137,10 @@ A prediction that carries a confidence can be shown to be overconfident, not onl
 
 {{< aside title="How each confidence is set and scored" >}}
 So, from the COE or ERP piece (sealed 26 September 2026) on, every scored
-prediction carries a number, set before the seal. I set those numbers
-alone. The researcher may propose a number with a reason, and it is printed
+prediction carries a number, set before the seal. I decide those
+numbers. AI gives me context and information; I review it, direct it and confirm the final number.
+On [CDC vouchers](/economics/2026-12-12/), AI suggested the four numbers, and I adopted
+them before the data was opened; the page did not say so at the time. The researcher may propose a number with a reason, and it is printed
 beside mine, so anyone can see where the two numbers differed. The checker may raise
 considerations but never suggests a number. If a debate moves one of my numbers
 before the seal, both values are published.
