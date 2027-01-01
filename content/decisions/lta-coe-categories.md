@@ -15,7 +15,7 @@ reply_sent: "15 Oct 2026, 00:44"
 # Figure 1 (layouts/partials/lta_road.html), placed just before this heading
 # by layouts/decisions/_markup/render-heading.html; the body below is
 # coe-analysis lta-ab/ONEPAGER.md at a3ca1ed without its H1, byte for byte,
-# except two sentences on the dropped prediction (3 January 2027).
+# except two sentences on the dropped prediction (1 January 2027).
 figure: "lta-road"
 figure_before_heading: "What the bidding record shows"
 # The bands data under the figure. Pinned to coe-analysis PR #16's head until
@@ -24,7 +24,7 @@ data_url: "https://github.com/jacobbuildmodel/coe-analysis/blob/a3ca1ed8a5bd4817
 changelog:
   - "27 Oct 2026: first version, six days before the consultation closes."
   - "3 Nov 2026: comments closed on 2 November; findings are expected in the first half of 2027."
-  - "3 Jan 2027: two sentences now say that the prediction planned for December 2026 was dropped and never sealed (see Corrections)."
+  - "1 Jan 2027: two sentences now say that the prediction planned for December 2026 was dropped and never sealed (see Corrections)."
 ---
 **Jacob Ong**, 22 October 2026. The question and choices here are mine; the text was drafted by AI under my direction; a separate AI checker recomputed every number.
 
