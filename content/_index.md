@@ -21,7 +21,8 @@ From the GST project:
 
 - **Sealed first:** each prediction is written down and sealed with a date before I open the data; since
   26 September 2026, each scored one also carries my confidence.
-- **Checked separately:** a separate AI checker recomputes every scored number.
+- **Checked separately:** a separate AI checker, from the same model family, recomputes every
+  scored number. It does not certify the wording.
 - **Nothing removed:** failures stay on the record, and [corrections](/corrections/) are listed by date.
 
 AI models write the code and the first drafts. I set the rules and every confidence, and approve
