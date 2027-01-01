@@ -32,7 +32,7 @@ economics:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/main/README.md#checking-your-reproduction", label: "Checking your reproduction (README.md)" }
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/actions/workflows/research-checks.yml", label: "GitHub Actions" }
   "2026-08-29":
-    data: "LTA COE bidding results, via data.gov.sg, dataset d_69b3380ad7e51aff3a7dcc84eba52b8a. 1,965 records, January 2010 to August 2026. Retrieved 18 August 2026."
+    data: "LTA COE bidding results, via data.gov.sg, dataset d_69b3380ad7e51aff3a7dcc84eba52b8a. 1,965 records, January 2010 to August 2026. Retrieved 18 August 2026. For the update: 2,010 records to December 2026, retrieved 1 January 2027."
     method: "The test is to split the month's drift into two fortnights: the one inside the month, and the one that crosses into the next month."
     sealed: { text: "Written before this site sealed predictions in advance." }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis", label: "coe-analysis" }
