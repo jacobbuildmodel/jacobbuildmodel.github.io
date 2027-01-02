@@ -22,11 +22,13 @@
 
    The build stops if the rows do not reproduce the record's front matter
    (sealed, held, failed, neither, void, brierN), or if the confidences read
-   here differ from data/calibration.yaml's. A confidence is Jacob's alone;
+   here differ from data/calibration.yaml's. A confidence is Jacob's decision;
    nothing here sets, changes or rounds one.
    Since the site-wide redesign (December 2026), {{< scoreboard part="by-project" >}}
    prints only a table of the same rows counted per project, for the top of
    the record; the plain call prints the rest, as before.
+   {{< scoreboard part="limits" >}} (30 December 2026, Jacob's wording) prints two limits of the count under it. The
+   numbers in them are counted from the same rows, so they move when the count does.
    Usage: {{< scoreboard >}} */ -}}
 {{- $s := site.GetPage "/scorecard" }}
 {{- if not $s }}{{ errorf "scoreboard shortcode: no /scorecard page" }}{{ end }}
@@ -113,6 +115,14 @@
   </tbody>
 </table>
 </div>
+{{- else if eq $part "limits" }}
+{{- /* The first two sealed pieces, GST and HDB affordability, carry the date in the file's own header; from the HDB loan
+       piece (17 September 2026) on, the seal is a commit GitHub dates. */}}
+{{- $early := len (where $rows "key" "lt" "2026-09-17") }}
+{{- $hrefs := slice }}{{ range $rows }}{{ $hrefs = $hrefs | append .href }}{{ end }}{{ $k := len (uniq $hrefs) }}
+{{- $words := slice "" "one" "two" "three" "four" "five" "six" "seven" "eight" "nine" "ten" "eleven" "twelve" }}
+<p>GitHub's own time stamps cover {{ sub (len $rows) $early }} of these {{ len $rows }} predictions. The first {{ $early }}, on GST and HDB affordability, rest on the date written in the file.</p>
+<p>These {{ len $rows }} come from {{ if lt $k (len $words) }}{{ index $words $k }}{{ else }}{{ $k }}{{ end }} projects, and predictions within a project share data, so they are not {{ len $rows }} separate tests.</p>
 {{- else }}
 <div class="scoreboard-wrap">
 <table class="scoreboard">

@@ -3,9 +3,16 @@ title: "Million-dollar flats came with $100,000 COEs. Coincidence?"
 date: 2026-10-12
 draft: false
 answerDue: "31 January 2027"
+answered: "/economics/2027-01-02/"
 # The test has been run; the banner (page_banner.html) says so. Front matter, so the seal is untouched.
 testRun: true
 showToc: false
+# Folded into its results note (2 January 2027): this page is no longer built on its own.
+# Its address redirects to /economics/2027-01-02/, whose method block prints the body below
+# word for word. The body is unchanged and stays under its checksum.
+build:
+  render: never
+  list: never
 summary: "Three predictions, each with a confidence, sealed before the HDB resale price data was opened. The answer is due by 31 January 2027."
 repo: "https://github.com/jacobbuildmodel/hdb-affordability/tree/7ee9b9169c36399a80400b0e2e9ef9bd6b5000af/cargradient"
 ---

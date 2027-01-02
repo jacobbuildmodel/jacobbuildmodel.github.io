@@ -14,7 +14,8 @@ status: "Closed"
 reply_sent: "15 Oct 2026, 00:44"
 # Figure 1 (layouts/partials/lta_road.html), placed just before this heading
 # by layouts/decisions/_markup/render-heading.html; the body below is
-# coe-analysis lta-ab/ONEPAGER.md at a3ca1ed without its H1, byte for byte.
+# coe-analysis lta-ab/ONEPAGER.md at a3ca1ed without its H1, byte for byte,
+# except two sentences on the dropped prediction (1 January 2027).
 figure: "lta-road"
 figure_before_heading: "What the bidding record shows"
 # The bands data under the figure. Pinned to coe-analysis PR #16's head until
@@ -23,6 +24,7 @@ data_url: "https://github.com/jacobbuildmodel/coe-analysis/blob/a3ca1ed8a5bd4817
 changelog:
   - "27 Oct 2026: first version, six days before the consultation closes."
   - "3 Nov 2026: comments closed on 2 November; findings are expected in the first half of 2027."
+  - "1 Jan 2027: two sentences now say that the prediction planned for December 2026 was dropped and never sealed (see Corrections)."
 ---
 **Jacob Ong**, 22 October 2026. The question and choices here are mine; the text was drafted by AI under my direction; a separate AI checker recomputed every number.
 
@@ -67,7 +69,7 @@ Category A cleared above B in 21 of 397 exercises from January 2010 to October 2
 
 **(a) Balance.** Of the 2025 registrations behind LTA's tables, about 50 per cent sit in surcharge bands and 35 per cent in rebate bands, so at that mix surcharges exceed rebates by $2,250 a car on average under both options. A starting point, not a forecast: once set, a model's band follows its value, and a rebate makes cars in rebate bands cheaper, so buyers can shift towards them, shrinking the net, possibly reversing it. Bands are set by OMV percentile and reviewed annually (para 2.15), method not stated; if cut-offs are re-set by percentile at each review, surcharges again exceed rebates. A centred design starts neutral; a yearly published balance shows where it stands.
 
-A merged premium clears where one quota meets all bids, so it need not equal the A and B average. A Straits Times illustration (Instagram, 18 October 2026) takes the merged price as the average of the A and B premiums. This page gives no direction for it; a sealed prediction follows in December.
+A merged premium clears where one quota meets all bids, so it need not equal the A and B average. A Straits Times illustration (Instagram, 18 October 2026) takes the merged price as the average of the A and B premiums. This page gives no direction for it. A sealed prediction was planned for December 2026; it was dropped and never sealed.
 
 **(b) Category E.** Category E certificates register any car (para 2.21). Since May 2022 Category E cleared at or above both A and B in 74 of 107 exercises, and across all 107 a median $888 above B: far below a $15,000 surcharge. The paper does not say whether the feebate applies to such cars. Unless the feebate follows the car, Category E could become the cheaper route for the most expensive cars.
 
@@ -79,7 +81,7 @@ I sent my own views through LTA's form on 15 October 2026 at 00:44 SGT, in a per
 
 ## What this site will check
 
-As LTA publishes them, the measures the reply asked for: the yearly balance of rebates and surcharges; registrations either side of each cut-off; cars in each band on Category E certificates; private-hire and leasing shares by band; an evaluation after two years. In December the site seals its prediction for the merged premium.
+As LTA publishes them, the measures the reply asked for: the yearly balance of rebates and surcharges; registrations either side of each cut-off; cars in each band on Category E certificates; private-hire and leasing shares by band; an evaluation after two years. The prediction for the merged premium, planned for December 2026, was dropped and never sealed.
 
 ## LTA's feedback form
 

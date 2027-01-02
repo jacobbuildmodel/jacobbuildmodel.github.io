@@ -1,5 +1,5 @@
 ---
-title: "40 sealed predictions: 21 held, 10 failed, 6 in between, 3 void"
+title: "41 sealed predictions: 20 held, 11 failed, 6 in between, 4 void"
 question: "How often has this site been wrong?"
 date: 2026-10-03
 draft: false
@@ -9,13 +9,13 @@ summary: "Every answered prediction this site wrote down and sealed before openi
 # Read by the home page band (layouts/partials/track_record.html). Keep these
 # equal to the counts this page states. brier and brierN stay empty until the
 # page states a Brier score; the band then adds its calibration line.
-sealed: 40
-held: 21
-failed: 10
+sealed: 41
+held: 20
+failed: 11
 neither: 6
-void: 3
-brier: 0.174
-brierN: 15
+void: 4
+brier: 0.168
+brierN: 17
 # SMU week, PR A (November 2026): this file is no longer a page of its own.
 # Its body is printed, unchanged, inside "How I work" (/process/) by
 # layouts/shortcodes/record.html, and /scorecard/ is an alias of that page
@@ -29,14 +29,15 @@ build:
 
 | Piece | Held | Failed | Neither | Void |
 |---|---|---|---|---|
+| [Million-dollar flats](/economics/2027-01-02/) | 1 | 1 | 0 | 1 |
 | [CDC vouchers](/economics/2026-12-12/) | 2 | 0 | 0 | 1 |
 | [The Singapore dollar](/economics/2026-11-14/) | 4 | 1 | 0 | 0 |
 | [Minimum wage or PWM](/economics/2026-10-31/) | 3 | 1 | 0 | 1 |
 | [COE or ERP](/economics/2026-10-17/) | 1 | 2 | 1 | 0 |
-| [HDB loan vs bank loan](/economics/2026-10-03/) | 5 | 3 | 0 | 0 |
-| [HDB affordability](/economics/2026-09-19/) | 5 | 0 | 4 | 0 |
+| [HDB loan vs bank loan](/economics/2026-10-03/) | 4 | 3 | 0 | 0 |
+| [HDB affordability](/economics/2026-09-19/) | 4 | 0 | 4 | 0 |
 | [GST rises](/economics/2026-09-08/) | 1 | 3 | 1 | 1 |
-| **Total** | **21** | **10** | **6** | **3** |
+| **Total** | **20** | **11** | **6** | **4** |
 
 **Held** means the sealed prediction survived. **Failed** means it did not, and the
 article says so. **Neither** means the result landed between the pass and fail lines
@@ -45,17 +46,36 @@ either side.
 **Void** means the test could not be scored as sealed, for example because the data series
 broke. A void is not a miss: it is a missing observation, and it counts neither for nor against
 the record.
+Each prediction counts once, as its seal numbers it. Two extra results, on the HDB pieces, are
+kept below as details of the prediction they belong to.
 Each piece is scored again against newer data about twelve months after it is published.
 
-Four sealed predictions are not in the count yet: the three on million-dollar flats, not yet
-scored, and the fourth CDC vouchers bet, scored on 23 March 2027.
+One sealed prediction is not in the count yet: the fourth CDC vouchers bet, scored on 23 March 2027.
 
 **Calibration.** From the COE or ERP piece on, each scored prediction also carries
-a confidence, written before the data was opened. The first fifteen: 10 of 15 held,
-against 7.59 expected from those confidences. Brier score 0.174, where 0 is perfect
+a confidence, written before the data was opened. On CDC vouchers, AI suggested the
+numbers and I adopted them before the data was opened. The first seventeen: 11 of 17 held,
+against 8.69 expected from those confidences. Brier score 0.168, where 0 is perfect
 and a flat 50 per cent on everything scores 0.25.
 
 {{< calibration >}}
+
+## Million-dollar flats came with $100,000 COEs. Coincidence?
+
+[COE prices and HDB flats near town since 2016: the main test found no link](/economics/2027-01-02/).
+Sealed 12 October 2026. Revisit 2 January 2028.
+
+- **Failed.** From 2016 to 2026, when COEs cost more, HDB flats near Raffles
+  Place would gain relative to flats further out. Confidence 40%. Result:
+  7.626e-05 dollars per square metre, per km, per dollar of COE premium (95 per
+  cent interval -1.519e-04 to 3.044e-04); a held bet needed an interval wholly
+  below zero.
+- **Held.** The same, from 2002 to 2015. Confidence 70%. Result: -9.663e-04
+  (-1.370e-03 to -5.624e-04).
+- **Void.** After growth in the car quota was cut to zero in February 2018, the
+  link would weaken: not scored, as sealed, because there was no link before
+  2018 to weaken (1.181e-03, 9.486e-04 to 1.414e-03, the opposite sign). I gave
+  it 15 per cent; a bet that is not scored is left out of the Brier score.
 
 ## CDC vouchers and hawker food prices: did prices step up at the launches?
 
@@ -175,9 +195,9 @@ Sealed 17 September 2026. Revisit 3 October 2027.
 - **Failed.** Refinancing whenever it paid would matter most for 2010-2015 starts
   and hardly at all for 2022-2025. Result: the reverse, 0.30 against 1.26 points.
 - **Failed.** Switching from HDB to a bank in 2021 would leave every borrower worse
-  off. Result: 31 of 66 cases worse, 35 not.
-- **Held.** Switching early, in 2012 or 2015, would pay for 2010-2011 starts at
-  margins up to 0.75. Result: 12 of 12 did.
+  off, and switching early, in 2012 or 2015, would pay for 2010-2011 starts at margins
+  up to 0.75. Result: in 2021, 31 of 66 cases
+  worse, 35 not. The seal fails it if either half fails. *Detail, not counted:* the early switch paid in 12 of 12 cases.
 - **Held.** The finance-company housing rate stayed above 2.6 per cent in every
   published month. Result: 150 of 150 months.
 
@@ -188,7 +208,7 @@ Sealed 11 September 2026. Revisit 19 September 2027.
 
 - **Neither.** From 2013, years of income for a four-room flat would rise by more
   than 0.5. Result: it fell 0.39, outside both the pass and the fail line.
-- **Held.** From 2017, the same rise of more than 0.5. Result: up 0.76.
+  *Detail, not counted:* from 2017, a comparison the seal also promised, it rose 0.76.
 - **Held.** The HDB concessionary rate would move 0.1 points or less. Result: no
   move, a decade apart.
 - **Held.** Grants would cover more than 40 per cent of the price rise for a
