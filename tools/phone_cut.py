@@ -140,7 +140,7 @@ WORDS = {
     "decomposition.svg": (("what the extra certificates predict", "What the extra certificates predict"), ("what happened", "What happened"), ("+0%", "0%")),
     "gap_distribution.svg": (("mean +0.61%", "Mean +0.61%"), ("one standard deviation, 7.2% either side", "One standard deviation, 7.2% either side"), ("+0%", "0%")),
     "sgd_chart4_rolling.svg": (("no rise,", "No rise,"),),
-    "winrate.svg": (("every year sits inside this band", "Every year sits inside this band"),),
+    "winrate.svg": (("every year sits inside this band", "Yearly averages sit inside this band"),),
     "fig2-water-supply.svg": (("what the tax alone should add, 0.93%", "What the tax alone should add, 0.93%"), ("water supply price, change into each January", "Water supply price, change into each January")),
     "fig1-signal-vs-noise.svg": (("the whole 2023 tax rise, 0.93%", "The whole 2023 tax rise, 0.93%"), ("each dot is one January, All Items index, 2010 to 2026", "Each dot is one January, All Items index, 2010 to 2026"),
                                  ("month-on-month change into January", "Month-on-month change into January"), ("+0.0%", "0.0%")),
