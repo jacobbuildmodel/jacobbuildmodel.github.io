@@ -1,7 +1,7 @@
 ---
 # The home page's words. Home and Start here became one page on Jacob's choice W3 (27 December 2026);
 # the old address /start/ leads here. The heading, the record line, the pillars, the buttons, the three projects
-# and "What I do" come from layouts/partials/welcome_home.html; it prints `intro` under the heading, and the two
+# and "What I do" come from layouts/partials/welcome_home.html; it prints `intro` under the record, and the two
 # parts below on either side of "What I do" (the split is the what-i-do comment).
 aliases: ["/start/"]
 intro: "I'm Jacob Ong, a polytechnic graduate on the UBS SUPER Programme, applying to read Economics at university. This site is my own work, done outside that programme."
@@ -43,7 +43,6 @@ approve every page. Mistakes that reach publication are mine.
 ## Next
 
 I want to learn economics properly at university, so that I can direct this kind of research well.
-{{< welcome-why >}}
 
 Two short notes: [Skill or luck](/lessons/skill-or-luck/) and
 [How a fixed quota sets a price](/lessons/fixed-quota-coe/).

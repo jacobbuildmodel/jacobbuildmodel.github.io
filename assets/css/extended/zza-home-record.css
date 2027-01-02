@@ -1,0 +1,16 @@
+/* The record on Home as one lit panel (deck.html with labels, digits.html; Jacob's mock-up, 30 December 2026):
+   the count in lit digits, its word, then one pillar a prediction. It is the only lit panel on the page. */
+.deck.is-hero {
+  --pw: 7px; --ph: 23px; --pg: 3px; --slab: 3px;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  gap: var(--s4) var(--s3);
+  margin: var(--s4) 0;
+  padding: var(--s4);
+  color: var(--lit);
+}
+.deck.is-hero .digits svg { height: 36px; }
+.deck.is-hero .deck-label { font-size: 1rem; color: var(--on-navy); }
+@media (min-width: 1000px) {
+  .deck.is-hero { --pw: 9px; --ph: 30px; --pg: 5px; --slab: 4px; gap: var(--s5) var(--s4); margin: 0; padding: var(--s5); }
+}
+@media (max-width: 359px) { .deck.is-hero { --pg: 2px; padding: var(--s3); column-gap: var(--s2); } }

@@ -1,0 +1,47 @@
+{{- /* layouts/partials/directory.html
+   Projects on a phone (28 December 2026): a numbered directory, newest first,
+   like a block's letterboxes: fixed numbers, in order, none repeated or skipped. The number is lit like the floor sign in a lift (digits.html, 30 December). Each row gives the plain question, then the finding, then the
+   pillars and the score in words.
+     question   the page's own front matter; data/projects.yaml may give another
+                (`question`)
+     finding    the page's title; data/projects.yaml may give another (`finding`), or
+                the words at which the title's finding starts (`finding_from`)
+     number     data/projects.yaml `number`: the order in which results came out, never
+                a rank. It stays with a project for good, so a new project
+                takes the next number and moves no other.
+   The build stops if a number is missing, repeated or skipped, or if a row
+   has no question. Desktops keep the picture cards (layouts/economics/list.html);
+   only one of the two lists is ever displayed. */ -}}
+{{- $rows := site.Data.projects.rows }}
+{{- $nos := slice }}{{ range $rows }}{{ $nos = $nos | append (int (.number | default 0)) }}{{ end }}
+{{- range seq (len $rows) }}{{ if not (in $nos .) }}{{ errorf "directory.html: data/projects.yaml has %d projects and none is number %d" (len $rows) . }}{{ end }}{{ end }}
+<div class="directory">
+    <ul>
+      {{- range sort $rows "number" "desc" }}
+      {{- $p := site.GetPage .path }}
+      {{- if not $p }}{{ errorf "directory.html: no page at %s" .path }}{{ end }}
+      {{- $q := .question | default $p.Params.question }}
+      {{- if not $q }}{{ errorf "directory.html: %s has no question; add one to its row in data/projects.yaml" .path }}{{ end }}
+      {{- $kind := .kind | default "project" }}
+      <li><a href="{{ $p.RelPermalink }}">
+        <span class="directory-no board">{{ partial "digits.html" (printf "%02d" (int .number)) }}</span>
+        <span class="directory-q">{{ $q }}</span>
+        {{- if eq $kind "project" }}
+        {{- $s := partial "score_of.html" $p }}
+        {{- $a := .finding | default $p.Title }}
+        {{- with .finding_from }}
+          {{- $cut := split $p.Title . }}
+          {{- if ne (len $cut) 2 }}{{ errorf "directory.html: the title of %s does not say %q once; correct finding_from in data/projects.yaml" $p.RelPermalink . }}{{ end }}
+          {{- $a = printf "%s%s" . (index $cut 1) }}
+        {{- end }}
+        <span class="directory-a">{{ $a }}</span>
+        <span class="directory-score">{{ if $s.scored }}{{ partial "deck.html" (dict "held" $s.held "failed" $s.failed "neither" $s.neither "void" $s.void "open" (add $s.notscored $s.open)) }}{{ end }}{{ $s.text | strings.FirstUpper }}</span>
+        {{- else if eq $kind "submission" }}
+        <span class="directory-score">My reply to a public consultation</span>
+        {{- else }}
+        <span class="directory-score">{{ partial "deck.html" (dict "open" 3) }}Answer due {{ $p.Params.answerDue | default "later" }}</span>
+        {{- end }}
+      </a></li>
+      {{- end }}
+    </ul>
+</div>

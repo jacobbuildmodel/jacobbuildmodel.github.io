@@ -1,0 +1,8 @@
+{{- /* layouts/partials/project_dates.html
+   The dates of a project in one line, where its bets or its result stand directly under the title (Jacob,
+   30 December 2026, for the wage page; 2 January 2027, for CDC vouchers): the seal and the opening link to their
+   commits. The confidence and the last change are said at the end of the page (project_end.html).
+   The months are cut to three letters. Context: the page. Every value is its front matter; nothing is typed here. */ -}}
+{{- $short := `([A-Z][a-z]{2})[a-z]+` }}
+{{- if not (and .Params.thesisSealed .Params.sealedLink) }}{{ errorf "project_dates.html: %s needs thesisSealed and sealedLink in its front matter" .RelPermalink }}{{ end -}}
+<p class="project-dates">Sealed <a href="{{ .Params.sealedLink }}">{{ replaceRE $short "$1" .Params.thesisSealed }}</a>, before {{ with .Params.openedLink }}<a href="{{ . }}">the data was opened</a>{{ else }}the data was opened{{ end }}. Published {{ .PublishDate | time.Format "2 Jan" }}. {{ math.Ceil (div (float .WordCount) 220.0) | int }} min read.</p>

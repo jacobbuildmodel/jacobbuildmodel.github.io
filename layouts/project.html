@@ -53,6 +53,10 @@
        the article carries its theme's colour for its cover and charts (topic_of.html). */}}
 {{- $body := partial "inline_figs.html" (partial "with_fig_sources.html" .) }}
 {{- $topic := partial "topic_of.html" . }}
+{{- /* A page that puts a "picture" comment in its Markdown leads with its result (Jacob, 2 January 2027, for CDC
+       vouchers): title, one line of dates, the score, the result, then the picture where the comment stands. */}}
+{{- $picture := "<!-- picture -->" }}
+{{- $resultFirst := in $body $picture }}
 <article class="post-single project{{ with $topic }} topic-{{ . }}{{ end }}">
   <header class="post-header">
     {{- /* Front matter "question", above the finding that answers it: the same line and label
@@ -61,6 +65,11 @@
     <p class="entry-question"><span class="entry-question-label">The question:</span> {{ . }}</p>
     {{- end }}
     <h1 class="post-title">{{ .Title }}</h1>
+    {{- if $resultFirst }}
+    {{ partial "project_dates.html" . }}
+    <p class="project-score">{{ partial "with_pillars.html" (dict "html" $score.text "mode" "counts") }}</p>
+  </header>
+    {{- else }}
     {{- /* Optional front matter "standfirst" (results notes, December 2026): the finding in
            plain words, under a title that is sealed and cannot be reworded. */}}
     {{- /* Rendered as inline Markdown so its quotation marks and apostrophes are typeset like
@@ -70,12 +79,15 @@
     <p class="project-standfirst">{{ $.RenderString . }}</p>
     {{- end }}
     {{- end }}
-    {{- partial "project_strip.html" (dict "page" . "score" $score) }}
+    {{- partial "project_strip.html" (dict "page" . "score" $score "body" $body) }}
   </header>
   {{- partial "cover.html" . }}
+  {{- end }}
   <div class="post-content md-content project-body" data-reading-path>
-    {{- partial "anchored_headings.html" $body -}}
+    {{- partial "anchored_headings.html" (cond $resultFirst (replace $body $picture (partial "cover.html" .)) $body) -}}
   </div>
+  {{- /* A page with its dates in one line says its confidence and last change here. */}}
+  {{ partial "project_end.html" (dict "page" . "body" $body) }}
   {{- /* Who did what, in one visible line on every project. The words are
          params.aiNote in hugo.toml (the sentence Jacob approved for the LTA
          page on 22 October 2026); a page may set its own in ai_note. */}}

@@ -152,18 +152,7 @@ a.work-card { color: var(--ink); text-decoration: none; box-shadow: none; }
    width: when the facts line is too long, the whole "13 min read" moves to
    the next line (Jacob's look choice L2, 2 December 2026). */
 .work-read { white-space: nowrap; }
-/* Projects on a phone is a compact list (Jacob's look choice L4, 2 December
-   2026: "Remove cover imagery before removing methodological
-   information"): no cover and no facts line under 600px; the title, the
-   method and the score stay. */
-@media (max-width: 600px) {
-  .work-list.is-projects .work-cover,
-  .work-list.is-projects .work-facts { display: none; }
-  .work-list.is-projects .work-card { padding: var(--s3) 0 var(--s4); }
-  /* With no cover, the theme's colour is a bar down the row's left edge. */
-  .work-list.is-projects .work-card { padding-inline-start: var(--s3); border-inline-start: 3px solid var(--topic, var(--line)); }
-  .work-list.is-projects > li { padding: var(--s1) 0; }
-}
+/* Projects on a phone is the numbered directory (zza-directory.css, 28 December 2026). */
 
 /* ---- 4. The record in numbers ----
    layouts/partials/record_tally.html: the total large, the four results as

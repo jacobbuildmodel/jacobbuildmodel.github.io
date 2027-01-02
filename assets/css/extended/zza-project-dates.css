@@ -1,0 +1,4 @@
+/* One line of dates under a title, and the confidence and last change at the end (project_dates.html, project_end.html, 30 December 2026). */
+.project-dates, .project-end { margin: 0; font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.5; color: var(--ink-2); }
+.project-end { margin: var(--s5) 0; }
+.project-dates a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
