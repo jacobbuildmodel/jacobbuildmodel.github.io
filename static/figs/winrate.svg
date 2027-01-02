@@ -11,7 +11,7 @@
 <line x1="54" y1="32.0" x2="350" y2="32.0" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
 <text x="46" y="37.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)" font-variant-numeric="tabular-nums">100%</text>
 <rect x="54" y="74.1" width="296" height="35.6" fill="var(--fig-context,#667587)" opacity="0.13"/>
-<text x="344" y="65.1" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">every year sits inside this band</text>
+<text x="344" y="65.1" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">Yearly averages sit inside this band</text>
 <text x="54.0" y="220" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2010</text>
 <text x="146.5" y="220" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2015</text>
 <text x="239.0" y="220" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2020</text>
@@ -21,7 +21,7 @@
 <text x="360" y="93.5" font-size="16" fill="var(--fig-subject,#0048b1)" font-weight="600">65% in 2026</text>
 <text x="360" y="110.5" font-size="14" fill="var(--fig-ink-3,#55667a)">67% on average</text>
 <text x="54" y="242" font-size="14" fill="var(--fig-ink-3,#55667a)">Share of Category A bids that succeeded, annual</text>
-<text x="54" y="258" font-size="14" fill="var(--fig-ink-3,#55667a)">means of 24 bidding exercises.</text>
+<text x="54" y="258" font-size="14" fill="var(--fig-ink-3,#55667a)">means of each year's bidding exercises.</text>
 <text x="54" y="280" font-size="14" fill="var(--fig-ink-3,#55667a)">Over the same years the average premium ran from</text>
 <text x="54" y="296" font-size="14" fill="var(--fig-ink-3,#55667a)">$29,907 to $117,548.</text>
 </svg>

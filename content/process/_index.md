@@ -259,16 +259,19 @@ so the arithmetic can be repeated.
 {{< aside title="Replication" >}}
 Every piece links to a directory containing the raw file as downloaded, the cleaning script
 with its corrections, the analysis scripts in the order they run, and the exact
-specifications reported. Running them in order reproduces the figures in the piece, with two
-known exceptions.
+specifications reported. Running them in order, and then the scripts
+named below, reproduces the calculated figures in the piece.
 
-On [COE timing](/economics/2026-08-29/), no script prints three results added on
-1 January 2027: what always choosing the first exercise gave from August to December 2026 alone,
-that rule's saving averaged month by month, and the forecast's score without the months when both
-exercises cleared at the same price. On [COE quota](/economics/2026-08-22/), none prints the
-p-values in the table of estimates by era. The data for all of them is in the repository.
+On 2 January 2027 the calculated figures in the twelve pieces were traced to a script that prints or
+saves them. About 120, in ten of the pieces, had none. Scripts that print them are now in each
+repository: their names end in `page_figures.py`, and the COE repository has two more,
+`12_era_pvalues.py` and `timing_update/three_results.py`. They were written that day, after the results
+were known. Each compares its results with the page's figures, typed into the script, and stops with an
+error if they differ. The one for [million-dollar flats](/economics/2027-01-02/) reads that study from a
+separate branch, so it needs a full clone. The check left out numbers drawn inside the charts and about
+50 figures that are simple arithmetic.
 
-Two other pieces have later figures in a separate script. On
+Two pieces have later figures in a separate script. On
 [HDB affordability](/economics/2026-09-19/), the results file is still the first version's;
 the corrected figures come from `09_correction_2013.py`. On
 [the wage ladders](/economics/2026-10-31/), most of the figures added on 27 December 2026 come from
