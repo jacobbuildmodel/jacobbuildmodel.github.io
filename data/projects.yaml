@@ -8,7 +8,9 @@
 #   method  a few words naming the method, so the range of methods shows at a glance
 #   number  its number in the phone directory (layouts/partials/directory.html): the order in which results came out,
 #           fixed for good. A new result takes the next number; the open question holds the number it will take
-#   question  only for a page with no question: line of its own
+#   question  printed in the phone directory in place of the page's own question: line (or where it has none)
+#   finding   printed in the phone directory in place of the page's title
+#   finding_from  the words of the page's title at which its finding starts there; the build stops if the title lost them
 #   kind    project (default), submission, or open (a sealed question still in progress)
 # Everything else in a row is read from the page itself: its title, its score
 # (counted from the scorecard's bullets), the date of its last change (the
@@ -34,6 +36,7 @@ rows:
   - path: /economics/2026-10-17
     theme: Transport
     number: 8
+    finding_from: "The data cannot say" # Jacob, 2 January 2027
     method: Four sealed tests on peak-hour speeds and cars per lane-kilometre
   - path: /economics/2026-08-29
     theme: Transport
@@ -72,6 +75,9 @@ rows:
   - path: /economics/2026-12-12
     theme: Prices and tax
     number: 12
+    # Jacob's words, 2 January 2027; the page keeps its sealed title
+    question: "Did hawker prices jump when CDC vouchers came out?"
+    finding: "Not by the half point I set as my line, on average, at five launches"
     # 12 Dec 2026: the open question became its results note; three of the four sealed predictions are answered,
     # the fourth (January 2027) is due on 23 March 2027
     method: Hawker against restaurant prices at five CDC voucher launches, compared with the same months before the scheme
