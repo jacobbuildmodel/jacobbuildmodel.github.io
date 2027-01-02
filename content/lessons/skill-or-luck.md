@@ -6,10 +6,10 @@ summary: "The first thirteen of my sealed predictions to carry a confidence: eig
 showToc: false
 ---
 
-*Update, 9 January 2027.* Four more confidences have been scored since this note was written. The two
+*Update, 2 January 2027.* Four more confidences have been scored since this note was written. The two
 from the [CDC vouchers piece](/economics/2026-12-12/) both held. AI suggested those two numbers, and I adopted
 them before the data was opened. Of the two from the
-[million-dollar flats piece](/economics/2027-01-09/), one held and one failed. The count is now 11 of
+[million-dollar flats piece](/economics/2027-01-02/), one held and one failed. The count is now 11 of
 17 held against 8.69 expected, with a Brier score of 0.168. The note below was written on 26
 November 2026, about the first thirteen; one phrase in it was changed on 1 January 2027.
 

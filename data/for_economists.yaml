@@ -135,8 +135,8 @@ economics:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/7a7bd9ea75ecf510960fda27c413d767ef318ce0/cdc/SEAL_MANIFEST.md", label: "cdc/SEAL_MANIFEST.md" }
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/actions/workflows/research-checks.yml", label: "GitHub Actions" }
 
-  "2027-01-09":
-    # The million-dollar flats answer (9 January 2027). Each value is copied from cargradient/THESIS.md (sections 3 to 5),
+  "2027-01-02":
+    # The million-dollar flats answer (2 January 2027). Each value is copied from cargradient/THESIS.md (sections 3 to 5),
     # cargradient/raw/RETRIEVED.txt, README.md and run_all.sh in hdb-affordability at the commit named below. The folder
     # is on the branch cargradient-wip, not on main, so the link names a commit.
     data: "HDB resale flat prices, data.gov.sg collection 189, five files retrieved 6 October 2026, four of them used: sales from April 2002 to September 2026. COE premium, successful bids and quota for categories A and B, SingStat Table Builder M651121 (data source LTA). Block locations, OneMap. Saved copies in hdb-affordability, cargradient/raw."

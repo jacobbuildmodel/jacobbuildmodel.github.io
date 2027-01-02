@@ -50,9 +50,9 @@ rows:
   - path: /economics/2026-10-03
     theme: Housing
     method: Break-even interest margin by loan start year
-  - path: /economics/2027-01-09
+  - path: /economics/2027-01-02
     theme: Housing
-    # 9 Jan 2027: the open question became its results note
+    # 2 Jan 2027: the open question became its results note
     method: Resale prices by distance from Raffles Place against COE premiums, with the car quota standing in for the premium
   - path: /economics/2026-12-12
     theme: Prices and tax

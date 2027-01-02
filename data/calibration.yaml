@@ -10,13 +10,13 @@
 #   source      where the result and the confidence were read
 #   sealed      the sealed file to check the confidence against, at the seal commit
 rows:
-  - piece: "/economics/2027-01-09"
+  - piece: "/economics/2027-01-02"
     result: failed
     confidence: 40
     words: "From 2016 to 2026, when COEs cost more, HDB"
     source: "content/scorecard.md, line 68"
     sealed: "https://github.com/jacobbuildmodel/hdb-affordability/blob/7ee9b9169c36399a80400b0e2e9ef9bd6b5000af/cargradient/THESIS.md"
-  - piece: "/economics/2027-01-09"
+  - piece: "/economics/2027-01-02"
     result: held
     confidence: 70
     words: "The same, from 2002 to 2015. Confidence 70%. Result:"

@@ -14,7 +14,7 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
-- **9 January 2027.** [How I work](/process/) and [Million-dollar flats](/economics/2027-01-09/). The record on How I work said that the three predictions on million-dollar flats were "not yet scored", and the question's own page
+- **2 January 2027.** [How I work](/process/) and [Million-dollar flats](/economics/2027-01-02/). The record on How I work said that the three predictions on million-dollar flats were "not yet scored", and the question's own page
   said that the answer was still due. The results had been computed and saved publicly in the project's code on 14 October 2026, Singapore time. The three are now in the record: one failed, one held and one is void. No prediction, confidence or test changed.
 - **1 January 2027, evening: new data.** [COE timing](/economics/2026-08-29/) and [the COE merger page](/decisions/lta-coe-categories/).
   COE timing now has an update with the results from August to December 2026. Category B's average gap falls from 1.31% to 1.07% and no longer passes the correction for five tests; Category E's, now 1.04%, does. Most of Category B's fall comes from December 2026, when Category B's second exercise cleared 30.2% lower than its first. The older figures, to July 2026, stay on the page beside the new ones.

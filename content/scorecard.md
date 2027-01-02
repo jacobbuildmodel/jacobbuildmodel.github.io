@@ -29,7 +29,7 @@ build:
 
 | Piece | Held | Failed | Neither | Void |
 |---|---|---|---|---|
-| [Million-dollar flats](/economics/2027-01-09/) | 1 | 1 | 0 | 1 |
+| [Million-dollar flats](/economics/2027-01-02/) | 1 | 1 | 0 | 1 |
 | [CDC vouchers](/economics/2026-12-12/) | 2 | 0 | 0 | 1 |
 | [The Singapore dollar](/economics/2026-11-14/) | 4 | 1 | 0 | 0 |
 | [Minimum wage or PWM](/economics/2026-10-31/) | 3 | 1 | 0 | 1 |
@@ -62,8 +62,8 @@ and a flat 50 per cent on everything scores 0.25.
 
 ## Million-dollar flats came with $100,000 COEs. Coincidence?
 
-[COE prices and HDB flats near town since 2016: the main test found no link](/economics/2027-01-09/).
-Sealed 12 October 2026. Revisit 9 January 2028.
+[COE prices and HDB flats near town since 2016: the main test found no link](/economics/2027-01-02/).
+Sealed 12 October 2026. Revisit 2 January 2028.
 
 - **Failed.** From 2016 to 2026, when COEs cost more, HDB flats near Raffles
   Place would gain relative to flats further out. Confidence 40%. Result:

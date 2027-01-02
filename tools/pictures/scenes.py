@@ -140,7 +140,7 @@ SCENES = {
  '2026-10-03': (loan_tide, 'The HDB rate stayed flat while the banks’ benchmark rose above it for a while, then sank back.', 'A pier at 2.6 per cent, the HDB loan rate, over a sea whose level is the 3-month SORA benchmark from 2010 to 2026. The sea covers the pier for 28 months.'),
  '2026-10-17': (road_cars, 'More cars owned for each lane of main road, speed rose too, and the data cannot say whether COE or ERP did it.', 'Cars owned for each kilometre of main-road lane rose by a quarter from 2005 to 2017, drawn as four cars and five. Peak-hour speed was 27 km/h, then 30.'),
  '2026-11-14': (yen_balloons, 'Most of the Singapore dollar’s gain on the yen was the yen falling.', 'Two balloons that started level. The Singapore dollar rose by 31 per cent of the gap and the yen fell by 73 per cent of it; a 4 per cent remainder runs the other way.'),
- '2027-01-09': (flats_town, 'When COE prices rose, HDB flats near town did not clearly gain more than flats further out.', 'A car on a lift rises from about 37,000 to about 106,000 dollars, the average COE premium in 2020 and in 2023. Its rope hangs loose, tied to neither of two HDB blocks, one near town and one further out. From 2016 to 2026 the main test found no clear extra gain near town when COE premiums rose, though a small one either way is possible; nine side checks gave mixed answers. The heights of the blocks are not prices.'),
+ '2027-01-02': (flats_town, 'When COE prices rose, HDB flats near town did not clearly gain more than flats further out.', 'A car on a lift rises from about 37,000 to about 106,000 dollars, the average COE premium in 2020 and in 2023. Its rope hangs loose, tied to neither of two HDB blocks, one near town and one further out. From 2016 to 2026 the main test found no clear extra gain near town when COE premiums rose, though a small one either way is possible; nine side checks gave mixed answers. The heights of the blocks are not prices.'),
  '2026-12-12': (voucher_plate, 'Hawker food rose about a cent more than usual at five CDC voucher launches, within normal swings.', 'A five-dollar plate of food and a small pile: on average about 1 cent more than usual against restaurant prices at five launches, within normal swings and under 2.5 cents, the line fixed in advance.'),
 }
 
@@ -156,6 +156,6 @@ CREDIT = {   # what the page prints under the picture: source, dates
  '2026-10-17': (LTA, '2005 and 2017, arterial roads'),
  '2026-10-31': ('Ministry of Manpower, Occupational Wage Survey', 'June 2009 to 2014 against June 2017 to 2019 and 2022'),
  '2026-11-14': ('Bank for International Settlements', '2021 to 2025'),
- '2027-01-09': ('HDB via data.gov.sg; COE premiums, LTA via SingStat', 'January 2016 to September 2026'),
+ '2027-01-02': ('HDB via data.gov.sg; COE premiums, LTA via SingStat', 'January 2016 to September 2026'),
  '2026-12-12': (DOS, 'five voucher launches, December 2021 to June 2026'),
 }
