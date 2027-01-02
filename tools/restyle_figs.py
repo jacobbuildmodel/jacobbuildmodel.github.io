@@ -128,6 +128,15 @@ def topics():
                 continue                                # a draft or lab page: not a project
             if out.setdefault(name, (theme[page], page)) != (theme[page], page):
                 raise SystemExit(f"{name}: used by two pages")
+    # a chart behind a tap is named in data/figure_notes.yaml (chart:), under its page, not in the page's text
+    section = page = ""
+    for ln in (ROOT / "data" / "figure_notes.yaml").read_text(encoding="utf-8").splitlines():
+        if m := re.match(r"([a-z]+):\s*$", ln):
+            section = m.group(1)
+        elif m := re.match(r'  "([\w-]+)":\s*$', ln):
+            page = f"/{section}/{m.group(1)}"
+        elif m := re.match(r'\s+chart: "/figs/([A-Za-z0-9_.-]+\.svg)"', ln):
+            out[m.group(1)] = (theme[page], page)
     return out
 
 

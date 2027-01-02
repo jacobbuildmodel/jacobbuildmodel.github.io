@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 973" role="img" aria-label="Three panels, one per covered job, showing bottom pay in covered jobs compared with jobs that had no ladder, in per cent, each June 2009-2025, with the before, transition, 2020-21 and after years shaded. Landscape workers' pay gained about 25 per cent on comparable jobs once the ladder bound. Security guards were already gaining before theirs; for cleaners, four years are too few to tell." class="fig fig-blue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 721" role="img" aria-label="Three panels, one per covered job, showing bottom pay in covered jobs compared with jobs that had no ladder, in per cent, each June 2009-2025, with the before, transition, 2020-21 and after years shaded. Landscape workers' pay gained about 25 per cent on comparable jobs once the ladder bound. Security guards were already gaining before theirs; for cleaners, four years are too few to tell." class="fig fig-blue">
 <style>.fig{--fig-ink:#0f1d2e;--fig-ink-2:#33475c;--fig-ink-3:#55667a;--fig-rule:#cfd7e1;--fig-surface:#ffffff;--fig-subject:#0048b1;--fig-subject-2:#33475c;--fig-context:#667587;}@media (prefers-color-scheme: dark){.fig{--fig-ink:#e6e6e7;--fig-ink-2:#b4b8be;--fig-ink-3:#9a9fa6;--fig-rule:#454951;--fig-surface:#1d1e20;--fig-subject:#008cf0;--fig-subject-2:#b4b8be;--fig-context:#8e9299;}}.fig text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}</style>
-<rect x="0" y="0" width="480" height="973" fill="var(--fig-surface,#ffffff)"/>
+<rect x="0" y="0" width="480" height="721" fill="var(--fig-surface,#ffffff)"/>
 <text x="16.0" y="28.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">Landscape workers' pay gained about 25 per</text>
 <text x="16.0" y="49.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">cent on comparable jobs once the ladder</text>
 <text x="16.0" y="70.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">bound. Security guards were already gaining</text>
@@ -8,11 +8,11 @@
 <text x="16.0" y="112.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">too few to tell</text>
 <text x="16.0" y="163.0" font-size="14" fill="var(--fig-ink-3,#55667a)" font-weight="600">Cleaners: failed the design test: step not read</text>
 <rect x="60.0" y="205" width="93.2" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.9"/>
-<text x="106.6" y="183.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">before</text>
+<text x="106.6" y="183.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">Before</text>
 <rect x="153.2" y="205" width="69.9" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.35"/>
-<text x="188.1" y="199.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">transition</text>
+<text x="188.1" y="199.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">Transition</text>
 <rect x="223.1" y="205" width="93.2" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.9"/>
-<text x="269.6" y="183.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">after</text>
+<text x="269.6" y="183.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">After</text>
 <rect x="316.7" y="205.5" width="45.6" height="109" fill="none" stroke="var(--fig-ink-3,#55667a)" stroke-width="1" stroke-dasharray="3 3"/>
 <text x="339.5" y="199.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2020-21 excluded</text>
 <rect x="362.8" y="205" width="23.3" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.9"/>
@@ -45,11 +45,11 @@
 <circle cx="374.5" cy="240.7" r="2.5" fill="var(--fig-context,#667587)" fill-opacity="0.6"/>
 <text x="16.0" y="351.0" font-size="14" fill="var(--fig-ink-3,#55667a)" font-weight="600">Security guards: failed the design test: step not read</text>
 <rect x="60.0" y="393" width="139.8" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.9"/>
-<text x="129.9" y="371.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">before</text>
+<text x="129.9" y="371.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">Before</text>
 <rect x="199.8" y="393" width="46.6" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.35"/>
-<text x="223.1" y="387.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">transition</text>
+<text x="223.1" y="387.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">Transition</text>
 <rect x="246.4" y="393" width="69.9" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.9"/>
-<text x="281.3" y="371.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">after</text>
+<text x="281.3" y="371.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">After</text>
 <rect x="316.7" y="393.5" width="45.6" height="109" fill="none" stroke="var(--fig-ink-3,#55667a)" stroke-width="1" stroke-dasharray="3 3"/>
 <text x="339.5" y="387.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2020-21 excluded</text>
 <rect x="362.8" y="393" width="23.3" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.9"/>
@@ -85,11 +85,11 @@
 <circle cx="444.4" cy="414.9" r="2.5" fill="var(--fig-context,#667587)" fill-opacity="0.6"/>
 <text x="16.0" y="539.0" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">Landscape workers</text>
 <rect x="60.0" y="581" width="139.8" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.9"/>
-<text x="129.9" y="559.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">before</text>
+<text x="129.9" y="559.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">Before</text>
 <rect x="199.8" y="581" width="46.6" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.35"/>
-<text x="223.1" y="575.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">transition</text>
+<text x="223.1" y="575.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">Transition</text>
 <rect x="246.4" y="581" width="69.9" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.9"/>
-<text x="281.3" y="559.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">after</text>
+<text x="281.3" y="559.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">After</text>
 <rect x="316.7" y="581.5" width="45.6" height="109" fill="none" stroke="var(--fig-ink-3,#55667a)" stroke-width="1" stroke-dasharray="3 3"/>
 <text x="339.5" y="575.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2020-21 excluded</text>
 <rect x="362.8" y="581" width="23.3" height="110" fill="var(--fig-rule,#cfd7e1)" opacity="0.9"/>
@@ -125,16 +125,4 @@
 <text x="188.1" y="709.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2014</text>
 <text x="304.6" y="709.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2019</text>
 <text x="444.4" y="709.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2025</text>
-<text x="16.0" y="735.0" font-size="14" fill="var(--fig-ink-3,#55667a)">Each panel is one covered job: how far its pay at the</text>
-<text x="16.0" y="754.0" font-size="14" fill="var(--fig-ink-3,#55667a)">one-in-four mark (the 25th percentile of gross pay: a</text>
-<text x="16.0" y="773.0" font-size="14" fill="var(--fig-ink-3,#55667a)">quarter of workers earned this or less) sat above or</text>
-<text x="16.0" y="792.0" font-size="14" fill="var(--fig-ink-3,#55667a)">below the same mark in jobs with no ladder, in per</text>
-<text x="16.0" y="811.0" font-size="14" fill="var(--fig-ink-3,#55667a)">cent, one dot per June. Dark bands: the years</text>
-<text x="16.0" y="830.0" font-size="14" fill="var(--fig-ink-3,#55667a)">compared, before and after the ladder. Pale band: the</text>
-<text x="16.0" y="849.0" font-size="14" fill="var(--fig-ink-3,#55667a)">transition, left out. Dashed box: 2020-21, left out.</text>
-<text x="16.0" y="868.0" font-size="14" fill="var(--fig-ink-3,#55667a)">Dashed lines: the before and after averages; look for</text>
-<text x="16.0" y="887.0" font-size="14" fill="var(--fig-ink-3,#55667a)">the step between the dark bands. Grey panels failed</text>
-<text x="16.0" y="906.0" font-size="14" fill="var(--fig-ink-3,#55667a)">the design test, so their step is not read: security</text>
-<text x="16.0" y="925.0" font-size="14" fill="var(--fig-ink-3,#55667a)">guards were already gaining before their ladder; for</text>
-<text x="16.0" y="944.0" font-size="14" fill="var(--fig-ink-3,#55667a)">cleaners, four years are too few to tell.</text>
 </svg>

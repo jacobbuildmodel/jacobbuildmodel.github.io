@@ -6,7 +6,7 @@
   <line class="grid" stroke="var(--fig-rule,#cfd7e1)" x1="116.6" y1="40" x2="116.6" y2="208"/>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="116.6" y="228" text-anchor="middle" font-variant-numeric="tabular-nums">-0.5%</text>
   <line class="grid" stroke="var(--fig-rule,#cfd7e1)" x1="191.3" y1="40" x2="191.3" y2="208"/>
-  <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="191.3" y="228" text-anchor="middle" font-variant-numeric="tabular-nums">+0.0%</text>
+  <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="191.3" y="228" text-anchor="middle" font-variant-numeric="tabular-nums">0.0%</text>
   <line class="grid" stroke="var(--fig-rule,#cfd7e1)" x1="265.9" y1="40" x2="265.9" y2="208"/>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="265.9" y="228" text-anchor="middle" font-variant-numeric="tabular-nums">+0.5%</text>
   <line class="grid" stroke="var(--fig-rule,#cfd7e1)" x1="340.6" y1="40" x2="340.6" y2="208"/>
@@ -33,7 +33,7 @@
   <circle class="ctx" fill="var(--fig-context,#667587)" cx="79.6" cy="198" r="3.5"/>
   <circle class="ctx" fill="var(--fig-context,#667587)" cx="114.9" cy="198" r="3.5"/>
   <line class="accs" stroke="var(--fig-subject,#6a3c75)" x1="191.3" y1="252" x2="330.8" y2="252" stroke-width="8"/>
-  <text class="lbl-b acc" fill="var(--fig-subject,#6a3c75)" x="42" y="274">the whole 2023 tax rise, 0.93%</text>
-  <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="42" y="22">each dot is one January, All Items index, 2010 to 2026</text>
-  <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="42" y="298">month-on-month change into January</text>
+  <text class="lbl-b acc" fill="var(--fig-subject,#6a3c75)" x="42" y="274">The whole 2023 tax rise, 0.93%</text>
+  <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="42" y="22">Each dot is one January, All Items index, 2010 to 2026</text>
+  <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="42" y="298">Month-on-month change into January</text>
 </svg>
