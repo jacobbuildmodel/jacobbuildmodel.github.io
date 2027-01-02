@@ -51,6 +51,7 @@ economics:
       "/figs/gap_distribution.svg": "Source: LTA, COE bidding results, via data.gov.sg, January 2010 to July 2026. Note: premiums in Singapore dollars, not adjusted for inflation."
   "2026-09-05":
     changelog:
+      - "3 January 2027: the closing verdict and other statements corrected after a rebuild from the raw file, and the title says its range is of yearly averages (see Corrections); no main result changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
       - "26 December 2026: the publication day printed on this page corrected from 5 September to 7 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: the three places that say the premium nearly quadrupled now name the years compared, 2010 and 2026 to August, the summary gives the win rate in the same two years, one sentence no longer gives a cause, and a claim about the length of the queue is cut (see Corrections); no result changed."
@@ -82,6 +83,7 @@ economics:
       "/figs/fig3-still-prices.svg": "Source: Department of Statistics Singapore, Consumer Price Index (CPI), 2024 As Base Year, Monthly, via data.gov.sg, 2010 to 2026."
   "2026-09-12":
     changelog:
+      - "3 January 2027: statements on motorcycle bids, car bids, one correlation and the choice of years corrected after a rebuild from the raw file (see Corrections); no main result changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
       - "26 December 2026: the publication day printed on this page corrected from 12 September to 13 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: the summary now sets motorcycles against cars over the same months, 14% below the 2022 peak and not 17%, one sentence names the years its average covers, three sentences and a heading say that records are by yearly average, and one paragraph no longer says that demand outran the quota (see Corrections); no result changed."

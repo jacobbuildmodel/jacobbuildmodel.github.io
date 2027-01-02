@@ -37,7 +37,7 @@
 <text x="368" y="125.5" font-size="16" fill="var(--fig-subject,#0048b1)" font-weight="600">bikes 86</text>
 <text x="368" y="142.5" font-size="14" fill="var(--fig-ink-3,#55667a)">2026 part year</text>
 <text x="44" y="242" font-size="14" fill="var(--fig-ink-3,#55667a)">Annual mean premiums, indexed to 100 in 2022. A full</text>
-<text x="44" y="258" font-size="14" fill="var(--fig-ink-3,#55667a)">year holds 24 bidding exercises.</text>
+<text x="44" y="258" font-size="14" fill="var(--fig-ink-3,#55667a)">year holds 24 bidding exercises (18 in 2020).</text>
 <text x="44" y="280" font-size="14" fill="var(--fig-ink-3,#55667a)">2026 has run 15, so the final point is a part year.</text>
 <text x="44" y="296" font-size="14" fill="var(--fig-ink-3,#55667a)">Headline figures pool 2025 and 2026.</text>
 </svg>
