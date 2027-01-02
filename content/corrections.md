@@ -507,7 +507,6 @@ Layout, charts redrawn, or headline and question wording, with the data
 unchanged.
 
 - **3 January 2027.** Charts redrawn on eleven projects, so that they can be read on a phone. On [the Singapore dollar](/economics/2026-11-14/), the first chart is now three columns from one zero line, above the opening, and the monthly lines are behind a tap. On the others, long notes moved from the drawing to the text under it, and labels were shortened. Numbers changed: none.
-
 - **27 December 2026.** [GST rises](/economics/2026-09-08/). Three sentences on the two versions of the January 2024 inflation rate cut from "My view"; the same facts stay in the main text. Numbers changed: none.
 - **27 December 2026.** [COE quota](/economics/2026-08-22/). Headline changed: "Since 2010 the Category A COE quota rose 62% and the premium 287%. On this estimate, the quota alone implies a premium about 14% lower." to "Since 2010 the Category A COE quota rose 62% and the premium 287%: a smaller quota is not the reason". The 14% stays in the first paragraph. Numbers changed: none.
 - **27 December 2026.** Openings shortened, answer first, on ten projects: [COE quota](/economics/2026-08-22/), [COE timing](/economics/2026-08-29/), [COE win rates](/economics/2026-09-05/),
