@@ -46,7 +46,7 @@ economics:
     method: "Win rate is successful bids divided by bids received in each exercise. Win rates by category and year, how much price moves against how much the win rate moves, the correlation between the two, and the extreme exercises."
     sealed: { text: "Written before this site sealed predictions in advance." }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/main/win-rate", label: "coe-analysis/win-rate" }
-    rerun: { command: ["bash run_all.sh", "cd win-rate && python3 11_winrate.py && python3 12_figures.py"] }
+    rerun: { command: ["bash run_all.sh", "cd win-rate && python3 11_winrate.py && python3 12_figures.py", "python3 ../15_page_figures.py"] }
     commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/f6904e974789cdd886512a900a2cf41337c8d517/win-rate", label: "f6904e9", date: "24 September 2026", checked: "23 November 2026" }
     check:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/main/win-rate/README.md#checking-your-reproduction", label: "Checking your reproduction (win-rate/README.md)" }
@@ -65,7 +65,7 @@ economics:
     method: "Each category against its own peak, a test of whether the motorcycle fall is noise, what quota and bids did in each category, and one mechanism that failed."
     sealed: { text: "Written before this site sealed predictions in advance." }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/main/motorcycles", label: "coe-analysis/motorcycles" }
-    rerun: { command: ["python3 13_motorcycles.py", "python3 14_figures.py"] }
+    rerun: { command: ["python3 13_motorcycles.py", "python3 14_figures.py", "python3 ../15_page_figures.py"] }
     commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/f6904e974789cdd886512a900a2cf41337c8d517/motorcycles", label: "f6904e9", date: "24 September 2026", checked: "23 November 2026" }
     check:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/main/motorcycles/README.md#checking-your-reproduction", label: "Checking your reproduction (motorcycles/README.md)" }
@@ -94,7 +94,7 @@ economics:
     method: "For each road class separately, OLS of log(annual peak speed) on log(cars per lane-km of that road class), over 2005-2017. OLS of log(speed) on log(car population), then again with log(annual premium) added."
     sealed: { text: "26 September 2026.", url: "https://github.com/jacobbuildmodel/coe-analysis/commit/6d2a345d90015b8911e3be5ccfc76730a9d57206", label: "6d2a345 (erp: SEAL THESIS.md)" }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/main/erp", label: "coe-analysis/erp" }
-    rerun: { command: ["rm -rf erp/out erp/figs && bash erp/run_all.sh"] }
+    rerun: { command: ["rm -rf erp/out erp/figs && bash erp/run_all.sh", "python3 13_page_figures.py"] }
     commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/26840cc07c703fe32c1613c2e015c8908c066ff9/erp", label: "26840cc", date: "14 October 2026", checked: "23 November 2026" }
     check:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/main/erp/CHECKSUMS.md5", label: "erp/CHECKSUMS.md5" }
