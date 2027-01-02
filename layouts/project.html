@@ -79,7 +79,7 @@
     <p class="project-standfirst">{{ $.RenderString . }}</p>
     {{- end }}
     {{- end }}
-    {{- partial "project_strip.html" (dict "page" . "score" $score) }}
+    {{- partial "project_strip.html" (dict "page" . "score" $score "body" $body) }}
   </header>
   {{- partial "cover.html" . }}
   {{- end }}

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 502" role="img" aria-labelledby="sgd-chart2-title sgd-chart2-desc" class="fig fig-blue">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 374" role="img" aria-labelledby="sgd-chart2-title sgd-chart2-desc" class="fig fig-blue">
 <title id="sgd-chart2-title">The Singapore dollar was steadier than all ten others, Hong Kong's peg included</title>
 <desc id="sgd-chart2-desc">How to read: each bar is how much a currency's value against its trading partners (BIS broad index) typically moved in a month, August 2005 on, in per cent. Shorter is steadier; the Singapore dollar is in blue.</desc>
 <style>.fig{--fig-ink:#0f1d2e;--fig-ink-2:#33475c;--fig-ink-3:#55667a;--fig-rule:#cfd7e1;--fig-surface:#ffffff;--fig-subject:#0048b1;--fig-subject-2:#33475c;--fig-context:#667587;}@media (prefers-color-scheme: dark){.fig{--fig-ink:#e6e6e7;--fig-ink-2:#b4b8be;--fig-ink-3:#9a9fa6;--fig-rule:#454951;--fig-surface:#1d1e20;--fig-subject:#008cf0;--fig-subject-2:#b4b8be;--fig-context:#8e9299;}}.fig text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}</style>
-<rect x="0" y="0" width="480" height="502" fill="var(--fig-surface,#ffffff)"/>
+<rect x="0" y="0" width="480" height="374" fill="var(--fig-surface,#ffffff)"/>
 <text x="16.0" y="28.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">The Singapore dollar was steadier than all</text>
 <text x="16.0" y="49.0" font-size="16" fill="var(--fig-ink,#0f1d2e)" font-weight="600">ten others, Hong Kong's peg included</text>
 <text x="162.0" y="94.0" text-anchor="end" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">Singapore dollar</text>
@@ -33,9 +33,4 @@
 <line x1="170" x2="410" y1="344" y2="344" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
 <text x="170.0" y="362.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">0</text>
 <text x="410.0" y="362.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">3</text>
-<text x="16.0" y="388.0" font-size="14" fill="var(--fig-ink-3,#55667a)">How to read: each bar is how much a currency's value</text>
-<text x="16.0" y="407.0" font-size="14" fill="var(--fig-ink-3,#55667a)">against its trading partners (BIS broad index)</text>
-<text x="16.0" y="426.0" font-size="14" fill="var(--fig-ink-3,#55667a)">typically moved in a month, August 2005 on, in per</text>
-<text x="16.0" y="445.0" font-size="14" fill="var(--fig-ink-3,#55667a)">cent. Shorter is steadier; the Singapore dollar is in</text>
-<text x="16.0" y="464.0" font-size="14" fill="var(--fig-ink-3,#55667a)">blue.</text>
 </svg>

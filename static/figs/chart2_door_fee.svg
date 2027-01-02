@@ -34,9 +34,9 @@
 <text x="360.9" y="336.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2018</text>
 <line x1="60" y1="138.1" x2="376" y2="138.1" stroke="var(--fig-ink,#0f1d2e)" stroke-width="1.5"/>
 <line x1="60" y1="157.6" x2="376" y2="157.6" stroke="var(--fig-ink,#0f1d2e)" stroke-width="1.5"/>
-<text x="380.0" y="136.1" font-size="14" fill="var(--fig-ink-2,#33475c)">cheapest 7:</text>
+<text x="380.0" y="136.1" font-size="14" fill="var(--fig-ink-2,#33475c)">Cheapest 7:</text>
 <text x="380.0" y="152.1" font-size="14" fill="var(--fig-ink,#0f1d2e)" font-weight="600">19,772 km</text>
-<text x="380.0" y="179.6" font-size="14" fill="var(--fig-ink-2,#33475c)">dearest 7:</text>
+<text x="380.0" y="179.6" font-size="14" fill="var(--fig-ink-2,#33475c)">Dearest 7:</text>
 <text x="380.0" y="195.6" font-size="14" fill="var(--fig-subject,#0048b1)" font-weight="600">17,600 km</text>
 <text x="12.0" y="360.0" font-size="14" fill="var(--fig-ink-3,#55667a)">The dear years all fall in 2011-2017, so the gap</text>
 <text x="12.0" y="378.0" font-size="14" fill="var(--fig-ink-3,#55667a)">also runs with time. Source: LTA, SingStat.</text>
