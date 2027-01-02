@@ -1,0 +1,13 @@
+/* The bets under the title and at their answers (bet_row.html, bet.html, 28 December 2026; rows, 30 December).
+   The pillars are the deck's (zz-system.css), drawn large enough that held, failed and void are told apart on a phone. */
+.bet-row { max-width: 560px; margin: calc(var(--s5) + var(--s4)) 0 var(--s6); }
+.bet-row ol { margin: 0; padding: 0; border-top: var(--rule-strong); list-style: none; }
+.bet-row li { margin: 0; border-bottom: var(--rule); }
+.bet-row a { display: grid; grid-template-columns: 16px minmax(0, 1fr) max-content; align-items: center; gap: 0 var(--s4); min-height: 56px; padding: var(--s2) 0; font-family: var(--font-sans); font-size: 1rem; line-height: 1.35; color: var(--ink); text-decoration: none; }
+.bet-row .deck { --pw: 14px; --ph: 28px; --slab: 3px; --pg: 4px; margin: 0; color: var(--ink); }
+.bet-row-name { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.bet-row strong { font-weight: 600; }
+.bet-row a:hover .bet-row-name, .bet-row a:focus-visible .bet-row-name { color: var(--accent); text-decoration-thickness: 2px; }
+.bet-mark { display: flex; align-items: flex-end; gap: var(--s2); margin: var(--s5) 0 var(--s2); font-family: var(--font-sans); font-size: var(--fs-meta); line-height: 1.4; color: var(--ink-2); scroll-margin-top: calc(var(--band-h) + var(--s4)); }
+.bet-mark strong { color: var(--ink); }
+.bet-mark .deck { --pw: 12px; --ph: 22px; --slab: 3px; --pg: 4px; flex: none; margin: 0; color: var(--ink); }

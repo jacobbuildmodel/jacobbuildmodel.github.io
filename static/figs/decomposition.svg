@@ -4,7 +4,7 @@
 <line x1="89.8" y1="96" x2="89.8" y2="104" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
 <text x="89.8" y="124" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)" font-variant-numeric="tabular-nums">-50%</text>
 <line x1="139.0" y1="96" x2="139.0" y2="104" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
-<text x="139.0" y="124" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)" font-variant-numeric="tabular-nums">+0%</text>
+<text x="139.0" y="124" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)" font-variant-numeric="tabular-nums">0%</text>
 <line x1="188.2" y1="96" x2="188.2" y2="104" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
 <text x="188.2" y="124" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)" font-variant-numeric="tabular-nums">+50%</text>
 <line x1="237.3" y1="96" x2="237.3" y2="104" stroke="var(--fig-ink-3,#55667a)" stroke-width="1"/>
@@ -21,9 +21,9 @@
 <circle cx="125.6" cy="100" r="7" fill="var(--fig-surface,#ffffff)" stroke="var(--fig-context,#667587)" stroke-width="2.6"/>
 <circle cx="421.2" cy="100" r="8.5" fill="var(--fig-subject,#0048b1)"/>
 <text x="125.6" y="54" text-anchor="middle" font-size="16" fill="var(--fig-ink-2,#33475c)" font-weight="600">-13.6%</text>
-<text x="125.6" y="34" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">what the extra certificates predict</text>
+<text x="125.6" y="34" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">What the extra certificates predict</text>
 <text x="421.2" y="54" text-anchor="end" font-size="22" fill="var(--fig-subject,#0048b1)" font-weight="700">+287%</text>
-<text x="421.2" y="32" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">what happened</text>
+<text x="421.2" y="32" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">What happened</text>
 <text x="80" y="182" font-size="14" fill="var(--fig-ink-3,#55667a)">Category A average premium, 2010 to 2026.</text>
 <text x="80" y="198" font-size="14" fill="var(--fig-ink-3,#55667a)">One axis and no break, so the distance between the</text>
 <text x="80" y="214" font-size="14" fill="var(--fig-ink-3,#55667a)">two dots is the finding.</text>

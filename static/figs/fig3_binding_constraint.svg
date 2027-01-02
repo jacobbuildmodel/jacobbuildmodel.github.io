@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="100%" role="img" aria-label="Line chart in Singapore dollars, 2019 to 2025, on one axis, for a buyer at the 20th percentile of household income. One line is the loan-to-value cap on the loan. The other is the purchase price less grants. The loan is whichever is lower. In 2019 the price less grants is lower, so grants set the loan. By 2025 the cap is lower, so the cap sets the loan and an extra dollar of grant no longer reduces it." preserveAspectRatio="xMidYMid meet" class="fig viz">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 30 480 310" width="100%" role="img" aria-label="Line chart in Singapore dollars, 2019 to 2025, on one axis, for a buyer at the 20th percentile of household income. One line is the loan-to-value cap on the loan. The other is the purchase price less grants. The loan is whichever is lower. In 2019 the price less grants is lower, so grants set the loan. By 2025 the cap is lower, so the cap sets the loan and an extra dollar of grant no longer reduces it." preserveAspectRatio="xMidYMid meet" class="fig viz">
 <title>Which constraint sets the loan</title>
 <desc>The loan is the lower of the two lines. They swap over inside the window.</desc>
 
@@ -22,10 +22,6 @@
 <text class="ax" x="338.0" y="314.0" text-anchor="middle">2025</text>
 <path d="M 60.0 122.3 L 106.3 117.1 L 152.7 97.7 L 199.0 87.0 L 245.3 84.4 L 291.7 67.9 L 338.0 67.4" fill="none" stroke="var(--fig-subject-2,#33475c)" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 60.0 152.7 L 106.3 149.3 L 152.7 125.4 L 199.0 100.1 L 245.3 93.3 L 291.7 72.7 L 338.0 60.3" fill="none" stroke="var(--fig-subject,#951a0f)" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="338.0" cy="82.8" r="4" fill="var(--fig-subject-2,#33475c)" stroke="var(--fig-surface,#ffffff)" stroke-width="2"/><text class="lbl" x="348.0" y="86.8" fill="var(--fig-subject-2,#33475c)">LTV cap</text><text class="note" x="348.0" y="102.8">480,118</text>
-<circle cx="338.0" cy="44.8" r="4" fill="var(--fig-subject,#951a0f)" stroke="var(--fig-surface,#ffffff)" stroke-width="2"/><text class="lbl" x="348.0" y="48.8" fill="var(--fig-subject,#951a0f)">price - grants</text><text class="note" x="348.0" y="64.8">495,157</text>
-<rect x="8.0" y="8.0" width="10" height="10" rx="2" fill="var(--fig-subject,#951a0f)"/>
-<text class="ax" x="24.0" y="18.0">Price less grants</text>
-<rect x="8.0" y="28.0" width="10" height="10" rx="2" fill="var(--fig-subject-2,#33475c)"/>
-<text class="ax" x="24.0" y="38.0">Loan-to-value cap</text>
+<circle cx="338.0" cy="82.8" r="4" fill="var(--fig-subject-2,#33475c)" stroke="var(--fig-surface,#ffffff)" stroke-width="2"/><text class="lbl" x="348.0" y="86.8" fill="var(--fig-subject-2,#33475c)">Loan-to-value cap</text><text class="note" x="348.0" y="102.8">480,118</text>
+<circle cx="338.0" cy="44.8" r="4" fill="var(--fig-subject,#951a0f)" stroke="var(--fig-surface,#ffffff)" stroke-width="2"/><text class="lbl" x="348.0" y="48.8" fill="var(--fig-subject,#951a0f)">Price less grants</text><text class="note" x="348.0" y="64.8">495,157</text>
 </svg>
