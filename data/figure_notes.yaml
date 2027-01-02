@@ -12,6 +12,10 @@
 
 economics:
   "2026-12-12":
+    reading:
+      "/figs/cdc_chart1_launches.svg":
+        short: "Filled dots: the five launches. Open dots: the same months in earlier years."
+        full: "Filled dots: each launch, the change in hawker prices against restaurant prices from the month before to the month after, less the usual change for those months. Open dots: the same months in each earlier year: 2005 to 2020 for December, 2005 to 2021 for May and June."
     changelog:
       - "1 January 2027: a line added under the bets says that AI suggested the four confidences and Jacob adopted them before the data was opened, and a line above My view says that he approved the wording (see Corrections); no number, bet or result changed."
       - "28 December 2026: the day the data was opened corrected from 9 to 5 December 2026, and a dead link replaced (see Corrections); no number, bet or result changed."
@@ -51,6 +55,7 @@ economics:
       "/figs/gap_distribution.svg": "Source: LTA, COE bidding results, via data.gov.sg, January 2010 to July 2026. Note: premiums in Singapore dollars, not adjusted for inflation."
   "2026-09-05":
     changelog:
+      - "3 January 2027: the closing verdict and other statements corrected after a rebuild from the raw file, and the title says its range is of yearly averages (see Corrections); no main result changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
       - "26 December 2026: the publication day printed on this page corrected from 5 September to 7 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: the three places that say the premium nearly quadrupled now name the years compared, 2010 and 2026 to August, the summary gives the win rate in the same two years, one sentence no longer gives a cause, and a claim about the length of the queue is cut (see Corrections); no result changed."
@@ -82,6 +87,7 @@ economics:
       "/figs/fig3-still-prices.svg": "Source: Department of Statistics Singapore, Consumer Price Index (CPI), 2024 As Base Year, Monthly, via data.gov.sg, 2010 to 2026."
   "2026-09-12":
     changelog:
+      - "3 January 2027: statements on motorcycle bids, car bids, one correlation and the choice of years corrected after a rebuild from the raw file (see Corrections); no main result changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
       - "26 December 2026: the publication day printed on this page corrected from 12 September to 13 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: the summary now sets motorcycles against cars over the same months, 14% below the 2022 peak and not 17%, one sentence names the years its average covers, three sentences and a heading say that records are by yearly average, and one paragraph no longer says that demand outran the quota (see Corrections); no result changed."
@@ -125,6 +131,7 @@ economics:
       "/figs/chart2_breakeven_by_start_year.svg": "Source: MAS, SORA and SGS yields, monthly, via data.gov.sg; CPF Board, CPF Interest Rates history, and HDB, Interest Rate for HDB Housing Loan; loan start years 2010 to 2025. Note: a fixed S$400,000 principal over 25 years."
   "2026-10-17":
     changelog:
+      - "3 January 2027: the line on reproduction now names a separate script that prints two figures (see Corrections); no number changed."
       - "27 December 2026: seven more statements corrected, on the road-length file, the mileage figures, the hire-car count, expressway speed and what was seen before the seal; others now say no more than the record shows; the verdict's rule, an unscored check and LTA's own speed measure added; the title, one heading, the picture's words, the first chart's title and one label reworded; a dated note added beside the sealed page (see Corrections); no result changed."
       - "27 December 2026: two statements corrected: records of ERP rates from before mid-2018 do exist, and that half of the case for COE was not tested, not untestable; the summary and opening now say how far peak speeds moved (see Corrections); no result changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
@@ -137,10 +144,41 @@ economics:
       "/figs/chart1_speed_vs_band.svg": "Source: LTA, Average Speed During Peak Hours, 2004-2025, and Annual Motor Vehicle Population by Vehicle Type and Length of Roads (Lane-Kilometres), 2005-2017, via data.gov.sg; target bands from the Ministry of Transport."
       "/figs/chart2_door_fee.svg": "Source: LTA, Average Annual Kilometres Travelled Per Vehicle, via data.gov.sg, 2005-2018; SingStat, Motor Vehicle Quota, Quota Premium And Prevailing Quota Premium, Monthly."
   "2026-11-14":
+    # What stands under a chart: short, always shown; full, the chart's original note, behind a tap (tools/phone_cut.py, 28 December 2026).
+    reading:
+      "/figs/sgd_chart1_split.svg":
+        facts:
+          - lead: "S$1 in late 2025 bought 49.5% more yen."
+            text: "Mostly the yen falling."
+          - lead: "It bought 5% more ringgit."
+            text: "Both rose; the Singapore dollar rose more."
+        short: "Quarter averages. Source: BIS broad nominal index; MAS exchange rates."
+        tap: "Month by month, and how the figures fit together"
+        chart: "/figs/sgd_chart1b_monthly.svg"
+        full: "Each column runs from the average of January to March 2021 to the average of October to December 2025, and the figures beside the lines are those same averages. Trading partners: the BIS broad nominal index, 64 economies. The moves compound, so they do not add up: the rise against the yen is the Singapore dollar's rise, the yen's fall and a small remainder that neither explains."
+      "/figs/sgd_chart4_rolling.svg":
+        short: "Each point is one five-year window, placed where it ends. The windows overlap: only four fit end to end."
+        full: "Each point is one five-year window, placed at the month it ends; windows start every three months from August 2005, and each end is a three-month average. The windows overlap: only four five-year stretches fit end to end without overlapping. Blue: the Singapore dollar's rise against its trading partners, as a share of its rise against the yen. Grey: the yen's fall against its trading partners, as a share of the same rise. The shares are of log changes; with the remainder they add to 100. The dashed line marks half. Shaded: windows in which the Singapore dollar did not rise against the yen, where no share is defined. Where the rise was tiny the shares run past the scale and are drawn at its edge, -50 or 150."
+      "/figs/sgd_chart3_path.svg":
+        short: "Middle row, after each decision: a bar up when MAS set its band to rise, down when it was lowered or set to fall, a dot when it was held flat."
+        full: "Top, the Singapore dollar's broad index, January 2001 = 100. Middle, MAS's setting after each decision: a bar up when the band was set to rise (taller when MAS also lifted the whole band), down when it was lowered or set to fall, a dot when it was held flat. Bottom, Singapore's GDP growth, year on year, in per cent, averaged over each stretch between decisions. Read along each stretch: the test asked whether faster climbs in the index lined up with taller MAS bars more than with higher growth. Inflation, not drawn, lined up with the path about as well as MAS's decisions did."
+      "/figs/sgd_chart2_steady.svg":
+        short: "How much each currency's value against its trading partners (BIS broad nominal index) typically moved in a month, August 2005 on. Shorter is steadier."
     changelog:
+      - "3 January 2027: the first chart redrawn as three columns from one zero line and moved above the opening, with the two exchange rates in words under it and the monthly lines behind a tap; long notes moved out of the drawings (see Corrections); no number changed."
       - "27 December 2026: the opening shortened to put the answer first (see Corrections); no number changed."
       - "20 November 2026: moved to the project layout, with the sealed open-question page printed inside it; nine review marks gathered into one note (see Corrections); no result changed."
   "2026-10-31":
+    reading:
+      "/figs/pwm_chart1_gap.svg":
+        short: "One dot for each June: pay at the one-in-four mark, in per cent above or below jobs with no ladder. Compare the Before band with the After band."
+        full: "Each panel is one covered job: how far its pay at the one-in-four mark (the 25th percentile of gross pay: a quarter of workers earned this or less) sat above or below the same mark in jobs with no ladder, in per cent, one dot per June. Dark bands: the years compared, before and after the ladder. Pale band: the transition, left out. Dashed box: 2020-21, left out. Dashed lines: the before and after averages; look for the step between the dark bands. Grey panels failed the design test, so their step is not read: security guards were already gaining before their ladder; for cleaners, four years are too few to tell."
+      "/figs/pwm_chart2_pace.svg":
+        short: "Solid: jobs with no ladder until 2022, at the one-in-four mark. Dashed: the median worker. Change from the 2010-12 average, in per cent."
+        full: "Solid line: pay at the one-in-four mark (the 25th percentile of gross pay) in the jobs that had no ladder until 2022. Dashed line: the median worker's income. Both show the change from their 2010-12 average, in per cent. Shaded: the start (2010-12) and end (2017-19) years compared. A solid line that ends below the dashed one fell behind; the bet failed if the gap at the end reached about 5 per cent."
+      "/figs/pwm_chart3_rung.svg":
+        short: "Basic pay at the one-in-four mark as a share of the ladder's entry wage. A dot under the dashed line, 97 per cent, would have failed the bet."
+        full: "Each panel is one covered job: its basic pay at the one-in-four mark (the 25th percentile: a quarter of workers earned this or less), as a share of the ladder's entry rung in force on 1 June, one dot per year compared. Solid line: 100 per cent, pay exactly at the rung. Dashed line: 97 per cent; a dot below it would have failed the bet."
     changelog:
       - "1 January 2027: the line above My view now says that Jacob approved the wording, not that the words are his own (see Corrections); no number, result or word of the view changed."
       - "28 December 2026: the fourth bet's line given as sealed, 97 per cent of the entry wage (see Corrections); no result changed."

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="100%" role="img" aria-label="Line chart in Singapore dollars a month, 2013 to 2025, on one axis. A rising line is median monthly household income from work excluding employer CPF contributions. A flat horizontal line at 9,000 dollars is the Enhanced CPF Housing Grant income ceiling, unchanged since 2019. The income line crosses the ceiling in 2022.1 and is 10591 dollars by 2025." preserveAspectRatio="xMidYMid meet" class="fig viz">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 30 480 310" width="100%" role="img" aria-label="Line chart in Singapore dollars a month, 2013 to 2025, on one axis. A rising line is median monthly household income from work excluding employer CPF contributions. A flat horizontal line at 9,000 dollars is the Enhanced CPF Housing Grant income ceiling, unchanged since 2019. The income line crosses the ceiling in 2022.1 and is 10591 dollars by 2025." preserveAspectRatio="xMidYMid meet" class="fig viz">
 <title>Median income against the frozen grant ceiling</title>
 <desc>The ceiling has not moved since 2019. Incomes have.</desc>
 
@@ -20,13 +20,9 @@
 <text class="ax" x="245.3" y="314.0" text-anchor="middle">2021</text>
 <text class="ax" x="338.0" y="314.0" text-anchor="middle">2025</text>
 <line x1="60.0" y1="117.0" x2="338.0" y2="117.0" stroke="var(--fig-subject-2,#33475c)" stroke-width="2"/>
-<circle cx="338.0" cy="117.0" r="4" fill="var(--fig-subject-2,#33475c)" stroke="var(--fig-surface,#ffffff)" stroke-width="2"/><text class="lbl" x="348.0" y="121.0" fill="var(--fig-subject-2,#33475c)">9,000 ceiling</text><text class="note" x="348.0" y="137.0">frozen since 2019</text>
+<circle cx="338.0" cy="117.0" r="4" fill="var(--fig-subject-2,#33475c)" stroke="var(--fig-surface,#ffffff)" stroke-width="2"/><text class="lbl" x="348.0" y="121.0" fill="var(--fig-subject-2,#33475c)">Grant ceiling 9,000</text><text class="note" x="348.0" y="137.0">Frozen since 2019</text>
 <path d="M 60.0 156.3 L 83.2 148.5 L 106.3 144.1 L 129.5 140.8 L 152.7 137.5 L 175.8 133.3 L 199.0 130.1 L 222.2 134.9 L 245.3 128.4 L 268.5 118.9 L 291.7 104.3 L 314.8 97.4 L 338.0 85.7" fill="none" stroke="var(--fig-subject,#951a0f)" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="338.0" cy="85.7" r="4" fill="var(--fig-subject,#951a0f)" stroke="var(--fig-surface,#ffffff)" stroke-width="2"/><text class="lbl" x="348.0" y="89.7" fill="var(--fig-subject,#951a0f)">10,591</text><text class="note" x="348.0" y="105.7">median income</text>
+<circle cx="338.0" cy="85.7" r="4" fill="var(--fig-subject,#951a0f)" stroke="var(--fig-surface,#ffffff)" stroke-width="2"/><text class="lbl" x="348.0" y="89.7" fill="var(--fig-subject,#951a0f)">10,591</text><text class="note" x="348.0" y="105.7">Median income</text>
 <circle cx="271.5" cy="117.0" r="5" fill="none" stroke="var(--fig-ink,#0f1d2e)" stroke-width="2"/>
-<text class="note" x="276.0" y="103.0" text-anchor="end">crosses 2022.1</text>
-<rect x="8.0" y="8.0" width="10" height="10" rx="2" fill="var(--fig-subject,#951a0f)"/>
-<text class="ax" x="24.0" y="18.0">Median household income</text>
-<rect x="8.0" y="28.0" width="10" height="10" rx="2" fill="var(--fig-subject-2,#33475c)"/>
-<text class="ax" x="24.0" y="38.0">Enhanced CPF Housing Grant ceiling</text>
+<text class="note" x="276.0" y="103.0" text-anchor="end">Crosses 2022.1</text>
 </svg>
