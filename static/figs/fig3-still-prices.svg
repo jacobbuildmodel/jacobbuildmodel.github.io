@@ -3,7 +3,7 @@
   <line class="grid" stroke="var(--fig-rule,#cfd7e1)" x1="46" y1="212.3" x2="464" y2="212.3"/>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="38" y="216.3" text-anchor="end" font-variant-numeric="tabular-nums">-0.2</text>
   <line class="grid" stroke="var(--fig-rule,#cfd7e1)" x1="46" y1="180.6" x2="464" y2="180.6"/>
-  <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="38" y="184.6" text-anchor="end" font-variant-numeric="tabular-nums">+0.0</text>
+  <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="38" y="184.6" text-anchor="end" font-variant-numeric="tabular-nums">0.0</text>
   <line class="grid" stroke="var(--fig-rule,#cfd7e1)" x1="46" y1="149.0" x2="464" y2="149.0"/>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="38" y="153.0" text-anchor="end" font-variant-numeric="tabular-nums">+0.2</text>
   <line class="grid" stroke="var(--fig-rule,#cfd7e1)" x1="46" y1="117.3" x2="464" y2="117.3"/>
@@ -41,7 +41,7 @@
   <rect class="ctx" fill="var(--fig-context,#667587)" x="419.5" y="180.6" width="15.2" height="5.4"/>
   <rect class="ctx" fill="var(--fig-context,#667587)" x="444.1" y="180.6" width="15.2" height="1.4"/>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="451.7" y="256" text-anchor="middle">26</text>
-  <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="46" y="16">median excess January move in log points,</text>
+  <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="46" y="16">Median excess January move in log points,</text>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="46" y="34">the prices that otherwise hold still</text>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="46" y="288">The other Januaries average -0.01.</text>
   <text class="lbl mut" fill="var(--fig-ink-3,#55667a)" x="46" y="306">The two GST years are +0.68 and +0.45.</text>

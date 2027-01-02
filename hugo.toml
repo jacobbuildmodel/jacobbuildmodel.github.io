@@ -101,14 +101,14 @@ disableKinds = ["taxonomy", "term"]
   #   byline    the tagline in the masthead band on every page (header.html)
   #   heading   the home page's heading: his words of 28 Oct 2026, the first sentence
   #             of the old promise
-  #   why       why economics, in his own words (16 Nov 2026, as he fixed them on 18 Nov 2026); printed on the home page under "Next"
-  #             by the welcome-why shortcode
+  #   why       why economics: the first part of his sentence of 16 Nov 2026, cut by him on 2 Jan 2027 and not reworded;
+  #             printed on the home page straight under the heading
   # The identity and method lines left the home page, and this file, with Jacob's look choice L6 (option A,
   # 2 Dec 2026): the home page now shows three projects instead.
   [params.welcome]
     byline   = "Jacob Ong's economics projects"
     heading  = "Singapore's favourite arguments, tested with public data."
-    why      = "I love economics because it gives me a structured, ever-changing way to solve real problems with data, test which fixes actually work for real people, and show the evidence, to myself and to anyone arguing from gut feeling."
+    why      = "I love economics because it gives me a structured, ever-changing way to solve real problems with data."
 
     # What I do: Jacob's own executive summary of his three systems, word for word (22 Nov 2026: "this is the
     # exact executive level summary for people who want to know what i do"); spelling fixed only.
