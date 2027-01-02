@@ -14,7 +14,7 @@
  "gap_distribution.svg": "b3b77523fed860eb497a6db313a2c9031cfe0b6653ee3360c4820528756e90d5",
  "indexed.svg": "b2897f0a12ce92a2a933ae7e6c2422d4ce1ba883d7b90f38cafc9f07b8445720",
  "mechanism.svg": "376fe971afb3d8f58c51d6bd4b96a930f40bdca6089b9680f6df2c0eea82bad8",
- "moto_vs_car.svg": "e4fb34746a5c9839321d546083dc6b8aa73de57061a5032314096bc448ee3068",
+ "moto_vs_car.svg": "9e4f538750c5b9a888bf46560e3f658ad4ecd800d7ccc2d10ad7bca58a3518d3",
  "pwm_chart1_gap.svg": "224c1bd76ff4efdc3dad9f7689c53152ddb955966d5ada09aa372ce00effefe4",
  "pwm_chart2_pace.svg": "b967f9b576731b08ec855e6c7c88a4419fcda65d519570bc559c6fec7c72fa75",
  "pwm_chart3_rung.svg": "c5b6e96921ac0bf61f0b61b60ba4bcafbc3d418341bd120f104acc15a3860444",
@@ -22,5 +22,5 @@
  "sgd_chart2_steady.svg": "363372334eccc6fcc9a35e213c03ef9f3ed92b3ca401fdc722f86736cbdfc1e4",
  "sgd_chart3_path.svg": "c367d949e2d95bdee38645840bc448aa532a45c5042b8ba854180abc5af17232",
  "sgd_chart4_rolling.svg": "05c74f60962afa268e153c5536434d41f03fd48cc7a08cf89c2be64508b56e24",
- "winrate.svg": "c7b83d2f350b3672e218b4f5af2fe27d2d5fac1e35d21080177dd8b7d135165e"
+ "winrate.svg": "4d6ca06f223e3acd8055057e1c073e153eb19a2baf57f1126ee02e6fc744bd31"
 }
