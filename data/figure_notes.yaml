@@ -55,6 +55,7 @@ economics:
       "/figs/gap_distribution.svg": "Source: LTA, COE bidding results, via data.gov.sg, January 2010 to July 2026. Note: premiums in Singapore dollars, not adjusted for inflation."
   "2026-09-05":
     changelog:
+      - "3 January 2027: the closing verdict and other statements corrected after a rebuild from the raw file, and the title says its range is of yearly averages (see Corrections); no main result changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
       - "26 December 2026: the publication day printed on this page corrected from 5 September to 7 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: the three places that say the premium nearly quadrupled now name the years compared, 2010 and 2026 to August, the summary gives the win rate in the same two years, one sentence no longer gives a cause, and a claim about the length of the queue is cut (see Corrections); no result changed."
@@ -86,6 +87,7 @@ economics:
       "/figs/fig3-still-prices.svg": "Source: Department of Statistics Singapore, Consumer Price Index (CPI), 2024 As Base Year, Monthly, via data.gov.sg, 2010 to 2026."
   "2026-09-12":
     changelog:
+      - "3 January 2027: statements on motorcycle bids, car bids, one correlation and the choice of years corrected after a rebuild from the raw file (see Corrections); no main result changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
       - "26 December 2026: the publication day printed on this page corrected from 12 September to 13 September 2026, the first day a reader could open it (see Corrections); no result changed."
       - "23 December 2026: the summary now sets motorcycles against cars over the same months, 14% below the 2022 peak and not 17%, one sentence names the years its average covers, three sentences and a heading say that records are by yearly average, and one paragraph no longer says that demand outran the quota (see Corrections); no result changed."
@@ -129,6 +131,7 @@ economics:
       "/figs/chart2_breakeven_by_start_year.svg": "Source: MAS, SORA and SGS yields, monthly, via data.gov.sg; CPF Board, CPF Interest Rates history, and HDB, Interest Rate for HDB Housing Loan; loan start years 2010 to 2025. Note: a fixed S$400,000 principal over 25 years."
   "2026-10-17":
     changelog:
+      - "3 January 2027: the line on reproduction now names a separate script that prints two figures (see Corrections); no number changed."
       - "27 December 2026: seven more statements corrected, on the road-length file, the mileage figures, the hire-car count, expressway speed and what was seen before the seal; others now say no more than the record shows; the verdict's rule, an unscored check and LTA's own speed measure added; the title, one heading, the picture's words, the first chart's title and one label reworded; a dated note added beside the sealed page (see Corrections); no result changed."
       - "27 December 2026: two statements corrected: records of ERP rates from before mid-2018 do exist, and that half of the case for COE was not tested, not untestable; the summary and opening now say how far peak speeds moved (see Corrections); no result changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
@@ -162,10 +165,7 @@ economics:
       "/figs/sgd_chart2_steady.svg":
         short: "How much each currency's value against its trading partners (BIS broad nominal index) typically moved in a month, August 2005 on. Shorter is steadier."
     changelog:
-      # On the merge day: put the date in place of MERGE-DAY, uncomment the line below, and put the entry after it at the top of
-      # "Presentation" in content/corrections.md. Then delete this note.
-      # - "MERGE-DAY: the first chart redrawn as three columns from one zero line, with the two exchange rates in words under it and the monthly lines behind a tap; long notes moved out of the drawings (see Corrections); no number changed."
-      #   - **MERGE-DAY.** Charts redrawn on eleven projects, so that they can be read on a phone. On [the Singapore dollar](/economics/2026-11-14/), the first chart is now three columns from one zero line, and the monthly lines are behind a tap. On the others, long notes moved from the drawing to the text under it, and labels were shortened. Numbers changed: none.
+      - "3 January 2027: the first chart redrawn as three columns from one zero line and moved above the opening, with the two exchange rates in words under it and the monthly lines behind a tap; long notes moved out of the drawings (see Corrections); no number changed."
       - "27 December 2026: the opening shortened to put the answer first (see Corrections); no number changed."
       - "20 November 2026: moved to the project layout, with the sealed open-question page printed inside it; nine review marks gathered into one note (see Corrections); no result changed."
   "2026-10-31":
