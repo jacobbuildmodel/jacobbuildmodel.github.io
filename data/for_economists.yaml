@@ -84,7 +84,7 @@ economics:
     method: "Design: solve for the break-even spread. The headline output is the REALISED break-even spread, not an assumed one and not a full-tenure one."
     sealed: { text: "17 September 2026.", url: "https://github.com/jacobbuildmodel/hdb-affordability/commit/43bd0a09b1cf8cb6fb0f325310cdfb607f79847b", label: "43bd0a0 (financing: SEAL THESIS.md)" }
     code: { url: "https://github.com/jacobbuildmodel/hdb-affordability/tree/main/financing", label: "hdb-affordability/financing" }
-    rerun: { command: ["rm -rf out figs && ./run_all.sh", "python3 ../10_page_figures.py"] }
+    rerun: { command: ["rm -rf out figs && ./run_all.sh", "python3 10_page_figures.py"] }
     commit: { url: "https://github.com/jacobbuildmodel/hdb-affordability/tree/54871a0de4635e57a4ff9779492eb5a746120043/financing", label: "54871a0", date: "2 January 2027", checked: "3 January 2027", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/hdb-affordability/blob/main/financing/CHECKSUMS.md5", label: "financing/CHECKSUMS.md5" }
@@ -127,7 +127,7 @@ economics:
     data: "SingStat Table Builder M213751, Consumer Price Index (2024 as base year), monthly, index, not seasonally adjusted: nine rows, to October 2026, retrieved 5 December 2026 (saved copies in coe-analysis, cdc/raw)."
     method: "A placebo-month test. The hawker row (hawker centres, food courts, coffee shops and kiosks) is divided by the geometric mean of the rows for restaurants, cafes and pubs and for fast-food restaurants. Its change from the month before each launch to the month after is set against the same calendar months of 2005 to 2021, and the average over the launches against every way of drawing one earlier year per launch."
     sealed: { text: "4 December 2026.", url: "https://github.com/jacobbuildmodel/coe-analysis/commit/8e9d09f6fa3841a438256cd19d97845ffd2cfde1", label: "8e9d09f (cdc: SEAL)" }
-    code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/7a7bd9ea75ecf510960fda27c413d767ef318ce0/cdc", label: "coe-analysis/cdc" }
+    code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/dbcc23af99f331fec65056fb8ea2e3647ac01a9b/cdc", label: "coe-analysis/cdc" }
     rerun: { command: ["python3 -m pip install -r cdc/requirements.txt", "bash cdc/run_all.sh", "python3 cdc/15_exploratory_range.py", "python3 cdc/13_results.py", "python3 13_page_figures.py"] }
     commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/dbcc23af99f331fec65056fb8ea2e3647ac01a9b/cdc", label: "dbcc23a", date: "2 January 2027", checked: "3 January 2027", scope: "repository" }
     check:
