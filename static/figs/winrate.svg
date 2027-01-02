@@ -11,7 +11,7 @@
 <line x1="54" y1="32.0" x2="350" y2="32.0" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
 <text x="46" y="37.0" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)" font-variant-numeric="tabular-nums">100%</text>
 <rect x="54" y="74.1" width="296" height="35.6" fill="var(--fig-context,#667587)" opacity="0.13"/>
-<text x="344" y="65.1" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">Every year sits inside this band</text>
+<text x="344" y="65.1" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">Yearly averages sit inside this band</text>
 <text x="54.0" y="220" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2010</text>
 <text x="146.5" y="220" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2015</text>
 <text x="239.0" y="220" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2020</text>
