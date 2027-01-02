@@ -162,6 +162,10 @@ economics:
       "/figs/sgd_chart2_steady.svg":
         short: "How much each currency's value against its trading partners (BIS broad nominal index) typically moved in a month, August 2005 on. Shorter is steadier."
     changelog:
+      # On the merge day: put the date in place of MERGE-DAY, uncomment the line below, and put the entry after it at the top of
+      # "Presentation" in content/corrections.md. Then delete this note.
+      # - "MERGE-DAY: the first chart redrawn as three columns from one zero line, with the two exchange rates in words under it and the monthly lines behind a tap; long notes moved out of the drawings (see Corrections); no number changed."
+      #   - **MERGE-DAY.** Charts redrawn on eleven projects, so that they can be read on a phone. On [the Singapore dollar](/economics/2026-11-14/), the first chart is now three columns from one zero line, and the monthly lines are behind a tap. On the others, long notes moved from the drawing to the text under it, and labels were shortened. Numbers changed: none.
       - "27 December 2026: the opening shortened to put the answer first (see Corrections); no number changed."
       - "20 November 2026: moved to the project layout, with the sealed open-question page printed inside it; nine review marks gathered into one note (see Corrections); no result changed."
   "2026-10-31":
