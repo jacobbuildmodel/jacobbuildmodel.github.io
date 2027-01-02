@@ -259,12 +259,19 @@ so the arithmetic can be repeated.
 {{< aside title="Replication" >}}
 Every piece links to a directory containing the raw file as downloaded, the cleaning script
 with its corrections, the analysis scripts in the order they run, and the exact
-specifications reported. Running them in order reproduces the figures in the piece.
+specifications reported. Running them in order reproduces the figures in the piece, with two
+known exceptions.
+
+On [COE timing](/economics/2026-08-29/), no script prints the fixed rule's result in the five
+new months alone, its saving averaged month by month, or the forecast's score without tied
+months, all added on 1 January 2027. On [COE quota](/economics/2026-08-22/), none prints the
+p-values in the table of estimates by era. The data for all of them is in the repository.
 
 On [HDB affordability](/economics/2026-09-19/), the results file is still the first version's;
 the corrected figures come from `09_correction_2013.py`. On
-[the wage ladders](/economics/2026-10-31/), the figures added on 27 December 2026 come from
-`16_later_checks.py`. Both scripts were written on 28 December 2026, after the results were known.
+[the wage ladders](/economics/2026-10-31/), most of the figures added on 27 December 2026 come from
+`16_later_checks.py`. Both scripts were written between 28 and 30 December 2026, after the
+results were known.
 {{< /aside >}}
 
 ## Two market models
