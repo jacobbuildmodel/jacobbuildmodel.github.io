@@ -31,14 +31,14 @@
 <text x="41.0" y="205" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">-24%</text>
 <text x="107.3" y="205" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">-16%</text>
 <text x="173.7" y="205" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">-8%</text>
-<text x="240.0" y="205" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">+0%</text>
+<text x="240.0" y="205" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">0%</text>
 <text x="306.3" y="205" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">+8%</text>
 <text x="372.7" y="205" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">+16%</text>
 <text x="439.0" y="205" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">+24%</text>
 <line x1="245.0" y1="34" x2="245.0" y2="185" stroke="var(--fig-subject,#0048b1)" stroke-width="2"/>
-<text x="252.0" y="30" font-size="14" fill="var(--fig-subject,#0048b1)" font-weight="600">mean +0.61%</text>
+<text x="252.0" y="30" font-size="14" fill="var(--fig-subject,#0048b1)" font-weight="600">Mean +0.61%</text>
 <line x1="185.0" y1="223" x2="305.0" y2="223" stroke="var(--fig-ink-3,#55667a)" stroke-width="2.5" stroke-linecap="round"/>
-<text x="245.0" y="243" text-anchor="middle" font-size="14" fill="var(--fig-ink-2,#33475c)">one standard deviation, 7.2% either side</text>
+<text x="245.0" y="243" text-anchor="middle" font-size="14" fill="var(--fig-ink-2,#33475c)">One standard deviation, 7.2% either side</text>
 <text x="41" y="265" font-size="14" fill="var(--fig-ink-3,#55667a)">Category A, 196 complete months, January 2010 to July 2026.</text>
 <text x="41" y="281" font-size="14" fill="var(--fig-ink-3,#55667a)">Positive means the second exercise of the month</text>
 <text x="41" y="297" font-size="14" fill="var(--fig-ink-3,#55667a)">cleared higher.</text>

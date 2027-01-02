@@ -2,9 +2,11 @@
    The home page. Start-here PR (Jacob, 26 November 2026): one identity,
    calibrated judgement shown in public, readable in 15 seconds. In order:
      the tagline (site.Params.welcome.heading), unchanged
+     why he does this (site.Params.welcome.why)
      the record in one line (record_line.html), read from the record's
        front matter at build time, and the same numbers as a deck of
        pillars (deck.html)
+     who he is (`intro`). This order is Jacob's, 2 January 2027
      two buttons: The record (/record/), How I work (/process/)
      "Three projects to read first": the three
        work cards (lead_projects.html), nothing typed again
@@ -29,17 +31,23 @@
 <header class="welcome">
   {{- /* An h2: the masthead's wordmark is the home page's one h1 (header.html). */}}
   <h2 class="welcome-title">{{ $w.heading }}</h2>
-  {{- with .Params.intro }}
-  <p class="welcome-intro">{{ . }}</p>
-  {{- else }}{{ errorf "welcome_home.html: content/_index.md needs intro: in its front matter" }}
+  {{- /* Why he does this, before what came of it (Jacob, 30 December 2026: "I want a reader to see how I think, why I do
+         this ... Results are supporting evidence, not the story"). The sentence moved up from "Next"; on 2 January 2027 he cut it after "data" (hugo.toml). */}}
+  {{- with $w.why }}
+  <p class="welcome-why">{{ . }}</p>
+  {{- else }}{{ errorf "welcome_home.html: hugo.toml needs params.welcome.why" }}
   {{- end }}
   {{- partial "record_line.html" . }}
   {{- /* The record line as a picture: one pillar a sealed prediction (deck.html), read from the
          same front matter as the line above it. On a desktop it stands in the right third,
-         which was empty; on a phone it is four short rows under the line. Each row is led by its count and
-         word (look pass, 26 and 27 December 2026). */}}
+         which was empty; on a phone it is four short rows under the line. Each row is led by its count
+         in lit digits and its word (30 December 2026). */}}
   {{- with site.GetPage "/scorecard" }}
-  {{- partial "deck.html" (dict "held" .Params.held "failed" .Params.failed "neither" .Params.neither "void" (.Params.void | default 0) "class" "is-hero" "labels" true) }}
+  {{- partial "deck.html" (dict "held" .Params.held "failed" .Params.failed "neither" .Params.neither "void" (.Params.void | default 0) "class" "is-hero board" "labels" true) }}
+  {{- end }}
+  {{- with .Params.intro }}
+  <p class="welcome-intro">{{ . }}</p>
+  {{- else }}{{ errorf "welcome_home.html: content/_index.md needs intro: in its front matter" }}
   {{- end }}
   <nav class="welcome-buttons" aria-label="Where to start">
     <a class="welcome-button is-first" href="{{ $record.RelPermalink }}">{{ $record.Title }}</a>

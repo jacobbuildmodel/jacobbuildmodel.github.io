@@ -6,6 +6,8 @@
 #     data/open_seals.yaml, or a page has no entry (or an entry no page);
 #   - an entry's body_md5 changed in this PR without a new reason: line;
 #   - the scorecard's front matter breaks sealed == held + failed + neither.
+# scripts/check_sealed_words.py fails it when words printed as sealed on any page are
+# not in the sealed file on GitHub, at the commit data/sealed_words.yaml names.
 # The body hash leaves out the front matter, where the answered: marker goes
 # on publication day, so marking a page answered passes.
 #
@@ -23,6 +25,10 @@ on:
       - 'data/open_seals.yaml'
       - 'content/scorecard.md'
       - 'scripts/check_open_pages.py'
+      - 'content/**'
+      - 'data/sealed_words.yaml'
+      - 'layouts/shortcodes/sealed.html'
+      - 'scripts/check_sealed_words.py'
       - '.github/workflows/open-pages.yml'
 
 jobs:
@@ -40,3 +46,5 @@ jobs:
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
         run: python scripts/check_open_pages.py --base "$BASE"
+      - name: Check sealed words against the sealed files
+        run: python scripts/check_sealed_words.py

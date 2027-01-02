@@ -44,12 +44,12 @@
 <circle cx="433.3" cy="244.7" r="3" fill="var(--fig-subject,#951a0f)" fill-opacity="0.40"/>
 <circle cx="460.0" cy="201.7" r="3" fill="var(--fig-subject,#951a0f)" fill-opacity="0.40"/>
 <text class="lbl" x="70.0" y="46.1" fill="var(--fig-subject,#951a0f)">+2.05</text>
-<text class="note" x="70.0" y="62.1">widest</text>
-<text class="lbl" x="398.7" y="226.1" text-anchor="end" fill="var(--fig-subject,#951a0f)">-0.24</text>
-<text class="note" x="398.7" y="242.1" text-anchor="end">first below zero, every reset</text>
-<rect x="60.0" y="8.0" width="10" height="10" rx="2" fill="var(--fig-subject,#951a0f)"/><text class="ax" x="76.0" y="16.0">R2 realised</text>
+<text class="note" x="70.0" y="62.1">Widest</text>
+<text class="lbl" x="398.7" y="219.1" text-anchor="end" fill="var(--fig-subject,#951a0f)">-0.24</text>
+<text class="note" x="398.7" y="235.1" text-anchor="end">First below zero, every reset</text>
+<rect x="60.0" y="8.0" width="10" height="10" rx="2" fill="var(--fig-subject,#951a0f)"/><text class="ax" x="76.0" y="16.0">Realised</text>
 <rect x="172.0" y="8.0" width="10" height="10" rx="2" fill="var(--fig-subject-2,#33475c)" fill-opacity="0.14" stroke="var(--fig-subject-2,#33475c)" stroke-width="1" stroke-dasharray="2 2"/><text class="ax" x="188.0" y="16.0">Reset range</text>
-<line x1="284.0" y1="13.0" x2="296.0" y2="13.0" stroke="var(--fig-ink,#0f1d2e)" stroke-width="1.2" stroke-dasharray="2 2" stroke-opacity="0.55"/><text class="ax" x="302.0" y="16.0">threshold 1.0</text>
+<line x1="284.0" y1="13.0" x2="296.0" y2="13.0" stroke="var(--fig-ink,#0f1d2e)" stroke-width="1.2" stroke-dasharray="2 2" stroke-opacity="0.55"/><text class="ax" x="302.0" y="16.0">Threshold 1.0</text>
 <text class="note" x="60.0" y="316.0">Realised to 2026-07. S$400,000 over 25 years.</text>
 <text class="note" x="60.0" y="332.0">2024 and 2025 dimmed: under 36 months realised.</text>
 </svg>

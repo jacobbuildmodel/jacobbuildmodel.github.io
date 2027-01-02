@@ -28,8 +28,7 @@ head never gets tested. Reasoning published under your own name, with the falsif
 attached, does.
 
 Every piece publishes its data and its code, so anyone can rebuild the figures and
-check whether I got it right. Two pieces still have figures missing from their code;
-[How I work](/process/) names them.
+check whether I got it right.
 
 ## Background
 

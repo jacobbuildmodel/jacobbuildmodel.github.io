@@ -1,0 +1,12 @@
+/* The lit panel (digits.html), from Jacob's mock-up of 30 December 2026. Dark in both themes, so the sign looks the
+   same everywhere. A failure is lit exactly as brightly as a success; no red, no green, no glow. */
+:root { --board: #0f1d2e; --lit: #b9d6ff; --unlit: #24374d; }
+.digits { display: inline-flex; gap: 4px; }
+.digits svg { display: block; width: auto; height: 30px; margin: 0; }
+.digits path { fill: var(--unlit); }
+.digits .is-lit { fill: var(--lit); }
+.board { background: var(--board); border-radius: 4px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+/* On a dark page the panel takes a thin lighter edge, or it sinks into the page (Jacob, 2 January 2027). */
+:root[data-theme="dark"] .board { box-shadow: 0 0 0 1px var(--ink-3); }
+@media screen and (prefers-color-scheme: dark) { :root[data-theme="auto"] .board { box-shadow: 0 0 0 1px var(--ink-3); } }
+@media (forced-colors: active) { .board { forced-color-adjust: none; } }

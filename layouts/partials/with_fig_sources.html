@@ -5,7 +5,13 @@
    layouts/project.html.
    shortcut: the rule is written twice, here and in layouts/single.html;
    single.html goes when the last project has moved to the project layout,
-   and this note with it. */ -}}
+   and this note with it.
+   reading (28 December 2026): what a chart's marks mean stands under the
+   chart as text, not inside the drawing: two lines always shown and, where
+   the chart's original note was longer, that note word for word behind a
+   tap. facts: one or two results stated in words under the chart, not drawn;
+   chart: a second chart behind the tap (30 December 2026). A name here that
+   no figure on the page carries stops the build. */ -}}
 {{- $body := .Content }}
 {{- with .File }}
 {{- with index (index site.Data.figure_notes $.Section | default dict) .ContentBaseName }}
@@ -13,6 +19,17 @@
   {{- $q := replace $src "." `\.` }}
   {{- $re := printf `(?s)(<figure>\s*<img[^>]*src="%s"[^>]*>.*?</figure>|<p>\s*<img[^>]*src="%s"[^>]*>\s*</p>(?:\s*<p><em>.*?</em></p>)?)` $q $q }}
   {{- $line := printf `<p class="fig-source">%s</p>` ($text | htmlEscape) }}
+  {{- $body = replaceRE $re (printf "${1}%s" (replace $line "$" "$$")) $body 1 }}
+{{- end }}
+{{- range $src, $r := .reading }}
+  {{- if not (in $body (printf `src="%s"` $src)) }}{{ errorf "figure_notes.yaml: %s has a reading for %s, which is not on the page" $.RelPermalink $src }}{{ end }}
+  {{- $re := printf `(?s)(<figure>\s*<img[^>]*src="%s"[^>]*>.*?</figure>|<p>\s*<img[^>]*src="%s"[^>]*>\s*</p>)` (replace $src "." `\.`) (replace $src "." `\.`) }}
+  {{- $line := printf `<p class="fig-source">%s</p>` ($r.short | htmlEscape) }}
+  {{- with $r.facts }}{{ $facts := "" }}{{ range . }}{{ $facts = printf `%s<li><strong>%s</strong> %s</li>` $facts (.lead | htmlEscape) (.text | htmlEscape) }}{{ end }}{{ $line = printf `<ul class="fig-facts">%s</ul>%s` $facts $line }}{{ end }}
+  {{- with $r.full }}
+  {{- $more := "" }}{{ with $r.chart }}{{ if not (fileExists (printf "static%s" .)) }}{{ errorf "figure_notes.yaml: no file %s" . }}{{ end }}{{ $more = printf `<p><img src="%s" alt=""></p>` . }}{{ end }}
+  {{- $line = printf `%s<details class="fig-full"><summary>%s</summary>%s<p>%s</p></details>` $line ($r.tap | default "Every mark explained" | htmlEscape) $more (. | htmlEscape) }}
+  {{- end }}
   {{- $body = replaceRE $re (printf "${1}%s" (replace $line "$" "$$")) $body 1 }}
 {{- end }}
 {{- end }}

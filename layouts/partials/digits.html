@@ -1,0 +1,13 @@
+{{- /* layouts/partials/digits.html
+   A number as lit seven-segment digits, like the floor sign in a lift (Jacob's mock-up, 30 December 2026). Used for
+   the project numbers (directory.html) and the record on Home (deck.html), always on the dark panel of zza-digits.css.
+   The unlit segments are drawn too. Nothing glows, blurs or flickers.
+   Context: a string of digits, or spaces for a place left unlit. The number is read out by screen readers. */ -}}
+{{- $paths := dict "a" "M3 0H17L14 3H6Z" "b" "M18 1V15L15 13V4Z" "c" "M18 17V31L15 28V19Z" "d" "M3 32H17L14 29H6Z" "e" "M2 17V31L5 28V19Z" "f" "M2 1V15L5 13V4Z" "g" "M4 16L6 14.5H14L16 16L14 17.5H6Z" }}
+{{- $on := dict "0" "abcdef" "1" "bc" "2" "abged" "3" "abgcd" "4" "fgbc" "5" "afgcd" "6" "afgedc" "7" "abc" "8" "abcdefg" "9" "abcdfg" " " "" -}}
+<span class="digits" role="img" aria-label="{{ strings.TrimLeft " 0" . | default "0" }}">
+{{- range split . "" }}{{ if not (isset $on .) }}{{ errorf "digits.html: %q is not a digit" . }}{{ end }}{{ $lit := index $on . -}}
+<svg viewBox="0 0 20 32" aria-hidden="true" focusable="false">{{ range slice "a" "b" "c" "d" "e" "f" "g" }}<path{{ if in $lit . }} class="is-lit"{{ end }} d="{{ index $paths . }}"/>{{ end }}</svg>
+{{- end -}}
+</span>
+{{- /**/ -}}

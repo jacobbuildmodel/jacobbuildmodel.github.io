@@ -1,0 +1,11 @@
+{{- /* layouts/shortcodes/bet.html
+   {{< bet 2 "bottom pay rose at least 10.5 per cent more." >}} on the line
+   above the paragraph that answers that bet. Prints the bet's pillar, its
+   number, what it claimed in plain words, and its result from the scorecard. The row under the title
+   (bet_row.html) links here. */ -}}
+{{- $n := int (.Get 0) }}
+{{- $bets := partial "bets_of.html" .Page }}
+{{- if or (lt $n 1) (gt $n (len $bets)) }}{{ errorf "bet.html: %s has %d bets on the scorecard, not a bet %d" .Page.RelPermalink (len $bets) $n }}{{ else }}
+{{- $b := index $bets (sub $n 1) -}}
+<p class="bet-mark" id="bet-{{ $n }}"><span class="deck" aria-hidden="true"><i class="is-{{ $b.state }}"></i></span><span>Bet {{ $n }}: {{ .Get 1 | $.Page.RenderString }} <strong>{{ $b.word | humanize }}.</strong></span></p>
+{{- end }}
