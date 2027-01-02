@@ -180,10 +180,7 @@ economics:
         short: "Basic pay at the one-in-four mark as a share of the ladder's entry wage. A dot under the dashed line, 97 per cent, would have failed the bet."
         full: "Each panel is one covered job: its basic pay at the one-in-four mark (the 25th percentile: a quarter of workers earned this or less), as a share of the ladder's entry rung in force on 1 June, one dot per year compared. Solid line: 100 per cent, pay exactly at the rung. Dashed line: 97 per cent; a dot below it would have failed the bet."
     changelog:
-      # On the merge day: put the date in place of MERGE-DAY, uncomment the line below, and put the entry after it at the top of
-      # "Presentation" in content/corrections.md. Then delete this note.
-      # - "MERGE-DAY: the five bets now stand under the title, each with a plain name, its result and a link to the paragraph that answers it, and each of those paragraphs is marked (see Corrections); no sealed word, number, bet or result changed."
-      #   - **MERGE-DAY.** [Minimum wage or the Progressive Wage Model](/economics/2026-10-31/). The five bets now stand under the title, one row each: a plain name, the result, and a link to the paragraph that answers it. A line above each of those paragraphs says what the bet claimed. The names are not the sealed wording, which stays in the method block. The confidence and the date of the last change moved to the end. Numbers changed: none.
+      - "3 January 2027: the five bets now stand under the title, each with a plain name, its result and a link to the paragraph that answers it, and each of those paragraphs is marked (see Corrections); no sealed word, number, bet or result changed."
       - "1 January 2027: the line above My view now says that Jacob approved the wording, not that the words are his own (see Corrections); no number, result or word of the view changed."
       - "28 December 2026: the fourth bet's line given as sealed, 97 per cent of the entry wage (see Corrections); no result changed."
       - "27 December 2026: eight statements and the first chart's title corrected, and five made fuller, after an independent rebuild; a dated note added under My view (see Corrections); no number, result or score changed."
