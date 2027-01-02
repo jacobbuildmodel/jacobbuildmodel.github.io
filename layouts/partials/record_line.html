@@ -14,7 +14,9 @@
    not yet answered, and blind readers could not tell what "sealed" meant, so
    the line now says what is done and counts the resolved ones (answered or void).
    28 December 2026: the four counts are said once, by the pillars under this
-   line (deck.html), whose labels are now read by screen readers too. */ -}}
+   line (deck.html), whose labels are now read by screen readers too.
+   2 January 2027: Jacob's words, "I write my prediction before I open the data. 38 are closed so far, one pillar
+   each.", with the count read from the record. Closed means answered or void. */ -}}
 {{- $s := site.GetPage "/scorecard" }}
 {{- if not $s }}{{ errorf "record_line.html: no /scorecard page" }}{{ end }}
 {{- range slice "sealed" "held" "failed" "neither" }}
@@ -24,4 +26,4 @@
 {{- if ne (int $p.sealed) (add (int $p.held) (int $p.failed) (int $p.neither) (int ($p.void | default 0))) }}
   {{- errorf "record_line.html: held + failed + neither + void does not equal sealed in content/scorecard.md" }}
 {{- end }}
-<p class="record-line">I seal each prediction before I open the data, then publish the result. {{ $p.sealed }} are resolved so far, one pillar each.</p>
+<p class="record-line">I write my prediction before I open the data. {{ $p.sealed }} are closed so far, one pillar each.</p>

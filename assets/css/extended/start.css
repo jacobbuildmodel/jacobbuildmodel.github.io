@@ -11,7 +11,7 @@
   line-height: 1.5;
   color: var(--ink-2);
 }
-.welcome-why { color: var(--ink); } /* why he does this leads; who he is stays quieter */
+.welcome-why { color: var(--ink); } /* why he does this leads; who he is stands quieter, under the record */
 .record-line {
   margin: 10px 0 0;
   font-family: var(--font-serif);
