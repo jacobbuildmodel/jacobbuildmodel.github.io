@@ -16,7 +16,7 @@
 #   commit   url, label, date, checked (the day the pin was read from git): the repository as it stood when this entry was pinned (scholarly layer,
 #            23 November 2026). For a piece with its own folder: the last commit that changed the folder,
 #            and that commit's date in Singapore time. For a piece at the repository root (scope: repository):
-#            the head of main on 23 November 2026 and its date. Printed in the Replication box (replication_box.html).
+#            the last change to the files on main, on the day in checked, and its date. Printed in the Replication box (replication_box.html).
 #   rebuilt  optional text: the date of the last independent rebuild, when one is on the public record.
 #            Left out everywhere for now; the box prints nothing for it rather than a guess.
 
@@ -75,7 +75,7 @@ economics:
     sealed: { text: "11 September 2026. Seal date from the header of THESIS.md; the public repository was created after it.", url: "https://github.com/jacobbuildmodel/hdb-affordability/blob/main/THESIS.md", label: "THESIS.md" }
     code: { url: "https://github.com/jacobbuildmodel/hdb-affordability", label: "hdb-affordability" }
     rerun: { command: ["rm -rf out figs && ./run_all.sh"] }
-    commit: { url: "https://github.com/jacobbuildmodel/hdb-affordability/tree/bc3545b93e861bd4ab998333630b2b2bee097381", label: "bc3545b", date: "19 November 2026", checked: "23 November 2026", scope: "repository" }
+    commit: { url: "https://github.com/jacobbuildmodel/hdb-affordability/tree/9aea20b395912293ae6dd818bc3dc852459173df", label: "9aea20b", date: "30 December 2026", checked: "2 January 2027", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/hdb-affordability/blob/main/CHECKSUMS.md5", label: "CHECKSUMS.md5" }
       - { url: "https://github.com/jacobbuildmodel/hdb-affordability/actions/workflows/standards.yml", label: "GitHub Actions" }
@@ -104,8 +104,8 @@ economics:
     method: "The later-covered jobs are the comparison: low-paid, in services, and judged by the government itself in 2021 to need a ladder, but without one until then. No already-covered job is ever used as a comparison, which avoids the known trap of staggered designs (Goodman-Bacon 2021)."
     sealed: { text: "28 September 2026.", url: "https://github.com/jacobbuildmodel/coe-analysis/commit/e5f877b70f60f38a99248e6bd90a3e4063c45a65", label: "e5f877b (pwm: SEAL)" }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/main/pwm", label: "coe-analysis/pwm" }
-    rerun: { command: ["bash pwm/run_all.sh"] }
-    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/26840cc07c703fe32c1613c2e015c8908c066ff9/pwm", label: "26840cc", date: "14 October 2026", checked: "23 November 2026" }
+    rerun: { command: ["bash pwm/run_all.sh", "python3 pwm/16_later_checks.py --check"] }
+    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/9744cc30b128ee5c294f31ae81b2e47c8be12e68/pwm", label: "9744cc3", date: "30 December 2026", checked: "2 January 2027" }
     check:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/main/pwm/CHECKSUMS.md5", label: "pwm/CHECKSUMS.md5" }
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/actions/workflows/research-checks.yml", label: "GitHub Actions" }

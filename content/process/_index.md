@@ -262,12 +262,18 @@ with its corrections, the analysis scripts in the order they run, and the exact
 specifications reported. Running them in order reproduces the figures in the piece, with two
 known exceptions.
 
-On [HDB affordability](/economics/2026-09-19/), the 2013 grant figures and one
-correction method, both added on 20 November 2026, are not in the directory yet, and its
-results file still prints two figures from 2019 as they were before the correction of
-30 December. On
-[the wage ladders](/economics/2026-10-31/), neither are the range of 15 to 38 per cent and the
-seven other ways of measuring the third bet, both added on 27 December 2026.
+On [COE timing](/economics/2026-08-29/), no script prints three results added on
+1 January 2027: what always choosing the first exercise gave from August to December 2026 alone,
+that rule's saving averaged month by month, and the forecast's score without the months when both
+exercises cleared at the same price. On [COE quota](/economics/2026-08-22/), none prints the
+p-values in the table of estimates by era. The data for all of them is in the repository.
+
+Two other pieces have later figures in a separate script. On
+[HDB affordability](/economics/2026-09-19/), the results file is still the first version's;
+the corrected figures come from `09_correction_2013.py`. On
+[the wage ladders](/economics/2026-10-31/), most of the figures added on 27 December 2026 come from
+`16_later_checks.py`. Both scripts were written between 28 and 30 December 2026, after the
+results were known.
 {{< /aside >}}
 
 ## Two market models
