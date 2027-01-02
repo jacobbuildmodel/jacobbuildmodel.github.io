@@ -4,7 +4,31 @@
 starts to look like every other AI-made page, and what to build so it never does. Outside pages were read as text on
 that day, not seen rendered.
 
+## 0. What was wrong with this standard, and what changed (28 December 2026, later the same day)
+
+Three attacks: Fable wrote what makes the site forgettable before reading this file, then read it; four of the ideas were built; and
+a second Fable attacked the drafts from pictures alone.
+
+**The main fault.** Nearly every limit read "today 0" on a site a stranger would still forget. The limits measure tidiness.
+They stop a page looking careless; they cannot make it worth remembering. So the review below now starts with memory, and
+an idea is kept only on a reader test, never on a count.
+
+| Where | What was wrong | Now |
+|---|---|---|
+| Section 2, limit 17 | Called the pillar "the best thing on the site" and let it off every size limit as an icon. On Home it was 5 by 12px: held could not be told from failed | A pillar is a data mark. 6 by 20px or more in a row that says its result in words, 16 by 32px where it is a link |
+| Limit 8 | Banned a small label above a heading and claimed 0, while "The question:" stands above every project title | Allowed by name. Where a title is sealed, it is the only plain sentence on the first screen, so make it larger, not fewer |
+| Limit 9 | Counted a title's letters | Length stays for new titles; the test is that a reader can repeat the finding after one look |
+| Limit 10 | Covered new pages only, so the longest paragraph on the site was exempt twice: old, and sealed | Covers every page. Sealed wording is never cut; it is laid out as a form, so the result can be read from the filled-in words |
+| Limit 15 | Asked where a picture came from, not what is in it. The COE quota picture passed with a sun, grey blocks and a cartoon man | Every object in a picture carries a number or names a thing in the finding |
+| Limit 18 | Weighed pages uncompressed, so the corrections log failed for admitting one more error | Weighs pages as GitHub sends them, against 200 KB (pull requests 114 and 120). Heaviest page: 165 KB |
+| Idea 2 | Put sealed words in the tinted well that notes, quotations and the flats banner already use | Uses the seal slip's mark, reserved for sealed words. The paragraph prints plain and tints the words the data filled in only on a tap: marked all the time, 13 of them read as 13 links |
+| Idea 3 | Placed the board under the record, but let it mix promises with news | Promises only, one line each, above the pictures. At three lines each it pushed the first finding off two screens |
+| Idea 5 | Planned to use `verdict.html`, which these pages do not use | `bet.html`, reading each result from the scorecard |
+| Idea 6 | Judged by height (under 3,000px) | Judged by whether a reader finds a project faster. Newest first, with no theme headings: grouped by theme, the numbers ran 01, 02, 03, 05 and looked broken |
+
 ## 1. The five-minute review, before any layout pull request
+
+0. **Say tomorrow's sentence.** What would a stranger repeat tomorrow from this screen? If it is a colour or a car, start again.
 
 1. **Cover the name.** Could this first screen belong to another site? If yes, it is not finished.
 2. **Name the reason.** For each new visual element, say which piece of evidence it carries. No answer means delete it.
@@ -22,11 +46,13 @@ could have will do it. Here those are the seals, the pillars and the place.
 
 What the real place gives, with sources:
 
-- **Columns define the space** ([NLB Infopedia](https://eresources.nlb.gov.sg/infopedia/articles/SIP_2015-01-27_191959.html)). Keep the pillar as the one counting unit. It is already the best thing on the site.
+- **Columns define the space** ([NLB Infopedia](https://eresources.nlb.gov.sg/infopedia/articles/SIP_2015-01-27_191959.html)). Keep the pillar as the one counting unit, drawn large enough that its five states differ (section 0).
 - **Bare white-washed walls and cement floors** were the norm up to the 1980s ([NHB e-book, p. 5](https://roots.gov.sg/-/media//Roots/Images/resources/e-books/nhb_ebook_void_decks)). White paper, ink, no ornament is true to the place.
 - **Letterboxes and chess tables** (1970s and 1980s, same page): numbered doors and a grid. Use them for the project index and for tables.
 - **Polling stations since the 1980 general election** (NLB). Sealed paper, counted in public, is this site's method. This is the strongest link.
-- **Notice boards and painted block numbers:** not covered by the two sources opened. They are common knowledge, so check a photograph before building on them.
+- **The notice board** is framed and glazed, and its header names who keeps it ([National Archives, Bedok North, 1986](https://www.nas.gov.sg/archivesonline/photographs/record-details/4327f349-1162-11e3-83d5-0050568939ad)). A sign on common property needs the town council's written permission and can be ordered down ([Model By-laws 2026](https://sktc.sg/pdf/Town-Councils-(Model-By-laws)-Rules-2026.pdf), 16 and 20). A posting date or an approval stamp was not verified, so nothing is built on either.
+- **Letterbox numbers** run in order without repeats, with room left so that a new unit moves no other ([SingPost guidelines](https://www.singpost.com/dam/files/documents/2026-07/letterbox_specifications_guidelines-v20091002.pdf), 2.7 and 2.12). The directory's numbers work the same way.
+- **Painted block numbers** tell near-identical buildings apart from far off. Projects are not identical, so large numerals were considered and dropped.
 
 Cliches to refuse: block skylines, kopi cups, the Merlion, dragon playgrounds, Singlish labels, a red and white palette, nostalgia pastels, a cartoon uncle. Kontinentalist, the Singapore data studio, states the same rule: local motifs, no stereotype shorthand ([Nieman Lab, 21 Jul 2025](https://www.niemanlab.org/2025/07/charting-myths-debt-and-monkey-farms-how-kontinentalist-is-reimagining-data-journalism-in-asia/)).
 
@@ -43,17 +69,17 @@ Status: **R** = the ratchet script enforces it today. **D** = already a rule in 
 | 5 | Type | 0 font sizes or faces outside the tokens in source | `design_ratchet.py` | R | 43 old sizes remain underneath |
 | 6 | Type | Rendered sizes per page: 8 or fewer on a landing page, 12 or fewer on an article, charts excluded | `tools/design_limits.py` | N | Source can pass while the page drifts. Today: 0 pages over |
 | 7 | Type | 0 HTML text under 12px; 0 chart text under 11px at 390px | `tools/design_limits.py` | N | Small grey text is where trust leaks |
-| 8 | Type | 0 uppercase or tracked labels rendered; 0 small label above a heading | script, then eye | R at source | Listed tell in [hallmark](https://github.com/Nutlope/hallmark). Today: 0 rendered |
-| 9 | Wording | New titles 60 characters or fewer | script | D, new as a script | The hook must share the first screen |
-| 10 | Wording | 0 paragraphs over 600 characters on new pages | script | N | 600 is about 16 phone lines |
+| 8 | Type | 0 uppercase or tracked labels rendered; 0 small label above a heading, except "The question:" | script, then eye | R at source | Listed tell in [hallmark](https://github.com/Nutlope/hallmark). Today: 0 rendered |
+| 9 | Wording | New titles 60 characters or fewer, and a reader can repeat the finding after one look | script, then a reader | D, new as a script | The hook must share the first screen, and length alone proved nothing |
+| 10 | Wording | 0 paragraphs over 600 characters; sealed wording is laid out as a form instead of cut | script | N | 600 is about 16 phone lines |
 | 11 | Wording | `aitell.py --strict` passes; 0 marketing verbs; 0 emoji; no line that explains the interface | script, then eye | R for economics and process; N for other pages | Today: 0 emoji, 0 marketing verbs |
 | 12 | Spacing | New CSS spacing uses `--s1` to `--s8` only | script | N | Today 124 off-scale literal uses, 50 distinct values |
 | 13 | Shape | Radius 6px or less except circles and pills; 0 box shadows; 0 cards inside cards | script, eye | N | Soft shadowed cards are the template look |
 | 14 | Motion | Only the picture moves, once: 2.4s or less, 0 infinite loops, 0 scroll-triggered fades, every animation off under reduced motion | script | N | Motion that is not the finding is noise. Today passes |
-| 15 | Pictures | Every picture is drawn by code from the article's numbers and credited; 0 stock or generated images; every `<img>` has alt, width and height | eye, script | D | A picture that is not data is decoration. Today: 0 missing |
+| 15 | Pictures | Every picture is drawn by code from the article's numbers and credited; every object in it carries a number or names a thing in the finding; 0 stock or generated images; every `<img>` has alt, width and height | eye, script | D | A picture that is not data is decoration. Today: 0 missing |
 | 16 | Charts | Title states the finding; 3 colours or fewer; labels on the lines, not in a key; 0 rotated text; source and date under it | eye | N | [Reuters Graphics guide](https://reuters-graphics.github.io/newsroom-datawrapper-guide/next-steps/dos-and-donts) and Datawrapper, above |
-| 17 | Icons | Only the pillar set and the theme toggle; 0 icons above headings | eye | N | An icon tile over each heading is a listed tell ([impeccable](https://github.com/pbakaus/impeccable)) |
-| 18 | Weight | Any page 350 KB or less on first load; CSS 75 KB or less; 0 third-party requests except analytics | `tools/design_limits.py` for the page | N | Today: largest 349 KB, CSS 70 KB |
+| 17 | Icons | Only the pillar set and the theme toggle; 0 icons above headings; pillars at the sizes in section 0 | eye | N | An icon tile over each heading is a listed tell ([impeccable](https://github.com/pbakaus/impeccable)) |
+| 18 | Weight | Any page 200 KB or less on first load, compressed; CSS 75 KB or less; 0 third-party requests except analytics | `tools/design_limits.py` for the page | N | Today: largest 165 KB compressed, CSS 70 KB |
 | 19 | Touch | Stand-alone links and buttons at least 24 by 24px, and 44px tall in navigation and tables | `tools/design_limits.py`, then eye | N | Thumbs. Was 53 under 24px; now 0 |
 | 20 | Dark mode | Every changed page photographed in dark; limit 4 passes; pictures have a dark cut | eye, script | D, picture part N | Today pictures are the same in both themes |
 
@@ -66,21 +92,22 @@ almost at 350 KB until the hidden copy of its text was removed (`layouts/partial
 
 ## 4. Eight ideas, best first
 
-Each carries its own test. Build one at a time, on one page first, and show it at 390px in light and dark.
+Each carries its own test. Build one at a time, on one page first, and show it at 390px in light and dark. Keep it only if three
+people who do not study economics understand the page faster with it than without.
 
 **1. The seal slip. BUILT, 28 December 2026** (`layouts/partials/project_strip.html`).
 - *Three seconds:* one ruled line with three steps: predictions sealed, data opened, published. Each date links to its commit.
 - *Changed while building it:* the first design was a ruler scaled in days. Of the seven scored projects, four opened the data on the day they were sealed, one opened it five days later and two have no opened date on file. A ruler would have drawn no gap for most, so the slip shows the ORDER, which is what the commits prove, and says "Later that day" or "No date recorded".
 - *In a month:* three people outside economics can say when a piece was sealed within five seconds.
 
-**2. Sealed words look sealed.** *Page:* every article and open page.
+**2. Sealed words look sealed. DRAFT, pull request 115**, on the CDC vouchers page. Section 0 says what changed from the plan below.
 - *Three seconds:* words fixed before the data was opened sit in a `--tint` well with a small tab, "Sealed 4 Dec 2026, unchanged". Everything written after sits on white.
 - *Why:* type carries provenance. The reader no longer has to trust a sentence saying "the paragraph above is the sealed result".
 - *Build:* a shortcode `sealed.html` wrapping the verbatim text. The build compares its md5 with the entry in `data/open_seals.yaml` and stops on a mismatch. CSS: `background: var(--tint); padding: var(--s4); border-radius: var(--radius-card)`. No side stripe.
 - *Size:* 3 hours plus one pass per article. *Fails if* anything not word-for-word sealed is ever wrapped.
 - *In a month:* a reader asked "which part was written before the data?" points to it without reading.
 
-**3. The board.** *Page:* Home, under the record.
+**3. The board. DRAFT, pull request 117.** Section 0 says what changed from the plan below.
 - *Three seconds:* three dated notices, newest first, including what is due: "23 Mar 2027: January hawker bet due", "31 Jan 2027: flats answer due", "27 Dec 2026: correction".
 - *Why:* a public due date is a promise that can be checked. It also shows a returning reader that the site is alive.
 - *Build:* a partial reading `data/dated_events.yaml`, three rows, date in `--font-figures`, text in `--fs-body`, hairline rules. A date that has passed with no answer shows the word "overdue" in ink.
@@ -89,17 +116,18 @@ Each carries its own test. Build one at a time, on one page first, and show it a
 
 **4. A phone cut of every chart. FIRST STEP BUILT, 28 December 2026** (`layouts/partials/phone_chart_labels.html`).
 - *What it does:* on a phone every chart label is drawn at 11px or more. No mark moved: 1,223 positions were compared before and after.
-- *Still open, in the drawings themselves:* several charts carry eight lines of "how to read" text that a phone reader has to pass. Fixed 28 December 2026, by moving labels only: "1.02%" no longer touches "0.97%" in the GST water chart, and no line crosses a label in the two HDB affordability charts (years of income, grant ceiling) or the two COE quota charts (index, supply and demand).
+- *Second step, DRAFT, pull request 113:* the hardest charts redrawn; no label touches a mark on any page, and each chart keeps one reading line with the rest one tap away.
+- *Was open, in the drawings themselves:* several charts carry eight lines of "how to read" text that a phone reader has to pass. Fixed 28 December 2026, by moving labels only: "1.02%" no longer touches "0.97%" in the GST water chart, and no line crosses a label in the two HDB affordability charts (years of income, grant ceiling) or the two COE quota charts (index, supply and demand).
 - *Next:* for each chart, ask which labels the finding rests on, keep those, and move the rest to the caption. Datawrapper's advice is to hide lesser labels on small screens, not shrink them ([Muth, 28 Sep 2022](https://www.datawrapper.de/blog/text-in-data-visualizations)).
 
-**5. Pillars in place.** *Page:* articles.
+**5. Pillars in place. DRAFT, pull request 116**, on the wage page. Section 0 says what changed from the plan below.
 - *Three seconds:* the row of pillars under the title is a set of links. Each jumps to the paragraph that answers that bet, where the same pillar stands beside the first line.
 - *Why:* it maps 13,000px of text to the four things that were at stake.
 - *Build:* give each verdict an `id` in the existing `verdict.html` shortcode; wrap each pillar of `deck.html` in an anchor of at least 24 by 44px; place `pillar.html` at the target.
 - *Size:* 4 hours. *Fails if* an anchor lands on the wrong paragraph: the build must stop when a bet has no target.
 - *In a month:* anchor taps in Umami; fewer exits before the first verdict.
 
-**6. The block directory.** *Page:* Projects on a phone.
+**6. The block directory. DRAFT, pull request 118**, on a phone. Section 0 says what changed from the plan below.
 - *Three seconds:* a numbered list, 01 to 11 in fixed-width digits, grouped under five theme headings, each row showing the plain question first, then the pillars.
 - *Why:* rows become distinct by number and question, and the theme is a heading, so the edge stripe can go.
 - *Build:* in `layouts/economics/list.html`, group by theme from `data/projects.yaml`; number by seal date and say so; theme heading at `--fs-h3` with a 12px square of the topic colour.
