@@ -43,9 +43,8 @@
 {{- /* A page that marks where each bet is answered (bet_row.html) has one line of dates and then the bets, a row each; the
        confidence and the date of the last change stand at the end of the article (project.html). Jacob, 30 December 2026. */}}
 {{- $row := "" }}{{ with .body }}{{ $row = trim (partial "bet_row.html" (dict "page" $p "body" .)) " \n" }}{{ end }}
-{{- $minutes := printf "%d min read" (math.Ceil (div (float $p.WordCount) 220.0) | int) }}
 {{- if $row }}
-<p class="project-dates">Sealed <a href="{{ $p.Params.sealedLink }}">{{ replaceRE $short "$1" $p.Params.thesisSealed }}</a>, before {{ with $p.Params.openedLink }}<a href="{{ . }}">the data was opened</a>{{ else }}the data was opened{{ end }}. Published {{ $p.PublishDate | time.Format "2 Jan" }}. {{ $minutes }}.</p>
+{{ partial "project_dates.html" $p }}
 {{ $row | safeHTML }}
 {{- else }}
 {{- if $slip }}
@@ -72,7 +71,7 @@
 {{- if not $slip }}{{ $items = $items | append (printf "Published %s" $published) }}{{ end }}
 {{- $updated := partial "updated_of.html" $p }}
 {{- if ne $updated $published }}{{ $items = $items | append (printf "Updated %s" $updated) }}{{ end }}
-{{- $items = $items | append $minutes }}
+{{- $items = $items | append (printf "%d min read" (math.Ceil (div (float $p.WordCount) 220.0) | int)) }}
 <p class="project-strip">
   {{- range $i, $t := $items }}
   {{- if $i }}<span class="project-strip-sep" aria-hidden="true"> &middot; </span>{{ end }}<span class="project-strip-item">{{ $t }}</span>

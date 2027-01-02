@@ -1,0 +1,9 @@
+{{- /* layouts/partials/project_end.html
+   The confidence going in and the date of the last change, at the end of the article, for a page whose dates are one
+   line under its title (project_dates.html): one whose bets are rows there (bet_row.html), or whose result stands there
+   (a "picture" comment in its Markdown, project.html). On every other page the strip says both, and this prints nothing.
+   Takes a dict: page, body (the article as rendered). Both values are read, never typed. */ -}}
+{{- $p := .page }}
+{{- if or (findRE `id="bet-\d+"` .body 1) (in .body "<!-- picture -->") -}}
+<p class="project-end" data-outside-reading-path>{{ with $p.Params.confidence }}Confidence going in: {{ . }}. {{ end }}Updated {{ partial "updated_of.html" $p }}.</p>
+{{- end }}
