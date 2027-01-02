@@ -13,6 +13,10 @@
 economics:
   "2026-12-12":
     changelog:
+      # On the merge day: put the date in place of MERGE-DAY, uncomment the line below, and put the entry after it at the top of
+      # "Presentation" in content/corrections.md. Then delete this note.
+      # - "MERGE-DAY: the page now opens with the dates, the score and the result of the first bet, then the picture and the chart; the paragraph on why the question matters follows them, and the opening line on a S$5 plate is cut because the picture and the text below say it (see Corrections); no sealed word, number, bet or result changed."
+      #   - **MERGE-DAY.** [CDC vouchers](/economics/2026-12-12/). The page now opens with its result: the average against the line, the verdict in plain words, and the full sealed text behind a tap. The paragraph on why the question matters moved below the chart, and the opening paragraph on a S$5 plate is cut; the same figures stay in the text. The confidence and the date of the last change moved to the end. No sealed word changed. Numbers changed: none.
       - "1 January 2027: a line added under the bets says that AI suggested the four confidences and Jacob adopted them before the data was opened, and a line above My view says that he approved the wording (see Corrections); no number, bet or result changed."
       - "28 December 2026: the day the data was opened corrected from 9 to 5 December 2026, and a dead link replaced (see Corrections); no number, bet or result changed."
       - "27 December 2026: a dated note added to the January 2027 line, on rent support that hawkers receive from September 2026 to February 2027 (see Corrections); no number, bet or result changed."

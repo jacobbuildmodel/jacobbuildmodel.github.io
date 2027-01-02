@@ -27,3 +27,9 @@
 .sealed-full .sealed-words > p:first-child { font-family: var(--font-serif); }
 .sealed-full .sealed-words .sealed-words-label { margin: var(--s3) 0 0; }
 @media print { .sealed-words { break-inside: avoid; } .sealed-full summary { display: none; } .sealed-full::details-content { content-visibility: visible; display: block; height: auto; opacity: 1; transition: none; } }
+/* The score of every bet on the page, one line under its dates (project.html, a page that leads with its result). */
+.project-score { margin: var(--s2) 0 0; font-family: var(--font-sans); font-size: 1rem; line-height: 1.6; color: var(--ink); font-variant-numeric: tabular-nums lining-nums; text-wrap: balance; }
+.project-score .pillar-count + .pillar-count { margin-inline-start: 0.2em; }
+/* The picture set inside the article (project.html) keeps the look it has above one. */
+.post-content .cover { margin: 0 0 var(--s5); }
+.post-content .cover .cover-credit { margin-top: var(--s2); font-weight: 400; line-height: 1.45; color: var(--ink-3); }

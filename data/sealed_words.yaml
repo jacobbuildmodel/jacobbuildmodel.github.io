@@ -23,9 +23,9 @@ cdc-result:
   value: "0.24"
   line: "0.5"
   scale: "0.6"
-  what: "percentage points: how much more than usual hawker prices rose against restaurant prices, on average, at five CDC voucher launches"
-  verdict: "Under the line, so the bet held."
-  means: "On a S$5 plate, that is a little over one cent. A gap this large turns up about 1 time in 12 in the years before the scheme."
+  what: "Percentage points: how much more than usual hawker prices rose against restaurant prices, on average, at five CDC voucher launches"
+  verdict: "Under my line. I bet the extra rise would stay below 0.5, so this bet held."
+  means: "About 1 in 12 comparisons from before the scheme show a gap this large."
 
 cdc-weak-evidence:
   sealed: "4 December 2026"
