@@ -404,6 +404,7 @@ A fact, number or verdict was wrong.
 
 Wording made more accurate, meaning unchanged.
 
+- **2 January 2027.** [HDB affordability](/economics/2026-09-19/), [How I work](/process/) and [About](/about/). All three said that some figures had no public code yet. The code for them is now in the repositories, for HDB affordability and for the [wage ladders](/economics/2026-10-31/), and the three pages say so. It was written after the results were known. Numbers changed: none.
 - **28 December 2026.** [COE quota](/economics/2026-08-22/) and [How I work](/process/). Both said that two numbers in LTA's file on data.gov.sg are wrong. They were corrected there on 28 December, the day after I reported them, and both pages now say so. Numbers changed: none.
 - **28 December 2026.** [HDB loan or bank loan](/economics/2026-10-03/). Thirteen passages are shorter or plainer. Sentences about the page itself are cut, such as "That caveat is not decoration", with a repeated count of the results and the predictions' code names. The page now says plainly that a pass for 2010 to 2015 "may owe something" to the bias. Numbers changed: none.
 - **27 December 2026.** [CDC vouchers and hawker prices](/economics/2026-12-12/). A dated note added under the January 2027 line, before the January vouchers arrive and before any price for those months is out:

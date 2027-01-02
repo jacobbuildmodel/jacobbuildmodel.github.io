@@ -93,6 +93,7 @@ economics:
   "2026-09-19":
     changelog:
       - "1 January 2027: the rise from 2017 is no longer counted as a bet of its own, so the page counts 8 predictions, not 9 (see Corrections); no measured number changed."
+      - "2 January 2027: the code for the 2013 grant figures and method B is now in the repository, and the page says so; no number changed."
       - "30 December 2026: two figures measured from 2019 corrected, from 37.8 to 37.7 per cent and from 0.6 to 0.5 points (see Corrections); no result changed."
       - "28 December 2026: the day the data was downloaded, 12 September 2026, added beside the seal (see Corrections); no number changed."
       - "27 December 2026: the opening and closing shortened, answer first (see Corrections); no number changed."
