@@ -43,12 +43,6 @@
   what: "Jacob seals his five Budget 2027 predictions by today, before the speech on 12 February. His yes or no and his confidences come first (due 17 January)."
   lead_days: 7
 
-- date: 2027-01-31
-  title: "Publish the million-dollar flats result"
-  what: "The open page says the test has been run and the result will be published by 31 January 2027: publish the verdict page and link it with answered, or change answerDue."
-  lead_days: 14
-  link: "https://jacobbuildmodel.github.io/open/2026-10-12-million-dollar-flats/"
-
 - date: 2027-03-23
   title: "Score the fourth CDC vouchers bet (January 2027)"
   what: "SingStat publishes the February 2027 CPI: run cdc/01_download.py --update in coe-analysis, score the fourth bet against the published line of 0.8438, and add the result to the record."
