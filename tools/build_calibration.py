@@ -31,7 +31,7 @@ CONF = re.compile(r"\bConfidence (\d{1,3})%")
 HEAD = """# The scored confidences, one row per sealed prediction that carries one.
 # WRITTEN BY tools/build_calibration.py FROM content/scorecard.md. Do not edit by
 # hand: change the record, then rerun the script (lint.yml runs it with --check).
-# A confidence is Jacob's alone, set before the data was opened; this file copies
+# A confidence is Jacob's decision, made before the data was opened; this file copies
 # the numbers the record prints and sets none.
 #   piece       the project page
 #   result      held, failed or neither, as the record's bullet says
@@ -90,7 +90,9 @@ def render():
         seal = front(page, "sealedLink")
         m = re.search(r"github\.com/[^/]+/([^/]+)/commit/([0-9a-f]{40})", seal)
         repo = front(page, "repo")
-        folder = repo.split("/tree/main/")[1] + "/" if "/tree/main/" in repo else ""
+        # The folder under the branch the page's repo: names (main, or a study's own branch).
+        at = re.search(r"/tree/[^/]+/(.+)$", repo)
+        folder = at.group(1).strip("/") + "/" if at else ""
         if not m:
             sys.exit(f"build_calibration.py: {page.name} has no sealedLink to a seal commit")
         words = " ".join(r["text"].split()[:9]).replace('"', "'")
