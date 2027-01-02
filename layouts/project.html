@@ -70,12 +70,14 @@
     <p class="project-standfirst">{{ $.RenderString . }}</p>
     {{- end }}
     {{- end }}
-    {{- partial "project_strip.html" (dict "page" . "score" $score) }}
+    {{- partial "project_strip.html" (dict "page" . "score" $score "body" $body) }}
   </header>
   {{- partial "cover.html" . }}
   <div class="post-content md-content project-body" data-reading-path>
     {{- partial "anchored_headings.html" $body -}}
   </div>
+  {{- /* A page with its dates in one line says its confidence and last change here. */}}
+  {{ partial "project_end.html" (dict "page" . "body" $body) }}
   {{- /* Who did what, in one visible line on every project. The words are
          params.aiNote in hugo.toml (the sentence Jacob approved for the LTA
          page on 22 October 2026); a page may set its own in ai_note. */}}

@@ -18,12 +18,12 @@
 <line x1="46" y1="120.2" x2="348" y2="120.2" stroke="var(--fig-rule,#cfd7e1)" stroke-width="1"/>
 <text x="40.0" y="125.2" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">65</text>
 <polyline points="46.0,127.6 60.4,126.7 74.8,131.2 89.1,128.6 103.5,125.7 117.9,129.9 132.3,128.9 146.7,128.3 161.0,126.3 175.4,131.8 189.8,123.1 204.2,130.2 218.6,131.5 233.0,135.7 247.3,133.1 261.7,137.0 276.1,123.4 290.5,126.7 304.9,136.4 319.2,139.6 333.6,142.8 348.0,152.5" fill="none" stroke="var(--fig-ink-2,#33475c)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="356.0" y="157.5" font-size="14" fill="var(--fig-ink-2,#33475c)" font-weight="600">expressways</text>
+<text x="356.0" y="157.5" font-size="14" fill="var(--fig-ink-2,#33475c)" font-weight="600">Expressways</text>
 <polyline points="46.0,250.3 60.4,242.5 74.8,242.8 89.1,243.5 103.5,244.1 117.9,240.3 132.3,239.9 146.7,238.3 161.0,238.0 175.4,237.0 189.8,237.0 204.2,235.4 218.6,232.2 233.0,233.5 247.3,235.4 261.7,235.1 276.1,230.2 290.5,227.0 304.9,233.5 319.2,230.2 333.6,233.5 348.0,236.7" fill="none" stroke="var(--fig-subject,#0048b1)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="356.0" y="241.7" font-size="14" fill="var(--fig-subject,#0048b1)" font-weight="600">arterial roads</text>
+<text x="356.0" y="241.7" font-size="14" fill="var(--fig-subject,#0048b1)" font-weight="600">Arterial roads</text>
 <circle cx="218.6" cy="232.2" r="4.5" fill="var(--fig-subject,#0048b1)"/>
 <circle cx="319.2" cy="230.2" r="4.5" fill="var(--fig-subject,#0048b1)"/>
-<text x="52.0" y="197.9" font-size="14" fill="var(--fig-ink-2,#33475c)">arterial above the band in 2016</text>
+<text x="52.0" y="197.9" font-size="14" fill="var(--fig-ink-2,#33475c)">Arterial above the band in 2016</text>
 <text x="52.0" y="214.9" font-size="14" fill="var(--fig-ink-2,#33475c)">and 2023 (dots): bet 1 missed</text>
 <text x="46.0" y="302.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2004</text>
 <text x="132.3" y="302.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2010</text>
@@ -37,7 +37,7 @@
 <text x="40.0" y="366.7" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#55667a)">125</text>
 <polyline points="60.4,420.3 74.8,402.0 89.1,384.4 103.5,386.7 117.9,374.0 132.3,365.2 146.7,361.0 161.0,354.3 175.4,361.9 189.8,364.1 204.2,370.8 218.6,374.9 233.0,369.8" fill="none" stroke="var(--fig-ink-2,#33475c)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="60.4,420.3 74.8,404.0 89.1,385.3 103.5,369.2 117.9,355.3 132.3,346.6 146.7,351.4 161.0,347.2 175.4,349.9 189.8,356.6 204.2,363.6 218.6,366.7 233.0,361.6" fill="none" stroke="var(--fig-subject,#0048b1)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="241.0" y="363.6" font-size="14" fill="var(--fig-ink-2,#33475c)" font-weight="600">+25%</text>
+<text x="241.0" y="353.0" font-size="14" fill="var(--fig-ink-2,#33475c)" font-weight="600">+25%</text>
 <text x="241.0" y="385.8" font-size="14" fill="var(--fig-ink-2,#33475c)" font-weight="600">+22%</text>
 <text x="60.4" y="452.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2005</text>
 <text x="132.3" y="452.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#55667a)">2010</text>

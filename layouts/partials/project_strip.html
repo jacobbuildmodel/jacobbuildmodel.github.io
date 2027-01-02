@@ -40,6 +40,13 @@
 {{- $slip := and $score.scored $p.Params.thesisSealed }}
 {{- /* Months are cut to three letters in the slip, so each date holds one line on a phone. */}}
 {{- $short := `([A-Z][a-z]{2})[a-z]+` }}
+{{- /* A page that marks where each bet is answered (bet_row.html) has one line of dates and then the bets, a row each; the
+       confidence and the date of the last change stand at the end of the article (project.html). Jacob, 30 December 2026. */}}
+{{- $row := "" }}{{ with .body }}{{ $row = trim (partial "bet_row.html" (dict "page" $p "body" .)) " \n" }}{{ end }}
+{{- if $row }}
+{{ partial "project_dates.html" $p }}
+{{ $row | safeHTML }}
+{{- else }}
 {{- if $slip }}
 <ol class="seal-slip">
   <li><span class="seal-slip-what">Predictions sealed</span> {{ with $p.Params.sealedLink }}<a href="{{ . }}">{{ replaceRE $short "$1" $p.Params.thesisSealed }}</a>{{ else }}{{ replaceRE $short "$1" $p.Params.thesisSealed }}{{ end }}</li>
@@ -70,3 +77,4 @@
   {{- if $i }}<span class="project-strip-sep" aria-hidden="true"> &middot; </span>{{ end }}<span class="project-strip-item">{{ $t }}</span>
   {{- end }}
 </p>
+{{- end }}

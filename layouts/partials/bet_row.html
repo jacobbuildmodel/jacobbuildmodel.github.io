@@ -1,0 +1,29 @@
+{{- /* layouts/partials/bet_row.html
+   The bets under the title, one row each: the pillar, the bet's name in plain
+   words, its result, and a link to the paragraph that answers it (28 December
+   2026; rows to Jacob's mock-up, 30 December: the five bare pillars said what
+   happened but not to what). Takes a dict: page, body (the article as
+   rendered). Prints nothing on a page that marks no bet. Failed comes first and
+   is set like every other result.
+   The build stops when a bet has no name, no paragraph, or a paragraph no bet: a link
+   that lands on the wrong answer is worse than no link. The marks are put in
+   the article with layouts/shortcodes/bet.html. */ -}}
+{{- $p := .page }}{{ $body := .body }}
+{{- $marks := findRE `id="bet-\d+"` $body }}
+{{- if $marks }}
+  {{- $bets := partial "bets_of.html" $p }}
+  {{- range $bets }}
+    {{- $c := len (findRE (printf `id="bet-%d"` .n) $body) }}
+    {{- if ne $c 1 }}{{ errorf "bet_row.html: bet %d of %s is answered in %d marked paragraphs; it needs exactly 1 ({{< bet %d >}})" .n $p.RelPermalink $c .n }}{{ end }}
+  {{- end }}
+  {{- if ne (len $marks) (len $bets) }}{{ errorf "bet_row.html: %s marks %d paragraphs for %d bets" $p.RelPermalink (len $marks) (len $bets) }}{{ end }}
+<nav class="bet-row" aria-label="The bets, and where each is answered">
+  <ol>
+    {{- range slice "failed" "neither" "held" "void" "open" }}{{ $state := . }}
+    {{- range where $bets "state" $state }}
+    {{- if not .name }}{{ errorf "bet_row.html: bet %d of %s has no name; add it to `bets` in the page's front matter" .n $p.RelPermalink }}{{ end }}
+    <li><a href="#bet-{{ .n }}"><span class="deck" aria-hidden="true"><i class="is-{{ .state }}"></i></span><span class="bet-row-name">{{ .name }}</span><strong>{{ .word | strings.FirstUpper }}</strong></a></li>
+    {{- end }}{{ end }}
+  </ol>
+</nav>
+{{- end }}
