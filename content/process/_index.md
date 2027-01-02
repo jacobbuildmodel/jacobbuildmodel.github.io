@@ -259,13 +259,17 @@ so the arithmetic can be repeated.
 {{< aside title="Replication" >}}
 Every piece links to a directory containing the raw file as downloaded, the cleaning script
 with its corrections, the analysis scripts in the order they run, and the exact
-specifications reported. Running them in order reproduces the figures in the piece.
+specifications reported. Running them in order, and then the scripts
+named below, reproduces the calculated figures in the piece.
 
-On 2 January 2027 every calculated figure in the twelve pieces was traced to the script that prints
-it. About 100 figures, in ten of the pieces, had none. Each repository now has scripts that print them
-(their names end in `page_figures.py`, with two more for the COE pieces). They were written that day, after the
-results were known, and stop with an error if a figure no longer matches its page. The check did
-not cover numbers drawn inside the charts.
+On 2 January 2027 the calculated figures in the twelve pieces were traced to a script that prints or
+saves them. About 120, in ten of the pieces, had none. Scripts that print them are now in each
+repository: their names end in `page_figures.py`, and the COE repository has two more,
+`12_era_pvalues.py` and `timing_update/three_results.py`. They were written that day, after the results
+were known. Each compares its results with the page's figures, typed into the script, and stops with an
+error if they differ. The one for [million-dollar flats](/economics/2027-01-02/) reads that study from a
+separate branch, so it needs a full clone. The check left out numbers drawn inside the charts and about
+50 figures that are simple arithmetic.
 
 Two pieces have later figures in a separate script. On
 [HDB affordability](/economics/2026-09-19/), the results file is still the first version's;

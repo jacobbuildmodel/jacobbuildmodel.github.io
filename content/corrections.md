@@ -14,9 +14,9 @@ only when they correct or clarify something said before. Numbers are never chang
 
 A fact, number or verdict was wrong.
 
-- **3 January 2027.** [How I work](/process/) and [About](/about/). Both said that two pieces had figures that no public script printed. That was far too few. A check of every calculated figure in the twelve pieces found about 100, in ten of them: all except the [wage ladders](/economics/2026-10-31/) and the [Singapore dollar](/economics/2026-11-14/). Scripts that print them are now in the repositories, written after the results were known. The GST repository's own list of figures named the wrong script for ten of them; that is corrected too.
+- **3 January 2027.** [How I work](/process/) and [About](/about/). Both said that two pieces had figures that no public script printed. That was far too few. A check of the calculated figures in the twelve pieces found about 120, in ten of them: all except the [wage ladders](/economics/2026-10-31/) and the [Singapore dollar](/economics/2026-11-14/). Scripts that print them are now in the repositories, written after the results were known. Each figure comes out as its page prints it, once the corrections in the two entries below are made. Ten entries in the GST repository's own list of figures are corrected too; six of them named a script that does not print the figure.
 
-  [COE or ERP](/economics/2026-10-17/) said that one command rebuilds "every number"; two figures needed a second script, and the page now says so. The same check led to the two entries below. No result or score changed.
+  [COE or ERP](/economics/2026-10-17/) said that one command rebuilds "every number". No script printed two of its figures; one now does, and the page says so. The two entries below come from a separate rebuild of those pages. No result or score changed.
 - **3 January 2027.** [COE win rates](/economics/2026-09-05/). Both pages in this entry and the next were rebuilt from the raw file. The main numbers hold; some sentences did not.
 
   The page said that a rising premium is not evidence "that certificates got scarcer". The quota per exercise fell in six of the nine years in which the average premium rose. It said that a premium rising while the win rate falls "would be something new". That happened in five of those nine years, by 7 to 15 points in three of them and by about 1 point in two.

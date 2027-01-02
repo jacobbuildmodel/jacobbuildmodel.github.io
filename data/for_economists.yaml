@@ -27,7 +27,7 @@ economics:
     sealed: { text: "Written before this site sealed predictions in advance." }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis", label: "coe-analysis" }
     rerun: { command: ["pip install -r requirements.txt", "bash run_all.sh"] }
-    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/7acce31a266433f276928042f6119e72f3a9cf0c", label: "7acce31", date: "19 November 2026", checked: "23 November 2026", scope: "repository" }
+    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/dbcc23af99f331fec65056fb8ea2e3647ac01a9b", label: "dbcc23a", date: "2 January 2027", checked: "3 January 2027", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/main/README.md#checking-your-reproduction", label: "Checking your reproduction (README.md)" }
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/actions/workflows/research-checks.yml", label: "GitHub Actions" }
@@ -37,7 +37,7 @@ economics:
     sealed: { text: "Written before this site sealed predictions in advance." }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis", label: "coe-analysis" }
     rerun: { command: ["pip install -r requirements.txt", "bash run_all.sh"] }
-    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/7acce31a266433f276928042f6119e72f3a9cf0c", label: "7acce31", date: "19 November 2026", checked: "23 November 2026", scope: "repository" }
+    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/dbcc23af99f331fec65056fb8ea2e3647ac01a9b", label: "dbcc23a", date: "2 January 2027", checked: "3 January 2027", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/main/README.md#checking-your-reproduction", label: "Checking your reproduction (README.md)" }
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/actions/workflows/research-checks.yml", label: "GitHub Actions" }
@@ -47,7 +47,7 @@ economics:
     sealed: { text: "Written before this site sealed predictions in advance." }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/main/win-rate", label: "coe-analysis/win-rate" }
     rerun: { command: ["bash run_all.sh", "cd win-rate && python3 11_winrate.py && python3 12_figures.py", "python3 ../15_page_figures.py"] }
-    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/f6904e974789cdd886512a900a2cf41337c8d517/win-rate", label: "f6904e9", date: "24 September 2026", checked: "23 November 2026" }
+    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/dbcc23af99f331fec65056fb8ea2e3647ac01a9b/win-rate", label: "dbcc23a", date: "2 January 2027", checked: "3 January 2027", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/main/win-rate/README.md#checking-your-reproduction", label: "Checking your reproduction (win-rate/README.md)" }
   "2026-09-08":
@@ -56,7 +56,7 @@ economics:
     sealed: { text: "4 September 2026. Seal date from the header of THESIS.md; the public repository was created after it.", url: "https://github.com/jacobbuildmodel/gst-passthrough/blob/main/THESIS.md", label: "THESIS.md" }
     code: { url: "https://github.com/jacobbuildmodel/gst-passthrough", label: "gst-passthrough" }
     rerun: { command: ["pip install -r requirements.txt", "./run_all.sh"] }
-    commit: { url: "https://github.com/jacobbuildmodel/gst-passthrough/tree/1f84a417e3fb3ddbcbd8b47ef35e389710def99c", label: "1f84a41", date: "11 December 2026", checked: "11 December 2026", scope: "repository" }
+    commit: { url: "https://github.com/jacobbuildmodel/gst-passthrough/tree/582763ded2928f64b87a9f3cf53fb43c87896b7a", label: "582763d", date: "2 January 2027", checked: "3 January 2027", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/gst-passthrough/blob/main/CHECKSUMS.md5", label: "CHECKSUMS.md5" }
       - { url: "https://github.com/jacobbuildmodel/gst-passthrough/actions/workflows/research-checks.yml", label: "GitHub Actions" }
@@ -66,7 +66,7 @@ economics:
     sealed: { text: "Written before this site sealed predictions in advance." }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/main/motorcycles", label: "coe-analysis/motorcycles" }
     rerun: { command: ["python3 13_motorcycles.py", "python3 14_figures.py", "python3 ../15_page_figures.py"] }
-    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/f6904e974789cdd886512a900a2cf41337c8d517/motorcycles", label: "f6904e9", date: "24 September 2026", checked: "23 November 2026" }
+    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/dbcc23af99f331fec65056fb8ea2e3647ac01a9b/motorcycles", label: "dbcc23a", date: "2 January 2027", checked: "3 January 2027", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/main/motorcycles/README.md#checking-your-reproduction", label: "Checking your reproduction (motorcycles/README.md)" }
   "2026-09-19":
@@ -75,7 +75,7 @@ economics:
     sealed: { text: "11 September 2026. Seal date from the header of THESIS.md; the public repository was created after it.", url: "https://github.com/jacobbuildmodel/hdb-affordability/blob/main/THESIS.md", label: "THESIS.md" }
     code: { url: "https://github.com/jacobbuildmodel/hdb-affordability", label: "hdb-affordability" }
     rerun: { command: ["rm -rf out figs && ./run_all.sh"] }
-    commit: { url: "https://github.com/jacobbuildmodel/hdb-affordability/tree/9aea20b395912293ae6dd818bc3dc852459173df", label: "9aea20b", date: "30 December 2026", checked: "2 January 2027", scope: "repository" }
+    commit: { url: "https://github.com/jacobbuildmodel/hdb-affordability/tree/54871a0de4635e57a4ff9779492eb5a746120043", label: "54871a0", date: "2 January 2027", checked: "3 January 2027", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/hdb-affordability/blob/main/CHECKSUMS.md5", label: "CHECKSUMS.md5" }
       - { url: "https://github.com/jacobbuildmodel/hdb-affordability/actions/workflows/standards.yml", label: "GitHub Actions" }
@@ -84,8 +84,8 @@ economics:
     method: "Design: solve for the break-even spread. The headline output is the REALISED break-even spread, not an assumed one and not a full-tenure one."
     sealed: { text: "17 September 2026.", url: "https://github.com/jacobbuildmodel/hdb-affordability/commit/43bd0a09b1cf8cb6fb0f325310cdfb607f79847b", label: "43bd0a0 (financing: SEAL THESIS.md)" }
     code: { url: "https://github.com/jacobbuildmodel/hdb-affordability/tree/main/financing", label: "hdb-affordability/financing" }
-    rerun: { command: ["rm -rf out figs && ./run_all.sh"] }
-    commit: { url: "https://github.com/jacobbuildmodel/hdb-affordability/tree/30cc1d0b03298193aaae90ec63ae54197b03d53d/financing", label: "30cc1d0", date: "24 September 2026", checked: "23 November 2026" }
+    rerun: { command: ["rm -rf out figs && ./run_all.sh", "python3 ../10_page_figures.py"] }
+    commit: { url: "https://github.com/jacobbuildmodel/hdb-affordability/tree/54871a0de4635e57a4ff9779492eb5a746120043/financing", label: "54871a0", date: "2 January 2027", checked: "3 January 2027", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/hdb-affordability/blob/main/financing/CHECKSUMS.md5", label: "financing/CHECKSUMS.md5" }
       - { url: "https://github.com/jacobbuildmodel/hdb-affordability/actions/workflows/standards.yml", label: "GitHub Actions" }
@@ -95,7 +95,7 @@ economics:
     sealed: { text: "26 September 2026.", url: "https://github.com/jacobbuildmodel/coe-analysis/commit/6d2a345d90015b8911e3be5ccfc76730a9d57206", label: "6d2a345 (erp: SEAL THESIS.md)" }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/main/erp", label: "coe-analysis/erp" }
     rerun: { command: ["rm -rf erp/out erp/figs && bash erp/run_all.sh", "python3 13_page_figures.py"] }
-    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/26840cc07c703fe32c1613c2e015c8908c066ff9/erp", label: "26840cc", date: "14 October 2026", checked: "23 November 2026" }
+    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/dbcc23af99f331fec65056fb8ea2e3647ac01a9b/erp", label: "dbcc23a", date: "2 January 2027", checked: "3 January 2027", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/main/erp/CHECKSUMS.md5", label: "erp/CHECKSUMS.md5" }
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/actions/workflows/research-checks.yml", label: "GitHub Actions" }
@@ -128,8 +128,8 @@ economics:
     method: "A placebo-month test. The hawker row (hawker centres, food courts, coffee shops and kiosks) is divided by the geometric mean of the rows for restaurants, cafes and pubs and for fast-food restaurants. Its change from the month before each launch to the month after is set against the same calendar months of 2005 to 2021, and the average over the launches against every way of drawing one earlier year per launch."
     sealed: { text: "4 December 2026.", url: "https://github.com/jacobbuildmodel/coe-analysis/commit/8e9d09f6fa3841a438256cd19d97845ffd2cfde1", label: "8e9d09f (cdc: SEAL)" }
     code: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/7a7bd9ea75ecf510960fda27c413d767ef318ce0/cdc", label: "coe-analysis/cdc" }
-    rerun: { command: ["python3 -m pip install -r cdc/requirements.txt", "bash cdc/run_all.sh", "python3 cdc/15_exploratory_range.py", "python3 cdc/13_results.py"] }
-    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/7a7bd9ea75ecf510960fda27c413d767ef318ce0/cdc", label: "7a7bd9e", date: "12 December 2026", checked: "12 December 2026" }
+    rerun: { command: ["python3 -m pip install -r cdc/requirements.txt", "bash cdc/run_all.sh", "python3 cdc/15_exploratory_range.py", "python3 cdc/13_results.py", "python3 13_page_figures.py"] }
+    commit: { url: "https://github.com/jacobbuildmodel/coe-analysis/tree/dbcc23af99f331fec65056fb8ea2e3647ac01a9b/cdc", label: "dbcc23a", date: "2 January 2027", checked: "3 January 2027", scope: "repository" }
     check:
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/7a7bd9ea75ecf510960fda27c413d767ef318ce0/cdc/CHECKSUMS.md5", label: "cdc/CHECKSUMS.md5" }
       - { url: "https://github.com/jacobbuildmodel/coe-analysis/blob/7a7bd9ea75ecf510960fda27c413d767ef318ce0/cdc/SEAL_MANIFEST.md", label: "cdc/SEAL_MANIFEST.md" }
@@ -143,7 +143,7 @@ economics:
     method: "Two-stage least squares, one row per resale. Price per square metre on the quarterly COE premium times the block's distance from Raffles Place MRT station, instrumented by the car quota times distance, with block, flat type, storey range, flat model and remaining-lease band by quarter fixed effects, and floor area. Intervals are clustered by block and by quarter."
     sealed: { text: "12 October 2026.", url: "https://github.com/jacobbuildmodel/hdb-affordability/commit/7ee9b9169c36399a80400b0e2e9ef9bd6b5000af", label: "7ee9b91 (cargradient: SEAL)" }
     code: { url: "https://github.com/jacobbuildmodel/hdb-affordability/tree/cc0a3818c077341f590bf731ec21834ab6425865/cargradient", label: "hdb-affordability/cargradient, 26 December 2026" }
-    rerun: { command: ["python3 -m pip install -r cargradient/requirements.txt", "bash cargradient/run_all.sh"] }
+    rerun: { command: ["python3 -m pip install -r cargradient/requirements.txt", "bash cargradient/run_all.sh", "git checkout main && python3 11_flats_page_figures.py"] }
     commit: { url: "https://github.com/jacobbuildmodel/hdb-affordability/tree/cc0a3818c077341f590bf731ec21834ab6425865/cargradient", label: "cc0a381", date: "26 December 2026", checked: "27 December 2026" }
     check:
       - { url: "https://github.com/jacobbuildmodel/hdb-affordability/blob/cc0a3818c077341f590bf731ec21834ab6425865/cargradient/CHECKSUMS.md5", label: "cargradient/CHECKSUMS.md5" }
